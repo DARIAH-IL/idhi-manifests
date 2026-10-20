@@ -11,7 +11,7 @@ title: Israeli Digital Humanities Index Schema
 description: >-
   A LinkML schema for an index of Digital Humanities (DH) research in Israel. Entities and properties reuse established vocabularies (FOAF, schema.org, Dublin Core Terms, BIBO, DCAT, PROV, EDM, SKOS, CERIF); DH projects are classified with TaDiRAH 2.0 research-activity concepts (dynamic enum over the full taxonomy). Free text supports any syntactically valid BCP-47 language tag. All entities are identified by IDHI URNs (idhi:<class>:<shortid>); external PIDs are supplementary.
 license: https://creativecommons.org/publicdomain/zero/1.0/
-version: 1.2.0
+version: 1.3.0
 
 # ------------------------- PREFIXES ----------------------------------
 prefixes:
@@ -152,8 +152,6 @@ classes:
       - organization_structure
       - location
       - address
-      - services_offered
-      - tools_provided
       - additional_urls
       - contact_email
 
@@ -463,7 +461,7 @@ classes:
     is_a: Relationship
     description: >-
       A person or organization contributing to the containing Tool or Dataset in a defined capacity, with optional dates for time-bounded responsibility.
-      Use in Tool.resource_contributions or Dataset.resource_contributions for creation, software development, maintenance, data curation or other named contributions; use publisher where supported for formal publication responsibility and Project.project_participations for project-level work.
+      Use in Tool.resource_contributions or Dataset.resource_contributions for creation, software development, maintenance, hosting or provision of access, data curation or other named contributions; use publisher where supported for formal publication responsibility and Project.project_participations for project-level work.
     class_uri: schema:Role
     slots:
       - contributor
@@ -694,23 +692,6 @@ slots:
     description: >-
       Place name where the organization or event is physically situated (e.g. a city), as free multilingual text.
     slot_uri: schema:location
-
-  services_offered:
-    range: Service
-    multivalued: true
-    description: >-
-      Services this organization offers to researchers.
-      Reference Service records by id; list them on the unit that actually delivers them — a lab's services belong on the lab's own record rather than on its parent university.
-      This uses an IDHI-specific property because schema.org offers only schema:makesOffer, whose range is an Offer rather than the service itself, and no other vocabulary has a provider-to-service property.
-    slot_uri: idhi:servicesOffered
-  tools_provided:
-    range: Tool
-    multivalued: true
-    description: >-
-      Tools this organization maintains or gives access to (by id).
-      Use for hosted instances and lab-maintained software, not for every tool staff members happen to use.
-      This uses an IDHI-specific property because the relation is custodial rather than authorial, so foaf:made and schema:producer would both overstate it.
-    slot_uri: idhi:toolsProvided
 
   # --- Project ---
   digital_humanities_activities:
@@ -1382,11 +1363,14 @@ enums:
       MAINTAINER:
         description: Holds ongoing technical or operational responsibility for the resource after its creation; use DEVELOPER for implementation work without continuing maintenance responsibility.
         meaning: schema:maintainer
+      PROVIDER:
+        description: Hosts an instance of a Tool or otherwise gives researchers access to it, without necessarily having developed it; use MAINTAINER for ongoing technical responsibility for the software itself.
+        meaning: schema:provider
       DATA_CURATOR:
         description: Manages, cleans, annotates, preserves or documents the contents of a Dataset; use CREATOR for originating the resource as a whole.
         meaning: https://credit.niso.org/contributor-roles/data-curation/
       CONTRIBUTOR:
-        description: Makes a named contribution that does not fit creator, developer, maintainer or data curator; use only after the more specific roles have been considered.
+        description: Makes a named contribution that does not fit creator, developer, maintainer, provider or data curator; use only after the more specific roles have been considered.
         meaning: dcterms:contributor
 
   FundingStatusEnum:

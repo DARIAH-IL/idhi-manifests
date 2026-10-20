@@ -170,7 +170,6 @@ URI: [schema:Service](http://schema.org/Service)
 
 | used by | used in | type | used |
 | ---  | --- | --- | --- |
-| [Organization](../classes/Organization.md) | [services_offered](../slots/services_offered.md) | range | [Service](../classes/Service.md) |
 | [Project](../classes/Project.md) | [uses_services](../slots/uses_services.md) | range | [Service](../classes/Service.md) |
 | [TrainingMaterial](../classes/TrainingMaterial.md) | [related_services](../slots/related_services.md) | range | [Service](../classes/Service.md) |
 | [IndexContainer](../classes/IndexContainer.md) | [services](../slots/services.md) | range | [Service](../classes/Service.md) |

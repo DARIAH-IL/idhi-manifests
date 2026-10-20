@@ -1509,17 +1509,6 @@
           ],
           "x-termUri": "schema:sameAs"
         },
-        "services_offered": {
-          "description": "Services this organization offers to researchers. Reference Service records by id; list them on the unit that actually delivers them — a lab's services belong on the lab's own record rather than on its parent university. This uses an IDHI-specific property because schema.org offers only schema:makesOffer, whose range is an Offer rather than the service itself, and no other vocabulary has a provider-to-service property.",
-          "items": {
-            "type": "string"
-          },
-          "type": [
-            "array",
-            "null"
-          ],
-          "x-termUri": "idhi:servicesOffered"
-        },
         "tags": {
           "description": "Free-text tags for discovery, filtering and grouping; usable on any top-level entity. Deliberately NOT a controlled enum, but prefer wording that matches a concept in an established ontology or thesaurus (e.g. Wikidata, Getty AAT, TaDiRAH) so tags can later be reconciled against it.",
           "items": {
@@ -1530,17 +1519,6 @@
             "null"
           ],
           "x-termUri": "dcat:keyword"
-        },
-        "tools_provided": {
-          "description": "Tools this organization maintains or gives access to (by id). Use for hosted instances and lab-maintained software, not for every tool staff members happen to use. This uses an IDHI-specific property because the relation is custodial rather than authorial, so foaf:made and schema:producer would both overstate it.",
-          "items": {
-            "type": "string"
-          },
-          "type": [
-            "array",
-            "null"
-          ],
-          "x-termUri": "idhi:toolsProvided"
         },
         "type": {
           "const": "idhi:Organization",
@@ -2586,7 +2564,7 @@
     },
     "ResourceContribution": {
       "additionalProperties": false,
-      "description": "A person or organization contributing to the containing Tool or Dataset in a defined capacity, with optional dates for time-bounded responsibility. Use in Tool.resource_contributions or Dataset.resource_contributions for creation, software development, maintenance, data curation or other named contributions; use publisher where supported for formal publication responsibility and Project.project_participations for project-level work.",
+      "description": "A person or organization contributing to the containing Tool or Dataset in a defined capacity, with optional dates for time-bounded responsibility. Use in Tool.resource_contributions or Dataset.resource_contributions for creation, software development, maintenance, hosting or provision of access, data curation or other named contributions; use publisher where supported for formal publication responsibility and Project.project_participations for project-level work.",
       "properties": {
         "contributor": {
           "description": "The person or organization contributing to the containing Tool or Dataset (by IDHI URN). Use only in resource_contributions; do not duplicate the relationship on the Agent.",
@@ -2631,6 +2609,7 @@
         "CREATOR",
         "DEVELOPER",
         "MAINTAINER",
+        "PROVIDER",
         "DATA_CURATOR",
         "CONTRIBUTOR"
       ],
@@ -2640,6 +2619,7 @@
         "CREATOR": "dcterms:creator",
         "DEVELOPER": "https://credit.niso.org/contributor-roles/software/",
         "MAINTAINER": "schema:maintainer",
+        "PROVIDER": "schema:provider",
         "DATA_CURATOR": "https://credit.niso.org/contributor-roles/data-curation/",
         "CONTRIBUTOR": "dcterms:contributor"
       }
@@ -3401,6 +3381,6 @@
   },
   "title": "idhi",
   "type": "object",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "x-termUri": "idhi:IndexContainer"
 }

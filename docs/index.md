@@ -136,7 +136,6 @@ Name: idhi
 | [serves_datasets](slots/serves_datasets.md) | Datasets this tool provides access to — the catalog, corpus, database or gaze... |
 | [service_type](slots/service_type.md) | The kind of service offered (digitization, consulting |
 | [services](slots/services.md) | All Service records in the index |
-| [services_offered](slots/services_offered.md) | Services this organization offers to researchers |
 | [start_date](slots/start_date.md) | Start of the event, of the project's runtime, or of a relationship's validity... |
 | [studied_periods](slots/studied_periods.md) | Historical period(s) the project studies (e |
 | [studied_places](slots/studied_places.md) | Geographic focus of the research (places studied), as free multilingual label... |
@@ -145,7 +144,6 @@ Name: idhi
 | [themes](slots/themes.md) | Thematic keywords for the dataset, multilingual |
 | [tool_type](slots/tool_type.md) | The delivery form of the tool (web app, library, CLI |
 | [tools](slots/tools.md) | All Tool records in the index |
-| [tools_provided](slots/tools_provided.md) | Tools this organization maintains or gives access to (by id) |
 | [training_material_type](slots/training_material_type.md) | The material's primary didactic form |
 | [training_materials](slots/training_materials.md) | All TrainingMaterial records in the index, including tutorials, lessons and o... |
 | [type](slots/type.md) | Discriminator identifying the record's class; used for polymorphic serializat... |

@@ -62,10 +62,6 @@ organizations:
       - parent_organization: idhi:organization:k3v9p2
         organization_structure_role: OWNER
         start_date: "2019-01-01"
-    services_offered:
-      - idhi:service:s6b1z3
-    tools_provided:
-      - idhi:tool:g5j7x2
 
 projects:
   - type: idhi:Project
@@ -158,6 +154,8 @@ tools:
       - contributor: idhi:person:x7k2m9
         resource_contribution_role: MAINTAINER
         start_date: "2024-01-01"
+      - contributor: idhi:organization:l8m2q4
+        resource_contribution_role: PROVIDER
   - type: idhi:Tool
     id: idhi:tool:u2k4m6
     name:

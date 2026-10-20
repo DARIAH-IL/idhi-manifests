@@ -44,15 +44,15 @@ For any change to `idhi.linkml.yaml`:
 
 **Versioning policy (semver; enforced from 1.0.0 onwards — bump `version:` in `idhi.linkml.yaml` and `pyproject.toml` together):**
 - PATCH (1.0.x): descriptions, comments, metadata, doc-only fixes.
-- MINOR (1.x.0): backwards-compatible additions — new optional slots, classes, enum values.
-- MAJOR (x.0.0): anything that can invalidate existing data — renaming or removing slots/classes/enum values, tightening required/patterns, changing the id scheme.
+- MINOR (1.x.0): any schema change — additions as well as changes that can invalidate existing data (renaming or removing slots/classes/enum values, tightening required/patterns, changing the id scheme).
+- MAJOR (x.0.0): only when a human explicitly asks for a major bump.
 
 ## Common tasks
 
 - **Add an enum value** (static enums only): add under `permissible_values` with `description` (+ `meaning:` if an external concept exists).
 - **Add a slot to a class**: define in global `slots:` with `slot_uri`, `range`, `description`; reference it from the class's `slots:` list. New slots are optional (not `required`) unless a human says otherwise.
 - **Add an entity class**: `is_a: NamedThing` (or `Agent`), `class_uri` from an established vocabulary, `slot_usage` id pattern with the new class token, an `IndexContainer` list attribute, an example instance, and a README mention.
-- **Update a pinned vocabulary**: delete its cached file in `vocab/` so it is re-fetched, have `./scripts/sanity.sh` re-run, diff `build/idhi.materialized.linkml.yaml` against the previous run, and report removed concepts (they may orphan existing data — that is a MAJOR concern, escalate to a human).
+- **Update a pinned vocabulary**: delete its cached file in `vocab/` so it is re-fetched, have `./scripts/sanity.sh` re-run, diff `build/idhi.materialized.linkml.yaml` against the previous run, and report removed concepts (they may orphan existing data — escalate to a human).
 
 ## Pitfalls
 
@@ -64,7 +64,7 @@ For any change to `idhi.linkml.yaml`:
 
 ## Escalate to a human when
 
-- A change would be MAJOR under the versioning policy.
+- A change can invalidate existing data.
 - An external vocabulary update removes concepts that existing data may use.
 - A requested change conflicts with an invariant above.
 - Licensing, governance, or the id scheme itself is in question.

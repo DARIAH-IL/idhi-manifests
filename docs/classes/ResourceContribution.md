@@ -6,7 +6,7 @@ search:
 # Class: ResourceContribution 
 
 
-_A person or organization contributing to the containing Tool or Dataset in a defined capacity, with optional dates for time-bounded responsibility. Use in Tool.resource_contributions or Dataset.resource_contributions for creation, software development, maintenance, data curation or other named contributions; use publisher where supported for formal publication responsibility and Project.project_participations for project-level work._
+_A person or organization contributing to the containing Tool or Dataset in a defined capacity, with optional dates for time-bounded responsibility. Use in Tool.resource_contributions or Dataset.resource_contributions for creation, software development, maintenance, hosting or provision of access, data curation or other named contributions; use publisher where supported for formal publication responsibility and Project.project_participations for project-level work._
 
 
 
@@ -143,9 +143,9 @@ name: ResourceContribution
 description: A person or organization contributing to the containing Tool or Dataset
   in a defined capacity, with optional dates for time-bounded responsibility. Use
   in Tool.resource_contributions or Dataset.resource_contributions for creation, software
-  development, maintenance, data curation or other named contributions; use publisher
-  where supported for formal publication responsibility and Project.project_participations
-  for project-level work.
+  development, maintenance, hosting or provision of access, data curation or other
+  named contributions; use publisher where supported for formal publication responsibility
+  and Project.project_participations for project-level work.
 from_schema: https://idhi_placeholder/linkml/idhi
 is_a: Relationship
 slots:
@@ -164,9 +164,9 @@ name: ResourceContribution
 description: A person or organization contributing to the containing Tool or Dataset
   in a defined capacity, with optional dates for time-bounded responsibility. Use
   in Tool.resource_contributions or Dataset.resource_contributions for creation, software
-  development, maintenance, data curation or other named contributions; use publisher
-  where supported for formal publication responsibility and Project.project_participations
-  for project-level work.
+  development, maintenance, hosting or provision of access, data curation or other
+  named contributions; use publisher where supported for formal publication responsibility
+  and Project.project_participations for project-level work.
 from_schema: https://idhi_placeholder/linkml/idhi
 is_a: Relationship
 attributes:
