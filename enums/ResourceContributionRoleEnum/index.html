@@ -4354,33 +4354,6 @@
   
   
     <li class="md-nav__item">
-      <a href="../../slots/services_offered/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Slot: services_offered
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
       <a href="../../slots/start_date/" class="md-nav__link">
         
   
@@ -4578,33 +4551,6 @@
     
   
   Slot: tools
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../slots/tools_provided/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-  Slot: tools_provided
 
     
   </span>
@@ -5655,6 +5601,11 @@
 <td><span title="Holds ongoing technical or operational responsibility for the resource after its creation; use DEVELOPER for implementation work without continuing maintenance responsibility.">Holds ongoing technical or operational responsibility for the resource after ...</span></td>
 </tr>
 <tr>
+<td>PROVIDER</td>
+<td><a href="http://schema.org/provider">schema:provider</a></td>
+<td><span title="Hosts an instance of a Tool or otherwise gives researchers access to it, without necessarily having developed it; use MAINTAINER for ongoing technical responsibility for the software itself.">Hosts an instance of a Tool or otherwise gives researchers access to it, with...</span></td>
+</tr>
+<tr>
 <td>DATA_CURATOR</td>
 <td><a href="https://credit.niso.org/contributor-roles/data-curation/">https://credit.niso.org/contributor-roles/data-curation/</a></td>
 <td><span title="Manages, cleans, annotates, preserves or documents the contents of a Dataset; use CREATOR for originating the resource as a whole.">Manages, cleans, annotates, preserves or documents the contents of a Dataset;...</span></td>
@@ -5662,7 +5613,7 @@
 <tr>
 <td>CONTRIBUTOR</td>
 <td><a href="http://purl.org/dc/terms/contributor">dcterms:contributor</a></td>
-<td><span title="Makes a named contribution that does not fit creator, developer, maintainer or data curator; use only after the more specific roles have been considered.">Makes a named contribution that does not fit creator, developer, maintainer o...</span></td>
+<td><span title="Makes a named contribution that does not fit creator, developer, maintainer, provider or data curator; use only after the more specific roles have been considered.">Makes a named contribution that does not fit creator, developer, maintainer, ...</span></td>
 </tr>
 </tbody>
 </table>
@@ -5711,6 +5662,12 @@
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">after its creation; use DEVELOPER for implementation work without continuing</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">maintenance responsibility.</span>
 <span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">schema:maintainer</span>
+<span class="w">  </span><span class="nt">PROVIDER</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PROVIDER</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Hosts an instance of a Tool or otherwise gives researchers access</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">to it, without necessarily having developed it; use MAINTAINER for ongoing technical</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">responsibility for the software itself.</span>
+<span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">schema:provider</span>
 <span class="w">  </span><span class="nt">DATA_CURATOR</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">DATA_CURATOR</span>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Manages, cleans, annotates, preserves or documents the contents of</span>
@@ -5719,8 +5676,8 @@
 <span class="w">  </span><span class="nt">CONTRIBUTOR</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">text</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">CONTRIBUTOR</span>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Makes a named contribution that does not fit creator, developer,</span>
-<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">maintainer or data curator; use only after the more specific roles have been</span>
-<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">considered.</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">maintainer, provider or data curator; use only after the more specific roles</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">have been considered.</span>
 <span class="w">    </span><span class="nt">meaning</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dcterms:contributor</span>
 </code></pre></div>
 </details>
