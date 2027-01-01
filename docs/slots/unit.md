@@ -67,7 +67,7 @@ URI: [schema:unitText](http://schema.org/unitText)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -91,7 +91,7 @@ description: Localized labels for the unit of an Extent quantity, such as byte, 
   image, file or hour. Use one LangString per available language, prefer a concise
   singular unit label rather than a sentence, and keep qualifications in the Dataset
   description or another extent measure.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:unitText
 domain_of:

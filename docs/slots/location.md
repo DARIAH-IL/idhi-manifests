@@ -67,7 +67,7 @@ URI: [schema:location](http://schema.org/location)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ URI: [schema:location](http://schema.org/location)
 name: location
 description: Place name where the organization or event is physically situated (e.g.
   a city), as free multilingual text.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:location
 domain_of:

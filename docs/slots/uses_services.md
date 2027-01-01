@@ -66,7 +66,7 @@ URI: [dcterms:requires](http://purl.org/dc/terms/requires)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: uses_services
 description: Services used by the containing project (by IDHI URN). Use for externally
   or institutionally delivered services that support the work, not services produced
   as project outputs.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:requires
 domain_of:

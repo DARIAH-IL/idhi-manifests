@@ -14,7 +14,7 @@ _IDHI-governed discovery categories for datasets and dataset-like intellectual o
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/DatasetTypeEnum](https://idhi_placeholder/linkml/enum/DatasetTypeEnum)
+URI: [idhi:enum/DatasetTypeEnum](https://idh-index.org/linkml/enum/DatasetTypeEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -55,7 +55,7 @@ URI: [idhi:enum/DatasetTypeEnum](https://idhi_placeholder/linkml/enum/DatasetTyp
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -69,7 +69,7 @@ URI: [idhi:enum/DatasetTypeEnum](https://idhi_placeholder/linkml/enum/DatasetTyp
 name: DatasetTypeEnum
 description: IDHI-governed discovery categories for datasets and dataset-like intellectual
   objects. Choose the primary form and use tags for secondary characteristics.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   DIGITAL_EDITION:

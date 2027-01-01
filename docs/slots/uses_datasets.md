@@ -66,7 +66,7 @@ URI: [prov:used](http://www.w3.org/ns/prov#used)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: uses_datasets
 description: Existing datasets used as research inputs by the containing project (by
   IDHI URN). Use for source or reference data consumed by the project, not datasets
   produced by it, which belong in outputs_datasets.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: prov:used
 domain_of:

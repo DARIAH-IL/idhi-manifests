@@ -66,7 +66,7 @@ URI: [foaf:givenName](http://xmlns.com/foaf/0.1/givenName)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: given_name
 description: Given (first) name as multilingual text. Use one LangString per available
   language with family_name when the person's name is conventionally expressed in
   separate parts; do not use it for a full name.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: foaf:givenName
 domain_of:

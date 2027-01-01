@@ -66,7 +66,7 @@ URI: [dcterms:publisher](http://purl.org/dc/terms/publisher)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: publisher
 description: The organization formally publishing the dataset or training material
   (by IDHI URN); use creators for responsibility for making a training material and
   Publication.publisher_name for the press that released a publication.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:publisher
 domain_of:

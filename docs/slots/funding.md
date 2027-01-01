@@ -66,7 +66,7 @@ URI: [schema:funding](http://schema.org/funding)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: funding
 description: Funding awards received by the project. Use one entry per distinct award,
   including successive awards from the same organization; this is the only place a
   project's funder is recorded.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:funding
 domain_of:

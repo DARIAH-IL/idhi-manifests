@@ -66,7 +66,7 @@ URI: [schema:participant](http://schema.org/participant)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ URI: [schema:participant](http://schema.org/participant)
 name: participant
 description: The person taking part in the containing project (by IDHI URN). Use in
   Project.project_participations; do not define the relationship on the Person.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:participant
 domain_of:

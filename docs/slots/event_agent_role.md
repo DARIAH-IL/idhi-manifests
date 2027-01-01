@@ -66,7 +66,7 @@ URI: [schema:roleName](http://schema.org/roleName)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: event_agent_role
 description: The capacity in which the agent is involved in the containing event.
   Choose the most specific applicable role and create separate relationships when
   the same agent has multiple roles.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:roleName
 domain_of:

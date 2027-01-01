@@ -65,7 +65,7 @@ URI: [schema:provider](http://schema.org/provider)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ name: provider
 description: The organization formally responsible for delivering the service (the
   one you'd contact or contract with) — name the unit that delivers it, which may
   be a sub-organization such as a lab rather than its parent institution.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:provider
 domain_of:

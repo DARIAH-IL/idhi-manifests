@@ -75,7 +75,7 @@ URI: [foaf:homepage](http://xmlns.com/foaf/0.1/homepage)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -96,7 +96,7 @@ URI: [foaf:homepage](http://xmlns.com/foaf/0.1/homepage)
 ```yaml
 name: homepage
 description: Public landing page of the entity, if one exists.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: foaf:homepage
 domain_of:

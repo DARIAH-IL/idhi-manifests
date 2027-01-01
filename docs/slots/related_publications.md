@@ -66,7 +66,7 @@ URI: [dcterms:relation](http://purl.org/dc/terms/relation)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -90,7 +90,7 @@ description: Publications that are counterparts or direct scholarly companions o
   the dataset, such as the print counterpart of a digital edition. Reference Publication
   records by IDHI URN; use outputs_publications on Project for outputs that are related
   only by their project of origin.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:relation
 domain_of:

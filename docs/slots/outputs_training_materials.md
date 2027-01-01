@@ -66,7 +66,7 @@ URI: [schema:producer](http://schema.org/producer)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ URI: [schema:producer](http://schema.org/producer)
 name: outputs_training_materials
 description: Training materials produced by this project (by IDHI URN); use only for
   project outputs, not materials merely used by the project.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:producer
 domain_of:

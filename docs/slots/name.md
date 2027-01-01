@@ -74,7 +74,7 @@ URI: [skos:prefLabel](http://www.w3.org/2004/02/skos/core#prefLabel)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -98,7 +98,7 @@ description: The multilingual name or title used to identify the entity. Use one
   per available language and do not repeat a language. Prefer the official localized
   name for organizations; for projects, tools and services, use localized names supplied
   by the team rather than translating branded names without authority.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: skos:prefLabel
 domain_of:

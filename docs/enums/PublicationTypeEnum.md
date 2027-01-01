@@ -14,7 +14,7 @@ _The kind of publication, including journal article, book part, conference paper
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/PublicationTypeEnum](https://idhi_placeholder/linkml/enum/PublicationTypeEnum)
+URI: [idhi:enum/PublicationTypeEnum](https://idh-index.org/linkml/enum/PublicationTypeEnum)
 ## Enumeration Source
 **Matches:**
 
@@ -171,7 +171,7 @@ URI: [idhi:enum/PublicationTypeEnum](https://idhi_placeholder/linkml/enum/Public
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -192,7 +192,7 @@ annotations:
     value: n-triples
 description: The kind of publication, including journal article, book part, conference
   paper and thesis.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   coar:1YTN-RJZE:

@@ -290,7 +290,7 @@ URI: [dcat:Dataset](http://www.w3.org/ns/dcat#Dataset)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -321,7 +321,7 @@ description: 'A dataset or dataset-like intellectual object produced or curated 
   it aggregates through datasets.'
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slots:
 - name
@@ -369,7 +369,7 @@ description: 'A dataset or dataset-like intellectual object produced or curated 
   it aggregates through datasets.'
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slot_usage:
   type:
@@ -390,7 +390,7 @@ attributes:
       LangString per available language and do not repeat a language. Prefer the official
       localized name for organizations; for projects, tools and services, use localized
       names supplied by the team rather than translating branded names without authority.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: skos:prefLabel
     owner: Dataset
@@ -413,7 +413,7 @@ attributes:
     description: The publication, dataset, tool or training material's DOI persistent
       identifier. Record it whenever one exists; it is the preferred deduplication
       key and is supplementary to the IDHI URN.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: bibo:doi
     owner: Dataset
@@ -431,7 +431,7 @@ attributes:
     description: The dataset's primary intellectual or collection form. Use this for
       discovery categories such as digital edition, corpus or gazetteer; use media_type
       for its technical serialization.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:type
     owner: Dataset
@@ -444,7 +444,7 @@ attributes:
       tool, service or dataset, or taught by this training material. Prefer the most
       specific applicable activity; multiple values are expected. This is the primary
       DH-facet for discovery.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:subject
     owner: Dataset
@@ -460,7 +460,7 @@ attributes:
     name: datasets
     description: Datasets aggregated by a Dataset that functions as a catalog (by
       id).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:dataset
     owner: Dataset
@@ -474,7 +474,7 @@ attributes:
     description: Source datasets from which this dataset was re-OCRed, cleaned, transformed,
       subsetted or otherwise derived. Reference each immediate source by IDHI URN;
       use datasets only for catalog aggregation rather than provenance.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: prov:wasDerivedFrom
     owner: Dataset
@@ -487,7 +487,7 @@ attributes:
     description: The organization formally publishing the dataset or training material
       (by IDHI URN); use creators for responsibility for making a training material
       and Publication.publisher_name for the press that released a publication.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:publisher
     owner: Dataset
@@ -500,7 +500,7 @@ attributes:
     description: The license under which the tool, dataset or training material is
       released. Required for anything advertised as reusable; omit only if genuinely
       unknown.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:license
     owner: Dataset
@@ -512,7 +512,7 @@ attributes:
   date_issued:
     name: date_issued
     description: Formal publication date (or year-01-01 if only the year is known).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:issued
     owner: Dataset
@@ -524,7 +524,7 @@ attributes:
   distribution_url:
     name: distribution_url
     description: Direct download or access URL for the dataset.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:downloadURL
     owner: Dataset
@@ -537,7 +537,7 @@ attributes:
       bytes and record, item, issue, image or file counts. Use one inlined Extent
       per measure and omit estimates that are too unreliable to support discovery
       or comparison.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:extent
     owner: Dataset
@@ -554,7 +554,7 @@ attributes:
       complete language version and do not include a language used only in captions
       or examples; for datasets, record the languages of the data rather than its
       metadata page.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:language
     owner: Dataset
@@ -571,7 +571,7 @@ attributes:
       application/vnd.apache.parquet or video/mp4. Dataset records may list multiple
       formats; do not use this for an intellectual or didactic form, which belongs
       in dataset_type or training_material_type.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:format
     owner: Dataset
@@ -586,7 +586,7 @@ attributes:
       of the dataset, such as the print counterpart of a digital edition. Reference
       Publication records by IDHI URN; use outputs_publications on Project for outputs
       that are related only by their project of origin.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:relation
     owner: Dataset
@@ -597,7 +597,7 @@ attributes:
   themes:
     name: themes
     description: Thematic keywords for the dataset, multilingual.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:theme
     owner: Dataset
@@ -613,7 +613,7 @@ attributes:
       role and optional dates. Define each contribution only on the resource; use
       publisher where supported for the organization formally releasing it and Project.project_participations
       for work described only at project level.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:contributor
     owner: Dataset
@@ -628,7 +628,7 @@ attributes:
     name: type
     description: Discriminator identifying the record's class; used for polymorphic
       serialization and deserialization.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: rdf:type
     owner: Dataset
@@ -645,7 +645,7 @@ attributes:
       \ is the lowercase snake_case class name; each concrete class enforces its own\
       \ token via slot_usage. External identifiers (ORCID, ROR, DOI...) are supplementary\
       \ and go in their dedicated slots — never here."
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:identifier
     identifier: true
@@ -662,7 +662,7 @@ attributes:
     name: description
     description: Multilingual free-text description (a few sentences aimed at index
       visitors, not internal notes).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:description
     owner: Dataset
@@ -678,7 +678,7 @@ attributes:
       Use for a single image that must travel with the entity record; omit it when
       no image is available, and use homepage or additional_urls for externally hosted
       pages rather than encoding a URL here.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:image
     owner: Dataset
@@ -688,7 +688,7 @@ attributes:
   homepage:
     name: homepage
     description: Public landing page of the entity, if one exists.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:homepage
     owner: Dataset
@@ -700,7 +700,7 @@ attributes:
     description: URIs of records in OTHER systems describing the same real-world entity
       (Wikidata, PeriodO, GeoNames...). Use for linked-data alignment, not for the
       entity's own pages (use homepage).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:sameAs
     owner: Dataset
@@ -714,7 +714,7 @@ attributes:
       top-level entity. Deliberately NOT a controlled enum, but prefer wording that
       matches a concept in an established ontology or thesaurus (e.g. Wikidata, Getty
       AAT, TaDiRAH) so tags can later be reconciled against it.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:keyword
     owner: Dataset

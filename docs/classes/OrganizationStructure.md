@@ -115,7 +115,7 @@ URI: [schema:Role](http://schema.org/Role)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -145,7 +145,7 @@ description: Formal containment of the containing Organization within a larger p
   subsidiaries that are structurally part of another organization; a university DH
   lab points at its university this way, and a jointly run lab gets one instance per
   parent. Do not use it for partnerships, project participation or informal association.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 slots:
 - parent_organization
@@ -166,7 +166,7 @@ description: Formal containment of the containing Organization within a larger p
   subsidiaries that are structurally part of another organization; a university DH
   lab points at its university this way, and a jointly run lab gets one instance per
   parent. Do not use it for partnerships, project participation or informal association.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 attributes:
   parent_organization:
@@ -174,7 +174,7 @@ attributes:
     description: The larger organization containing the current child organization
       (by IDHI URN). Use only in Organization.organization_structure; define the relationship
       on the child rather than the parent.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:parentOrganization
     owner: OrganizationStructure
@@ -189,7 +189,7 @@ attributes:
       operational home and OWNER when it legally or administratively owns it; create
       one relationship per parent when distinct organizations fill those roles, and
       omit the role for ordinary containment where host and owner are the same body.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:roleName
     owner: OrganizationStructure
@@ -201,7 +201,7 @@ attributes:
     description: Start of the event, of the project's runtime, or of a relationship's
       validity, such as when participation, affiliation, maintenance responsibility
       or formal containment began.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:startDate
     owner: OrganizationStructure
@@ -215,7 +215,7 @@ attributes:
     name: end_date
     description: End of the event, project runtime or relationship. Omit for ongoing
       relationships and open-ended projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:endDate
     owner: OrganizationStructure

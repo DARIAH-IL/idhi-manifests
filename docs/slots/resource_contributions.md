@@ -67,7 +67,7 @@ URI: [dcterms:contributor](http://purl.org/dc/terms/contributor)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -91,7 +91,7 @@ description: Named contributions to the containing Tool or Dataset, with contrib
   role and optional dates. Define each contribution only on the resource; use publisher
   where supported for the organization formally releasing it and Project.project_participations
   for work described only at project level.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:contributor
 domain_of:

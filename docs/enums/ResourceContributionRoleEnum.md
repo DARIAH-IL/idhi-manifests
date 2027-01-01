@@ -14,7 +14,7 @@ _Roles for named contributions to tools and datasets. Use the most specific resp
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/ResourceContributionRoleEnum](https://idhi_placeholder/linkml/enum/ResourceContributionRoleEnum)
+URI: [idhi:enum/ResourceContributionRoleEnum](https://idh-index.org/linkml/enum/ResourceContributionRoleEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -53,7 +53,7 @@ URI: [idhi:enum/ResourceContributionRoleEnum](https://idhi_placeholder/linkml/en
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -68,7 +68,7 @@ name: ResourceContributionRoleEnum
 description: Roles for named contributions to tools and datasets. Use the most specific
   responsibility and record separate contributions when one agent holds multiple materially
   different roles.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   CREATOR:

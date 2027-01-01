@@ -14,7 +14,7 @@ _Formal parent relationships of the containing organization, each with the paren
 
 
 
-URI: [idhi:organizationStructure](https://idhi_placeholder/linkml/organizationStructure)
+URI: [idhi:organizationStructure](https://idh-index.org/linkml/organizationStructure)
 <!-- no inheritance hierarchy -->
 
 
@@ -40,7 +40,7 @@ URI: [idhi:organizationStructure](https://idhi_placeholder/linkml/organizationSt
 | --- | --- |
 | Range | [OrganizationStructure](../classes/OrganizationStructure.md) |
 | Domain Of | [Organization](../classes/Organization.md) |
-| Slot URI | [idhi:organizationStructure](https://idhi_placeholder/linkml/organizationStructure) |
+| Slot URI | [idhi:organizationStructure](https://idh-index.org/linkml/organizationStructure) |
 
 ### Cardinality and Requirements
 
@@ -66,7 +66,7 @@ URI: [idhi:organizationStructure](https://idhi_placeholder/linkml/organizationSt
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -94,7 +94,7 @@ description: 'Formal parent relationships of the containing organization, each w
   use organization_roles for project partnerships and omit this slot for informal
   associations. This uses an IDHI-specific property because established parent-organization
   properties point directly to the parent and cannot carry relationship dates.'
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: idhi:organizationStructure
 domain_of:

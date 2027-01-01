@@ -66,7 +66,7 @@ URI: [schema:value](http://schema.org/value)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: quantity
 description: The numeric magnitude of an Extent measure. Use an integer when the measure
   is a count or an exact byte total, and a decimal only when the chosen unit requires
   one; put the unit in the accompanying unit slot.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:value
 domain_of:

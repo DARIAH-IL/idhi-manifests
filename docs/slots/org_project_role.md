@@ -65,7 +65,7 @@ URI: [schema:roleName](http://schema.org/roleName)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ description: 'The organization''s function in the project: COORDINATOR leads the
   PARTNER contributes work, DATA_PROVIDER supplies source data, and HOST provides
   the institutional home. Create one relationship instance per role; record a funder
   with Project.funding, not with a role here.'
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:roleName
 domain_of:

@@ -355,7 +355,7 @@ URI: [foaf:Project](http://xmlns.com/foaf/0.1/Project)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -384,7 +384,7 @@ description: A Digital Humanities research project, classified by its research a
   outputs and studied periods/places all hang off it.
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slots:
 - name
@@ -431,7 +431,7 @@ description: A Digital Humanities research project, classified by its research a
   outputs and studied periods/places all hang off it.
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slot_usage:
   type:
@@ -449,7 +449,7 @@ attributes:
       LangString per available language and do not repeat a language. Prefer the official
       localized name for organizations; for projects, tools and services, use localized
       names supplied by the team rather than translating branded names without authority.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: skos:prefLabel
     owner: Project
@@ -473,7 +473,7 @@ attributes:
       tool, service or dataset, or taught by this training material. Prefer the most
       specific applicable activity; multiple values are expected. This is the primary
       DH-facet for discovery.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:subject
     owner: Project
@@ -489,7 +489,7 @@ attributes:
     name: research_disciplines
     description: Humanities discipline(s) of the project (history, linguistics, archaeology...).
       Free multilingual text for now; a controlled vocabulary is a planned upgrade.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:subject
     owner: Project
@@ -504,7 +504,7 @@ attributes:
     description: Start of the event, of the project's runtime, or of a relationship's
       validity, such as when participation, affiliation, maintenance responsibility
       or formal containment began.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:startDate
     owner: Project
@@ -518,7 +518,7 @@ attributes:
     name: end_date
     description: End of the event, project runtime or relationship. Omit for ongoing
       relationships and open-ended projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:endDate
     owner: Project
@@ -532,7 +532,7 @@ attributes:
     name: studied_periods
     description: Historical period(s) the project studies (e.g. Ottoman period), as
       free multilingual labels — distinct from the project's own start_date/end_date.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:temporal
     owner: Project
@@ -546,7 +546,7 @@ attributes:
     name: studied_places
     description: Geographic focus of the research (places studied), as free multilingual
       labels — distinct from where the project team sits.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:spatial
     owner: Project
@@ -561,7 +561,7 @@ attributes:
     description: People involved in the containing project, as reified ProjectParticipation
       objects carrying participant, role and dates. Define each participation only
       here on its Project; do not duplicate it on the Person.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:participant
     owner: Project
@@ -577,7 +577,7 @@ attributes:
       objects carrying a coordinator, partner, data provider or host role. Reference
       each organization and infer the project from its containing record; use Project.funding
       to record a funder, not a role here.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:participant
     owner: Project
@@ -592,7 +592,7 @@ attributes:
     description: Tools used to conduct the containing project (by IDHI URN). Use for
       substantive research or technical dependencies, not tools produced by the project,
       which belong in outputs_tools.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:instrument
     owner: Project
@@ -605,7 +605,7 @@ attributes:
     description: Services used by the containing project (by IDHI URN). Use for externally
       or institutionally delivered services that support the work, not services produced
       as project outputs.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:requires
     owner: Project
@@ -618,7 +618,7 @@ attributes:
     description: Existing datasets used as research inputs by the containing project
       (by IDHI URN). Use for source or reference data consumed by the project, not
       datasets produced by it, which belong in outputs_datasets.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: prov:used
     owner: Project
@@ -629,7 +629,7 @@ attributes:
   outputs_tools:
     name: outputs_tools
     description: Tools produced by this project (by id).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:producer
     owner: Project
@@ -640,7 +640,7 @@ attributes:
   outputs_datasets:
     name: outputs_datasets
     description: Datasets produced or curated by this project (by id).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:producer
     owner: Project
@@ -651,7 +651,7 @@ attributes:
   outputs_publications:
     name: outputs_publications
     description: Publications resulting from this project (by id).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:producer
     owner: Project
@@ -663,7 +663,7 @@ attributes:
     name: outputs_training_materials
     description: Training materials produced by this project (by IDHI URN); use only
       for project outputs, not materials merely used by the project.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:producer
     owner: Project
@@ -676,7 +676,7 @@ attributes:
     description: Funding awards received by the project. Use one entry per distinct
       award, including successive awards from the same organization; this is the only
       place a project's funder is recorded.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:funding
     owner: Project
@@ -693,7 +693,7 @@ attributes:
       records preserve past and current award history; update it when the project's
       circumstances change. This uses an IDHI-specific property because established
       vocabularies do not provide a controlled current-sustainability status for projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: idhi:fundingStatus
     owner: Project
@@ -705,7 +705,7 @@ attributes:
     description: Further relevant web pages beyond the homepage (blog, social-media
       profile, registry entry, press coverage...). For records describing the same
       entity in other systems use same_as instead.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:page
     owner: Project
@@ -722,7 +722,7 @@ attributes:
     name: contact_email
     description: A published contact address for the entity (office, team or service-desk
       mailbox). For a person's own addresses use 'emails'.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:email
     owner: Project
@@ -738,7 +738,7 @@ attributes:
     name: type
     description: Discriminator identifying the record's class; used for polymorphic
       serialization and deserialization.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: rdf:type
     owner: Project
@@ -755,7 +755,7 @@ attributes:
       \ is the lowercase snake_case class name; each concrete class enforces its own\
       \ token via slot_usage. External identifiers (ORCID, ROR, DOI...) are supplementary\
       \ and go in their dedicated slots — never here."
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:identifier
     identifier: true
@@ -772,7 +772,7 @@ attributes:
     name: description
     description: Multilingual free-text description (a few sentences aimed at index
       visitors, not internal notes).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:description
     owner: Project
@@ -788,7 +788,7 @@ attributes:
       Use for a single image that must travel with the entity record; omit it when
       no image is available, and use homepage or additional_urls for externally hosted
       pages rather than encoding a URL here.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:image
     owner: Project
@@ -798,7 +798,7 @@ attributes:
   homepage:
     name: homepage
     description: Public landing page of the entity, if one exists.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:homepage
     owner: Project
@@ -810,7 +810,7 @@ attributes:
     description: URIs of records in OTHER systems describing the same real-world entity
       (Wikidata, PeriodO, GeoNames...). Use for linked-data alignment, not for the
       entity's own pages (use homepage).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:sameAs
     owner: Project
@@ -824,7 +824,7 @@ attributes:
       top-level entity. Deliberately NOT a controlled enum, but prefer wording that
       matches a concept in an established ontology or thesaurus (e.g. Wikidata, Getty
       AAT, TaDiRAH) so tags can later be reconciled against it.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:keyword
     owner: Project

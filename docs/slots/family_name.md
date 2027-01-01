@@ -66,7 +66,7 @@ URI: [foaf:familyName](http://xmlns.com/foaf/0.1/familyName)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: family_name
 description: Family (last) name as multilingual text. Use one LangString per available
   language with given_name when the person's name is conventionally expressed in separate
   parts; do not use it for a full name.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: foaf:familyName
 domain_of:

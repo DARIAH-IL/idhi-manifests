@@ -118,7 +118,7 @@ URI: [schema:Role](http://schema.org/Role)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -146,7 +146,7 @@ description: A person's contribution nested in a Publication, so the publication
   inferred from the containing record. Use one instance per author in Publication.authorships
   and do not define authorship in Person; author_order preserves the byline sequence
   with 1 as the first author.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 slots:
 - author
@@ -166,14 +166,14 @@ description: A person's contribution nested in a Publication, so the publication
   inferred from the containing record. Use one instance per author in Publication.authorships
   and do not define authorship in Person; author_order preserves the byline sequence
   with 1 as the first author.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 attributes:
   author:
     name: author
     description: The person contributing to the containing publication (by IDHI URN).
       Use in Publication.authorships; do not define the relationship on the Person.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:creator
     owner: Authorship
@@ -184,7 +184,7 @@ attributes:
   author_order:
     name: author_order
     description: Position in the byline; 1 = first author.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:position
     owner: Authorship
@@ -196,7 +196,7 @@ attributes:
     description: The kind of contribution. AUTHOR is the default for byline authors;
       use EDITOR/TRANSLATOR for edited volumes and translations; CONTRIBUTOR for named
       non-byline contributions.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:roleName
     owner: Authorship
@@ -208,7 +208,7 @@ attributes:
     description: Start of the event, of the project's runtime, or of a relationship's
       validity, such as when participation, affiliation, maintenance responsibility
       or formal containment began.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:startDate
     owner: Authorship
@@ -222,7 +222,7 @@ attributes:
     name: end_date
     description: End of the event, project runtime or relationship. Omit for ongoing
       relationships and open-ended projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:endDate
     owner: Authorship

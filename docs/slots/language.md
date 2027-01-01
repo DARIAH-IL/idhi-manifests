@@ -73,7 +73,7 @@ URI: [dcterms:language](http://purl.org/dc/terms/language)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -97,7 +97,7 @@ description: BCP-47 language tag of the value, such as en, he, ar, de, yi or lad
   Use the shortest registered tag that accurately identifies the text; the deliberately
   permissive syntax guard accepts private and grandfathered tags and does not verify
   registration in the IANA language-subtag registry.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:language
 domain_of:

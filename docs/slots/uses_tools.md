@@ -66,7 +66,7 @@ URI: [schema:instrument](http://schema.org/instrument)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: uses_tools
 description: Tools used to conduct the containing project (by IDHI URN). Use for substantive
   research or technical dependencies, not tools produced by the project, which belong
   in outputs_tools.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:instrument
 domain_of:

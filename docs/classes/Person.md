@@ -170,7 +170,7 @@ URI: [foaf:Person](http://xmlns.com/foaf/0.1/Person)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -198,7 +198,7 @@ description: 'A human agent in the DH index: researcher, developer, librarian, s
   etc.'
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Agent
 slots:
 - given_name
@@ -229,7 +229,7 @@ description: 'A human agent in the DH index: researcher, developer, librarian, s
   etc.'
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Agent
 slot_usage:
   type:
@@ -246,7 +246,7 @@ attributes:
     description: Given (first) name as multilingual text. Use one LangString per available
       language with family_name when the person's name is conventionally expressed
       in separate parts; do not use it for a full name.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:givenName
     owner: Person
@@ -262,7 +262,7 @@ attributes:
     description: Family (last) name as multilingual text. Use one LangString per available
       language with given_name when the person's name is conventionally expressed
       in separate parts; do not use it for a full name.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:familyName
     owner: Person
@@ -278,7 +278,7 @@ attributes:
     description: The person's persistent researcher identifier. It supplements the
       IDHI record id. Strongly recommended for every researcher; enables deduplication
       and linking to the scholarly record.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:identifier
     owner: Person
@@ -292,7 +292,7 @@ attributes:
     name: emails
     description: Contact email addresses (zero or more). Only record addresses the
       person has agreed to publish in the index.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:mbox
     owner: Person
@@ -307,7 +307,7 @@ attributes:
       faculty, study, membership, ownership or another defined affiliation status,
       not for project involvement; the containing person's ID is inferred and must
       not be repeated in each relationship.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:affiliation
     owner: Person
@@ -321,7 +321,7 @@ attributes:
     name: type
     description: Discriminator identifying the record's class; used for polymorphic
       serialization and deserialization.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: rdf:type
     owner: Person
@@ -338,7 +338,7 @@ attributes:
       \ is the lowercase snake_case class name; each concrete class enforces its own\
       \ token via slot_usage. External identifiers (ORCID, ROR, DOI...) are supplementary\
       \ and go in their dedicated slots — never here."
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:identifier
     identifier: true
@@ -355,7 +355,7 @@ attributes:
     name: description
     description: Multilingual free-text description (a few sentences aimed at index
       visitors, not internal notes).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:description
     owner: Person
@@ -371,7 +371,7 @@ attributes:
       Use for a single image that must travel with the entity record; omit it when
       no image is available, and use homepage or additional_urls for externally hosted
       pages rather than encoding a URL here.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:image
     owner: Person
@@ -381,7 +381,7 @@ attributes:
   homepage:
     name: homepage
     description: Public landing page of the entity, if one exists.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:homepage
     owner: Person
@@ -393,7 +393,7 @@ attributes:
     description: URIs of records in OTHER systems describing the same real-world entity
       (Wikidata, PeriodO, GeoNames...). Use for linked-data alignment, not for the
       entity's own pages (use homepage).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:sameAs
     owner: Person
@@ -407,7 +407,7 @@ attributes:
       top-level entity. Deliberately NOT a controlled enum, but prefer wording that
       matches a concept in an established ontology or thesaurus (e.g. Wikidata, Getty
       AAT, TaDiRAH) so tags can later be reconciled against it.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:keyword
     owner: Person

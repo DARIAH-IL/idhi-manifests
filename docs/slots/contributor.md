@@ -66,7 +66,7 @@ URI: [dcterms:contributor](http://purl.org/dc/terms/contributor)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: contributor
 description: The person or organization contributing to the containing Tool or Dataset
   (by IDHI URN). Use only in resource_contributions; do not duplicate the relationship
   on the Agent.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:contributor
 domain_of:

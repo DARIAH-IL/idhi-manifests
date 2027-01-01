@@ -66,7 +66,7 @@ URI: [schema:educationalLevel](http://schema.org/educationalLevel)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: educational_level
 description: Expected learner level, as multilingual text such as beginner, intermediate
   or graduate. Use target_audiences for who the material serves rather than their
   proficiency.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:educationalLevel
 domain_of:

@@ -66,7 +66,7 @@ URI: [dcterms:format](http://purl.org/dc/terms/format)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -90,7 +90,7 @@ description: Technical media type of the primary dataset distribution or trainin
   resource, preferably an IANA media type such as text/html, application/pdf, application/vnd.apache.parquet
   or video/mp4. Dataset records may list multiple formats; do not use this for an
   intellectual or didactic form, which belongs in dataset_type or training_material_type.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:format
 domain_of:

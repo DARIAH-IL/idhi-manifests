@@ -66,7 +66,7 @@ URI: [schema:about](http://schema.org/about)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ URI: [schema:about](http://schema.org/about)
 name: related_services
 description: Services that the material explains how to access or use (by IDHI URN).
   Do not use this for the organization publishing the material.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:about
 domain_of:

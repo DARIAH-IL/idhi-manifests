@@ -65,7 +65,7 @@ URI: [schema:url](http://schema.org/url)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ name: material_url
 description: Direct landing or access URL for the instructional resource. Use homepage
   for a broader site about the material and material_url for the resource learners
   open.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:url
 domain_of:

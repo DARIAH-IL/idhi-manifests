@@ -214,7 +214,7 @@ URI: [bibo:Document](http://purl.org/ontology/bibo/Document)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -242,7 +242,7 @@ description: 'An academic publication: journal article, book, chapter, conferenc
   paper, thesis, report, etc. The precise kind is given by publication_type.'
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slots:
 - name
@@ -277,7 +277,7 @@ description: 'An academic publication: journal article, book, chapter, conferenc
   paper, thesis, report, etc. The precise kind is given by publication_type.'
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slot_usage:
   type:
@@ -295,7 +295,7 @@ attributes:
       LangString per available language and do not repeat a language. Prefer the official
       localized name for organizations; for projects, tools and services, use localized
       names supplied by the team rather than translating branded names without authority.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: skos:prefLabel
     owner: Publication
@@ -318,7 +318,7 @@ attributes:
     description: The publication, dataset, tool or training material's DOI persistent
       identifier. Record it whenever one exists; it is the preferred deduplication
       key and is supplementary to the IDHI URN.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: bibo:doi
     owner: Publication
@@ -335,7 +335,7 @@ attributes:
     name: publication_type
     description: The kind of publication (journal article, book part, conference paper,
       thesis...). Pick the most specific applicable value.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:type
     owner: Publication
@@ -347,7 +347,7 @@ attributes:
     description: People who contributed to the containing publication, as reified
       Authorship objects carrying author, byline order and role. Define each authorship
       only here on its Publication; do not duplicate it on the Person.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:creator
     owner: Publication
@@ -360,7 +360,7 @@ attributes:
   date_issued:
     name: date_issued
     description: Formal publication date (or year-01-01 if only the year is known).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:issued
     owner: Publication
@@ -374,7 +374,7 @@ attributes:
     description: Name of the journal, book or proceedings the publication appeared
       in, as free multilingual text. If the container work has its own IDHI record
       or external URI, also link it via part_of.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:isPartOf
     owner: Publication
@@ -390,7 +390,7 @@ attributes:
       as free multilingual text. Use this rather than an IDHI URN, since commercial
       publishers are not indexed as Organization records; use published_in for the
       journal, book or proceedings the work appeared in.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:publisher
     owner: Publication
@@ -404,7 +404,7 @@ attributes:
     name: part_of
     description: The containing work (book for a chapter, proceedings for a paper),
       by IDHI URN or external URI.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:isPartOf
     owner: Publication
@@ -416,7 +416,7 @@ attributes:
     description: Event(s) in the index where this publication was presented (by IDHI
       URN), e.g. the conference where the paper was given. Distinct from published_in,
       the container it appeared in.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: bibo:presentedAt
     owner: Publication
@@ -428,7 +428,7 @@ attributes:
     name: type
     description: Discriminator identifying the record's class; used for polymorphic
       serialization and deserialization.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: rdf:type
     owner: Publication
@@ -445,7 +445,7 @@ attributes:
       \ is the lowercase snake_case class name; each concrete class enforces its own\
       \ token via slot_usage. External identifiers (ORCID, ROR, DOI...) are supplementary\
       \ and go in their dedicated slots — never here."
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:identifier
     identifier: true
@@ -462,7 +462,7 @@ attributes:
     name: description
     description: Multilingual free-text description (a few sentences aimed at index
       visitors, not internal notes).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:description
     owner: Publication
@@ -478,7 +478,7 @@ attributes:
       Use for a single image that must travel with the entity record; omit it when
       no image is available, and use homepage or additional_urls for externally hosted
       pages rather than encoding a URL here.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:image
     owner: Publication
@@ -488,7 +488,7 @@ attributes:
   homepage:
     name: homepage
     description: Public landing page of the entity, if one exists.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:homepage
     owner: Publication
@@ -500,7 +500,7 @@ attributes:
     description: URIs of records in OTHER systems describing the same real-world entity
       (Wikidata, PeriodO, GeoNames...). Use for linked-data alignment, not for the
       entity's own pages (use homepage).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:sameAs
     owner: Publication
@@ -514,7 +514,7 @@ attributes:
       top-level entity. Deliberately NOT a controlled enum, but prefer wording that
       matches a concept in an established ontology or thesaurus (e.g. Wikidata, Getty
       AAT, TaDiRAH) so tags can later be reconciled against it.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:keyword
     owner: Publication

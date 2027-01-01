@@ -66,7 +66,7 @@ URI: [schema:affiliation](http://schema.org/affiliation)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -91,7 +91,7 @@ description: The containing person's formal organization-level relationships, as
   study, membership, ownership or another defined affiliation status, not for project
   involvement; the containing person's ID is inferred and must not be repeated in
   each relationship.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:affiliation
 domain_of:

@@ -14,7 +14,7 @@ _All TrainingMaterial records in the index, including tutorials, lessons and oth
 
 
 
-URI: [idhi:slot/training_materials](https://idhi_placeholder/linkml/slot/training_materials)
+URI: [idhi:slot/training_materials](https://idh-index.org/linkml/slot/training_materials)
 <!-- no inheritance hierarchy -->
 
 
@@ -72,7 +72,7 @@ URI: [idhi:slot/training_materials](https://idhi_placeholder/linkml/slot/trainin
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -94,7 +94,7 @@ URI: [idhi:slot/training_materials](https://idhi_placeholder/linkml/slot/trainin
 name: training_materials
 description: All TrainingMaterial records in the index, including tutorials, lessons
   and other didactic resources.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 owner: IndexContainer
 domain_of:

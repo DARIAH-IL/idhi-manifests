@@ -65,7 +65,7 @@ URI: [dcterms:type](http://purl.org/dc/terms/type)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ name: dataset_type
 description: The dataset's primary intellectual or collection form. Use this for discovery
   categories such as digital edition, corpus or gazetteer; use media_type for its
   technical serialization.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:type
 domain_of:

@@ -14,7 +14,7 @@ _All Organization records in the index._
 
 
 
-URI: [idhi:slot/organizations](https://idhi_placeholder/linkml/slot/organizations)
+URI: [idhi:slot/organizations](https://idh-index.org/linkml/slot/organizations)
 <!-- no inheritance hierarchy -->
 
 
@@ -72,7 +72,7 @@ URI: [idhi:slot/organizations](https://idhi_placeholder/linkml/slot/organization
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -93,7 +93,7 @@ URI: [idhi:slot/organizations](https://idhi_placeholder/linkml/slot/organization
 ```yaml
 name: organizations
 description: All Organization records in the index.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 owner: IndexContainer
 domain_of:

@@ -70,7 +70,7 @@ URI: [dcterms:subject](http://purl.org/dc/terms/subject)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -94,7 +94,7 @@ description: Digital-humanities research activities practiced in this project, t
   service or dataset, or taught by this training material. Prefer the most specific
   applicable activity; multiple values are expected. This is the primary DH-facet
   for discovery.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:subject
 domain_of:

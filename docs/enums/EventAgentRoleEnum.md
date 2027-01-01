@@ -14,7 +14,7 @@ _IDHI-governed roles for people and organizations involved in events. Choose the
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/EventAgentRoleEnum](https://idhi_placeholder/linkml/enum/EventAgentRoleEnum)
+URI: [idhi:enum/EventAgentRoleEnum](https://idh-index.org/linkml/enum/EventAgentRoleEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -53,7 +53,7 @@ URI: [idhi:enum/EventAgentRoleEnum](https://idhi_placeholder/linkml/enum/EventAg
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -68,7 +68,7 @@ name: EventAgentRoleEnum
 description: IDHI-governed roles for people and organizations involved in events.
   Choose the most specific role and use separate EventAgentRole instances for multiple
   capacities.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   ORGANIZER:

@@ -66,7 +66,7 @@ URI: [dcterms:extent](http://purl.org/dc/terms/extent)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: extent
 description: Quantitative measures of the dataset's size or scope, including total
   bytes and record, item, issue, image or file counts. Use one inlined Extent per
   measure and omit estimates that are too unreliable to support discovery or comparison.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:extent
 domain_of:

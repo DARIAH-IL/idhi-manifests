@@ -115,7 +115,7 @@ URI: [schema:Role](http://schema.org/Role)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -144,7 +144,7 @@ description: A person or organization involved in the containing Event in a defi
   event or programme. Use in Event.event_agent_roles for organizers, hosts, speakers,
   panelists, participants or sponsors; do not use it merely because an agent authored
   a publication presented at the event.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 slots:
 - event_agent
@@ -164,7 +164,7 @@ description: A person or organization involved in the containing Event in a defi
   event or programme. Use in Event.event_agent_roles for organizers, hosts, speakers,
   panelists, participants or sponsors; do not use it merely because an agent authored
   a publication presented at the event.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 attributes:
   event_agent:
@@ -172,7 +172,7 @@ attributes:
     description: The person or organization involved in the containing event (by IDHI
       URN). Use only in Event.event_agent_roles; do not duplicate the relationship
       on the Agent.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:agent
     owner: EventAgentRole
@@ -185,7 +185,7 @@ attributes:
     description: The capacity in which the agent is involved in the containing event.
       Choose the most specific applicable role and create separate relationships when
       the same agent has multiple roles.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:roleName
     owner: EventAgentRole
@@ -198,7 +198,7 @@ attributes:
     description: Start of the event, of the project's runtime, or of a relationship's
       validity, such as when participation, affiliation, maintenance responsibility
       or formal containment began.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:startDate
     owner: EventAgentRole
@@ -212,7 +212,7 @@ attributes:
     name: end_date
     description: End of the event, project runtime or relationship. Omit for ongoing
       relationships and open-ended projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:endDate
     owner: EventAgentRole

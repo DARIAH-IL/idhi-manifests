@@ -66,7 +66,7 @@ URI: [schema:coursePrerequisites](http://schema.org/coursePrerequisites)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ URI: [schema:coursePrerequisites](http://schema.org/coursePrerequisites)
 name: prerequisites
 description: Knowledge, skills, software or prior material learners should have before
   starting, expressed as multilingual text. Omit when no prerequisites apply.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:coursePrerequisites
 domain_of:

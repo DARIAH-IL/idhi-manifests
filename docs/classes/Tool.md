@@ -225,7 +225,7 @@ URI: [schema:SoftwareApplication](http://schema.org/SoftwareApplication)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -257,7 +257,7 @@ description: 'A reusable software tool, typically produced by a project. Use Too
   them with serves_datasets.'
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slots:
 - name
@@ -299,7 +299,7 @@ description: 'A reusable software tool, typically produced by a project. Use Too
   them with serves_datasets.'
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slot_usage:
   type:
@@ -317,7 +317,7 @@ attributes:
       LangString per available language and do not repeat a language. Prefer the official
       localized name for organizations; for projects, tools and services, use localized
       names supplied by the team rather than translating branded names without authority.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: skos:prefLabel
     owner: Tool
@@ -340,7 +340,7 @@ attributes:
     description: The publication, dataset, tool or training material's DOI persistent
       identifier. Record it whenever one exists; it is the preferred deduplication
       key and is supplementary to the IDHI URN.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: bibo:doi
     owner: Tool
@@ -357,7 +357,7 @@ attributes:
     name: tool_type
     description: The delivery form of the tool (web app, library, CLI...). Pick the
       single value describing how users primarily consume it.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:applicationCategory
     owner: Tool
@@ -367,7 +367,7 @@ attributes:
   code_repository:
     name: code_repository
     description: Source-code repository URL (GitHub, GitLab...), if open.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:codeRepository
     owner: Tool
@@ -379,7 +379,7 @@ attributes:
     description: Implementation languages, as technical labels such as Python or JavaScript.
       Use one value for each language in which the tool is implemented; do not use
       this slot for natural languages supported by the tool.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:programmingLanguage
     owner: Tool
@@ -392,7 +392,7 @@ attributes:
     description: The license under which the tool, dataset or training material is
       released. Required for anything advertised as reusable; omit only if genuinely
       unknown.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:license
     owner: Tool
@@ -405,7 +405,7 @@ attributes:
     name: documentation_url
     description: User or developer documentation for the tool or service (manual,
       wiki, API reference).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:softwareHelp
     owner: Tool
@@ -418,7 +418,7 @@ attributes:
     description: Further relevant web pages beyond the homepage (blog, social-media
       profile, registry entry, press coverage...). For records describing the same
       entity in other systems use same_as instead.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:page
     owner: Tool
@@ -435,7 +435,7 @@ attributes:
     name: contact_email
     description: A published contact address for the entity (office, team or service-desk
       mailbox). For a person's own addresses use 'emails'.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:email
     owner: Tool
@@ -453,7 +453,7 @@ attributes:
       tool, service or dataset, or taught by this training material. Prefer the most
       specific applicable activity; multiple values are expected. This is the primary
       DH-facet for discovery.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:subject
     owner: Tool
@@ -474,7 +474,7 @@ attributes:
       at the catalog Dataset rather than being modeled as a dataset itself. Use Project.uses_datasets
       for data a project merely consumes, Dataset.datasets for catalog aggregation
       and Dataset.derived_from for dataset-to-dataset provenance.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:servesDataset
     owner: Tool
@@ -488,7 +488,7 @@ attributes:
       role and optional dates. Define each contribution only on the resource; use
       publisher where supported for the organization formally releasing it and Project.project_participations
       for work described only at project level.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:contributor
     owner: Tool
@@ -503,7 +503,7 @@ attributes:
     name: type
     description: Discriminator identifying the record's class; used for polymorphic
       serialization and deserialization.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: rdf:type
     owner: Tool
@@ -520,7 +520,7 @@ attributes:
       \ is the lowercase snake_case class name; each concrete class enforces its own\
       \ token via slot_usage. External identifiers (ORCID, ROR, DOI...) are supplementary\
       \ and go in their dedicated slots — never here."
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:identifier
     identifier: true
@@ -537,7 +537,7 @@ attributes:
     name: description
     description: Multilingual free-text description (a few sentences aimed at index
       visitors, not internal notes).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:description
     owner: Tool
@@ -553,7 +553,7 @@ attributes:
       Use for a single image that must travel with the entity record; omit it when
       no image is available, and use homepage or additional_urls for externally hosted
       pages rather than encoding a URL here.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:image
     owner: Tool
@@ -563,7 +563,7 @@ attributes:
   homepage:
     name: homepage
     description: Public landing page of the entity, if one exists.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:homepage
     owner: Tool
@@ -575,7 +575,7 @@ attributes:
     description: URIs of records in OTHER systems describing the same real-world entity
       (Wikidata, PeriodO, GeoNames...). Use for linked-data alignment, not for the
       entity's own pages (use homepage).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:sameAs
     owner: Tool
@@ -589,7 +589,7 @@ attributes:
       top-level entity. Deliberately NOT a controlled enum, but prefer wording that
       matches a concept in an established ontology or thesaurus (e.g. Wikidata, Getty
       AAT, TaDiRAH) so tags can later be reconciled against it.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:keyword
     owner: Tool

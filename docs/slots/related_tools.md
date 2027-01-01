@@ -67,7 +67,7 @@ URI: [schema:about](http://schema.org/about)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -93,7 +93,7 @@ description: 'Tools that the containing resource centers on (by IDHI URN): those
   that is merely how the material was produced or how the service is delivered behind
   the scenes; the test is whether someone who found the tool would want this record
   returned alongside it.'
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:about
 domain_of:

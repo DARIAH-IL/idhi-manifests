@@ -14,7 +14,7 @@ _Kinds of organization. Canonical discriminator for Organization; pick the value
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/OrganizationTypeEnum](https://idhi_placeholder/linkml/enum/OrganizationTypeEnum)
+URI: [idhi:enum/OrganizationTypeEnum](https://idh-index.org/linkml/enum/OrganizationTypeEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -54,7 +54,7 @@ URI: [idhi:enum/OrganizationTypeEnum](https://idhi_placeholder/linkml/enum/Organ
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -68,7 +68,7 @@ URI: [idhi:enum/OrganizationTypeEnum](https://idhi_placeholder/linkml/enum/Organ
 name: OrganizationTypeEnum
 description: Kinds of organization. Canonical discriminator for Organization; pick
   the value matching the organization's PRIMARY nature.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   ACADEMIC_INSTITUTION:

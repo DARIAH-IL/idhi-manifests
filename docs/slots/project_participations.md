@@ -66,7 +66,7 @@ URI: [schema:participant](http://schema.org/participant)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: project_participations
 description: People involved in the containing project, as reified ProjectParticipation
   objects carrying participant, role and dates. Define each participation only here
   on its Project; do not duplicate it on the Person.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:participant
 domain_of:

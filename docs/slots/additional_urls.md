@@ -71,7 +71,7 @@ URI: [foaf:page](http://xmlns.com/foaf/0.1/page)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -94,7 +94,7 @@ name: additional_urls
 description: Further relevant web pages beyond the homepage (blog, social-media profile,
   registry entry, press coverage...). For records describing the same entity in other
   systems use same_as instead.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: foaf:page
 domain_of:

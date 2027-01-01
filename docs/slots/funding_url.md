@@ -65,7 +65,7 @@ URI: [schema:url](http://schema.org/url)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ name: funding_url
 description: Public landing page for the individual award or its authoritative funding
   record. Use the funding organization's homepage on the Organization record instead
   when no award-specific page exists.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:url
 domain_of:

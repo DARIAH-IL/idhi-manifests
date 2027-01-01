@@ -66,7 +66,7 @@ URI: [schema:producer](http://schema.org/producer)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -87,7 +87,7 @@ URI: [schema:producer](http://schema.org/producer)
 ```yaml
 name: outputs_tools
 description: Tools produced by this project (by id).
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:producer
 domain_of:

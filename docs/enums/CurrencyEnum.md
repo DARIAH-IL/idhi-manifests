@@ -14,7 +14,7 @@ _Currencies in which a funding award amount may be expressed, as ISO 4217 codes.
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/CurrencyEnum](https://idhi_placeholder/linkml/enum/CurrencyEnum)
+URI: [idhi:enum/CurrencyEnum](https://idh-index.org/linkml/enum/CurrencyEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -50,7 +50,7 @@ URI: [idhi:enum/CurrencyEnum](https://idhi_placeholder/linkml/enum/CurrencyEnum)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -65,7 +65,7 @@ name: CurrencyEnum
 description: Currencies in which a funding award amount may be expressed, as ISO 4217
   codes. The list covers the currencies relevant to IDHI records; extend it before
   recording an award in another currency.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   ILS:

@@ -5,7 +5,7 @@
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 @prefix frapo: <http://purl.org/cerif/frapo/> .
-@prefix idhi: <https://idhi_placeholder/linkml/> .
+@prefix idhi: <https://idh-index.org/linkml/> .
 @prefix linkml: <https://w3id.org/linkml/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix pav: <http://purl.org/pav/> .
@@ -21,44 +21,17 @@
 idhi:IndexContainer a owl:Class ;
     rdfs:label "IndexContainer" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:training_materials ],
+            owl:allValuesFrom idhi:Service ;
+            owl:onProperty idhi:services ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:organizations ],
+            owl:allValuesFrom idhi:TrainingMaterial ;
+            owl:onProperty idhi:training_materials ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:Organization ;
             owl:onProperty idhi:organizations ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Tool ;
-            owl:onProperty idhi:tools ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:events ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Person ;
-            owl:onProperty idhi:persons ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Service ;
-            owl:onProperty idhi:services ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:datasets ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:persons ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:publications ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Event ;
-            owl:onProperty idhi:events ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Publication ;
-            owl:onProperty idhi:publications ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:services ],
+            owl:onProperty idhi:training_materials ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:tools ],
@@ -72,8 +45,35 @@ idhi:IndexContainer a owl:Class ;
             owl:allValuesFrom idhi:Project ;
             owl:onProperty idhi:projects ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:TrainingMaterial ;
-            owl:onProperty idhi:training_materials ] ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:events ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:persons ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:datasets ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:services ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:organizations ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Tool ;
+            owl:onProperty idhi:tools ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Event ;
+            owl:onProperty idhi:events ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:publications ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Person ;
+            owl:onProperty idhi:persons ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Publication ;
+            owl:onProperty idhi:publications ] ;
     skos:definition "Top-level holder for all IDHI records. Big entities live exactly once in these lists; everything else references them by their IDHI URN." ;
     skos:inScheme idhi:idhi .
 
@@ -81,7 +81,7 @@ idhi:idhi.owl.ttl a owl:Ontology ;
     rdfs:label "idhi" ;
     dcterms:license "https://creativecommons.org/publicdomain/zero/1.0/" ;
     dcterms:title "Israeli Digital Humanities Index Schema" ;
-    pav:version "1.3.0" ;
+    pav:version "1.4.0" ;
     skos:definition "A LinkML schema for an index of Digital Humanities (DH) research in Israel. Entities and properties reuse established vocabularies (FOAF, schema.org, Dublin Core Terms, BIBO, DCAT, PROV, EDM, SKOS, CERIF); DH projects are classified with TaDiRAH 2.0 research-activity concepts (dynamic enum over the full taxonomy). Free text supports any syntactically valid BCP-47 language tag. All entities are identified by IDHI URNs (idhi:<class>:<shortid>); external PIDs are supplementary." .
 
 coar:1YTN-RJZE a owl:Class ;
@@ -861,102 +861,102 @@ xsd:base64Binary a rdfs:Datatype .
     rdfs:subClassOf idhi:ProjectRoleEnum ;
     skos:definition "An external mentor or advisory-board member providing ongoing guidance; use CONSULTANT for bounded professional work with a defined deliverable." .
 
-<https://idhi_placeholder/linkml/AuthorshipRoleEnum#AUTHOR> a owl:Class ;
+<https://idh-index.org/linkml/AuthorshipRoleEnum#AUTHOR> a owl:Class ;
     rdfs:label "AUTHOR" ;
     rdfs:subClassOf idhi:AuthorshipRoleEnum ;
     skos:definition "Byline author (the default)." .
 
-<https://idhi_placeholder/linkml/AuthorshipRoleEnum#CONTRIBUTOR> a owl:Class ;
+<https://idh-index.org/linkml/AuthorshipRoleEnum#CONTRIBUTOR> a owl:Class ;
     rdfs:label "CONTRIBUTOR" ;
     rdfs:subClassOf idhi:AuthorshipRoleEnum ;
     skos:definition "Named non-byline contribution." .
 
-<https://idhi_placeholder/linkml/AuthorshipRoleEnum#EDITOR> a owl:Class ;
+<https://idh-index.org/linkml/AuthorshipRoleEnum#EDITOR> a owl:Class ;
     rdfs:label "EDITOR" ;
     rdfs:subClassOf idhi:AuthorshipRoleEnum ;
     skos:definition "Editor of a volume or collection." .
 
-<https://idhi_placeholder/linkml/AuthorshipRoleEnum#TRANSLATOR> a owl:Class ;
+<https://idh-index.org/linkml/AuthorshipRoleEnum#TRANSLATOR> a owl:Class ;
     rdfs:label "TRANSLATOR" ;
     rdfs:subClassOf idhi:AuthorshipRoleEnum ;
     skos:definition "Translator of the work." .
 
-<https://idhi_placeholder/linkml/DatasetTypeEnum#ANNOTATION_SET> a owl:Class ;
+<https://idh-index.org/linkml/DatasetTypeEnum#ANNOTATION_SET> a owl:Class ;
     rdfs:label "ANNOTATION_SET" ;
     rdfs:subClassOf idhi:DatasetTypeEnum ;
     skos:definition "Standalone annotations, labels or enrichments applied to other data; use CORPUS when annotations are inseparable from the primary collected content." .
 
-<https://idhi_placeholder/linkml/DatasetTypeEnum#CORPUS> a owl:Class ;
+<https://idh-index.org/linkml/DatasetTypeEnum#CORPUS> a owl:Class ;
     rdfs:label "CORPUS" ;
     rdfs:subClassOf idhi:DatasetTypeEnum ;
     skos:definition "A curated collection of texts, images, recordings or records assembled primarily for research or computational analysis; use IMAGE_COLLECTION when images are the defining intellectual form." .
 
-<https://idhi_placeholder/linkml/DatasetTypeEnum#DATABASE> a owl:Class ;
+<https://idh-index.org/linkml/DatasetTypeEnum#DATABASE> a owl:Class ;
     rdfs:label "DATABASE" ;
     rdfs:subClassOf idhi:DatasetTypeEnum ;
     skos:definition "Structured records designed primarily for querying and ongoing data management; use GAZETTEER for place-centered authority data and METADATA_CATALOG for records describing other resources." .
 
-<https://idhi_placeholder/linkml/DatasetTypeEnum#DIGITAL_EDITION> a owl:Class ;
+<https://idh-index.org/linkml/DatasetTypeEnum#DIGITAL_EDITION> a owl:Class ;
     rdfs:label "DIGITAL_EDITION" ;
     rdfs:subClassOf idhi:DatasetTypeEnum ;
     skos:definition "A scholarly or documentary edition whose edited texts, apparatus or aligned versions are delivered digitally; use CORPUS for a collection intended primarily for analysis rather than editorial presentation." .
 
-<https://idhi_placeholder/linkml/DatasetTypeEnum#GAZETTEER> a owl:Class ;
+<https://idh-index.org/linkml/DatasetTypeEnum#GAZETTEER> a owl:Class ;
     rdfs:label "GAZETTEER" ;
     rdfs:subClassOf idhi:DatasetTypeEnum ;
     skos:definition "Structured place-name or geographic authority data connecting names, places and often historical attestations; use DATABASE for non-geographic structured data." .
 
-<https://idhi_placeholder/linkml/DatasetTypeEnum#IMAGE_COLLECTION> a owl:Class ;
+<https://idh-index.org/linkml/DatasetTypeEnum#IMAGE_COLLECTION> a owl:Class ;
     rdfs:label "IMAGE_COLLECTION" ;
     rdfs:subClassOf idhi:DatasetTypeEnum ;
     skos:definition "A curated collection whose primary research objects are digital images; use CORPUS when images are one modality in an analytically assembled corpus." .
 
-<https://idhi_placeholder/linkml/DatasetTypeEnum#METADATA_CATALOG> a owl:Class ;
+<https://idh-index.org/linkml/DatasetTypeEnum#METADATA_CATALOG> a owl:Class ;
     rdfs:label "METADATA_CATALOG" ;
     rdfs:subClassOf idhi:DatasetTypeEnum ;
     skos:definition "Metadata records whose primary purpose is to describe or aggregate other resources; use datasets to link the datasets it catalogs and DATABASE for non-catalog structured records. Where the catalog is also browsable or queryable software, keep this record for the records themselves and register the interface as a Tool pointing back with serves_datasets." .
 
-<https://idhi_placeholder/linkml/DatasetTypeEnum#OTHER_RESEARCH_DATA> a owl:Class ;
+<https://idh-index.org/linkml/DatasetTypeEnum#OTHER_RESEARCH_DATA> a owl:Class ;
     rdfs:label "OTHER_RESEARCH_DATA" ;
     rdfs:subClassOf idhi:DatasetTypeEnum ;
     skos:definition "Research data that fits none of the more specific forms; use only after the digital-edition, corpus, database, gazetteer, image-collection, annotation-set and metadata-catalog values have been considered." .
 
-<https://idhi_placeholder/linkml/EventAgentRoleEnum#HOST> a owl:Class ;
+<https://idh-index.org/linkml/EventAgentRoleEnum#HOST> a owl:Class ;
     rdfs:label "HOST" ;
     rdfs:subClassOf idhi:EventAgentRoleEnum ;
     skos:definition "Provides the event's venue or institutional home without necessarily organizing its programme. No established controlled concept precisely distinguishes this role from organizer." .
 
-<https://idhi_placeholder/linkml/EventAgentRoleEnum#PANELIST> a owl:Class ;
+<https://idh-index.org/linkml/EventAgentRoleEnum#PANELIST> a owl:Class ;
     rdfs:label "PANELIST" ;
     rdfs:subClassOf idhi:EventAgentRoleEnum ;
     skos:definition "Participates as a named member of a panel; use SPEAKER for a standalone talk and PARTICIPANT for another active capacity." .
 
-<https://idhi_placeholder/linkml/EventAgentRoleEnum#SPEAKER> a owl:Class ;
+<https://idh-index.org/linkml/EventAgentRoleEnum#SPEAKER> a owl:Class ;
     rdfs:label "SPEAKER" ;
     rdfs:subClassOf idhi:EventAgentRoleEnum ;
     skos:definition "Delivers a lecture, presentation or other individual spoken contribution; use PANELIST for participation in a panel discussion." .
 
-<https://idhi_placeholder/linkml/EventTypeEnum#EXHIBITION> a owl:Class ;
+<https://idh-index.org/linkml/EventTypeEnum#EXHIBITION> a owl:Class ;
     rdfs:label "EXHIBITION" ;
     rdfs:subClassOf idhi:EventTypeEnum ;
     skos:definition "A curated public display (physical or digital)." .
 
-<https://idhi_placeholder/linkml/EventTypeEnum#HACKATHON> a owl:Class ;
+<https://idh-index.org/linkml/EventTypeEnum#HACKATHON> a owl:Class ;
     rdfs:label "HACKATHON" ;
     rdfs:subClassOf idhi:EventTypeEnum ;
     skos:definition "A time-boxed collaborative building event." .
 
-<https://idhi_placeholder/linkml/EventTypeEnum#LECTURE> a owl:Class ;
+<https://idh-index.org/linkml/EventTypeEnum#LECTURE> a owl:Class ;
     rdfs:label "LECTURE" ;
     rdfs:subClassOf idhi:EventTypeEnum ;
     skos:definition "A single public or academic talk." .
 
-<https://idhi_placeholder/linkml/EventTypeEnum#SEMINAR> a owl:Class ;
+<https://idh-index.org/linkml/EventTypeEnum#SEMINAR> a owl:Class ;
     rdfs:label "SEMINAR" ;
     rdfs:subClassOf idhi:EventTypeEnum ;
     skos:definition "A recurring or one-off academic seminar session." .
 
-<https://idhi_placeholder/linkml/EventTypeEnum#WORKSHOP> a owl:Class ;
+<https://idh-index.org/linkml/EventTypeEnum#WORKSHOP> a owl:Class ;
     rdfs:label "WORKSHOP" ;
     rdfs:subClassOf idhi:EventTypeEnum ;
     skos:definition "A hands-on or small-group working meeting." .
@@ -964,20 +964,20 @@ xsd:base64Binary a rdfs:Datatype .
 idhi:Extent a owl:Class ;
     rdfs:label "Extent" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:quantity ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:quantity ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:decimal ;
+            owl:onProperty idhi:quantity ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
             owl:onProperty idhi:quantity ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:LangString ;
             owl:onProperty idhi:unit ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
-            owl:onProperty idhi:unit ] ;
+            owl:onProperty idhi:unit ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:quantity ] ;
     skos:definition "A quantitative measure of a dataset's size or scope, expressed as a numeric quantity and one or more localized unit labels. Use one Extent for each independently useful measure, including bytes, records, files, images or duration; do not combine multiple measures or explanatory prose in one instance." ;
     skos:exactMatch schema1:QuantitativeValue ;
     skos:inScheme idhi:idhi .
@@ -985,200 +985,200 @@ idhi:Extent a owl:Class ;
 idhi:Funding a owl:Class ;
     rdfs:label "Funding" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:start_date ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:date ;
             owl:onProperty idhi:start_date ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:grant_name ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:grant_number ],
+            owl:onProperty idhi:end_date ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Organization ;
-            owl:onProperty idhi:funding_organization ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:funding_currency ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:funding_amount ],
+            owl:allValuesFrom xsd:date ;
+            owl:onProperty idhi:end_date ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:grant_number ],
         [ a owl:Restriction ;
-            owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:end_date ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:funding_url ],
+            owl:onProperty idhi:funding_currency ],
         [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:funding_url ],
+            owl:allValuesFrom xsd:float ;
+            owl:onProperty idhi:funding_amount ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:funding_organization ],
+            owl:onProperty idhi:funding_currency ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:grant_name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:funding_amount ],
+            owl:onProperty idhi:funding_url ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:grant_number ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:funding_program ],
-        [ a owl:Restriction ;
             owl:allValuesFrom idhi:LangString ;
             owl:onProperty idhi:funding_program ],
         [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:grant_name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:start_date ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:funding_organization ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Organization ;
+            owl:onProperty idhi:funding_organization ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:funding_amount ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:funding_url ],
+        [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:end_date ],
+            owl:onProperty idhi:grant_name ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:CurrencyEnum ;
             owl:onProperty idhi:funding_currency ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:funding_currency ],
+            owl:onProperty idhi:grant_number ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:funding_url ],
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:funding_organization ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:minCardinality 0 ;
             owl:onProperty idhi:end_date ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:funding_program ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:start_date ],
         [ a owl:Restriction ;
-            owl:allValuesFrom xsd:float ;
-            owl:onProperty idhi:funding_amount ],
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:funding_url ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:funding_organization ] ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:funding_amount ] ;
     skos:definition "A distinct funding award for a project, identifying the organization that provides it and recording available award metadata and its funding period. This is the only place to record a project's funder; do not add a funder role in organization_roles. It is inlined within the funded Project and has no independent ID." ;
     skos:exactMatch schema1:MonetaryGrant ;
     skos:inScheme idhi:idhi .
 
-<https://idhi_placeholder/linkml/FundingStatusEnum#ACTIVE_GRANT_FUNDING> a owl:Class ;
+<https://idh-index.org/linkml/FundingStatusEnum#ACTIVE_GRANT_FUNDING> a owl:Class ;
     rdfs:label "ACTIVE_GRANT_FUNDING" ;
     rdfs:subClassOf idhi:FundingStatusEnum ;
     skos:definition "A current time-bounded grant or award is the project's primary support; use INSTITUTIONALLY_SUSTAINED for ongoing core institutional support." .
 
-<https://idhi_placeholder/linkml/FundingStatusEnum#INSTITUTIONALLY_SUSTAINED> a owl:Class ;
+<https://idh-index.org/linkml/FundingStatusEnum#INSTITUTIONALLY_SUSTAINED> a owl:Class ;
     rdfs:label "INSTITUTIONALLY_SUSTAINED" ;
     rdfs:subClassOf idhi:FundingStatusEnum ;
     skos:definition "An organization sustains the project through ongoing core resources rather than a distinct active grant; use IN_KIND_ONLY when support is limited to contributed facilities, staff time or services." .
 
-<https://idhi_placeholder/linkml/FundingStatusEnum#IN_KIND_ONLY> a owl:Class ;
+<https://idh-index.org/linkml/FundingStatusEnum#IN_KIND_ONLY> a owl:Class ;
     rdfs:label "IN_KIND_ONLY" ;
     rdfs:subClassOf idhi:FundingStatusEnum ;
     skos:definition "The project currently receives non-cash support such as facilities, hosting, staff time or services but no direct funding; use VOLUNTEER_RUN when unpaid individual labor is the primary support." .
 
-<https://idhi_placeholder/linkml/FundingStatusEnum#UNFUNDED> a owl:Class ;
+<https://idh-index.org/linkml/FundingStatusEnum#UNFUNDED> a owl:Class ;
     rdfs:label "UNFUNDED" ;
     rdfs:subClassOf idhi:FundingStatusEnum ;
     skos:definition "The project currently has neither direct funding nor material institutional, in-kind or volunteer support; do not use this merely because a past grant has ended if active maintenance continues under another model." .
 
-<https://idhi_placeholder/linkml/FundingStatusEnum#VOLUNTEER_RUN> a owl:Class ;
+<https://idh-index.org/linkml/FundingStatusEnum#VOLUNTEER_RUN> a owl:Class ;
     rdfs:label "VOLUNTEER_RUN" ;
     rdfs:subClassOf idhi:FundingStatusEnum ;
     skos:definition "The project is currently developed or maintained primarily through unpaid individual labor; past seed grants should still be recorded separately in funding." .
 
-<https://idhi_placeholder/linkml/OrgProjectRoleEnum#COORDINATOR> a owl:Class ;
+<https://idh-index.org/linkml/OrgProjectRoleEnum#COORDINATOR> a owl:Class ;
     rdfs:label "COORDINATOR" ;
     rdfs:subClassOf idhi:OrgProjectRoleEnum ;
     skos:definition "Leads/coordinates the project or consortium." .
 
-<https://idhi_placeholder/linkml/OrgProjectRoleEnum#HOST> a owl:Class ;
+<https://idh-index.org/linkml/OrgProjectRoleEnum#HOST> a owl:Class ;
     rdfs:label "HOST" ;
     rdfs:subClassOf idhi:OrgProjectRoleEnum ;
     skos:definition "Provides the institutional/administrative home." .
 
-<https://idhi_placeholder/linkml/OrgProjectRoleEnum#PARTNER> a owl:Class ;
+<https://idh-index.org/linkml/OrgProjectRoleEnum#PARTNER> a owl:Class ;
     rdfs:label "PARTNER" ;
     rdfs:subClassOf idhi:OrgProjectRoleEnum ;
     skos:definition "Contributes work as a consortium member." .
 
-<https://idhi_placeholder/linkml/OrganizationStructureRoleEnum#HOST> a owl:Class ;
+<https://idh-index.org/linkml/OrganizationStructureRoleEnum#HOST> a owl:Class ;
     rdfs:label "HOST" ;
     rdfs:subClassOf idhi:OrganizationStructureRoleEnum ;
     skos:definition "The parent provides the sub-organization's institutional or operational home; use OWNER instead when only legal or administrative ownership is asserted. No established controlled concept precisely captures this host role." .
 
-<https://idhi_placeholder/linkml/OrganizationTypeEnum#GLAM_INSTITUTION> a owl:Class ;
+<https://idh-index.org/linkml/OrganizationTypeEnum#GLAM_INSTITUTION> a owl:Class ;
     rdfs:label "GLAM_INSTITUTION" ;
     rdfs:subClassOf idhi:OrganizationTypeEnum ;
     skos:definition "A gallery, library, archive or museum." .
 
-<https://idhi_placeholder/linkml/OrganizationTypeEnum#INFORMAL_GROUP> a owl:Class ;
+<https://idh-index.org/linkml/OrganizationTypeEnum#INFORMAL_GROUP> a owl:Class ;
     rdfs:label "INFORMAL_GROUP" ;
     rdfs:subClassOf idhi:OrganizationTypeEnum ;
     skos:definition "A named collective without formal incorporation or institutional status. Use this only when the collective itself needs an Organization record; represent independent practitioners as Person records, and leave a project host-less when no organization hosts it. No established organization-type term captures this distinction closely enough for an external meaning." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#ADVISOR> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#ADVISOR> a owl:Class ;
     rdfs:label "ADVISOR" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person with a formal ongoing advisory relationship to the organization; use ProjectParticipation for advice limited to a project and CONTRACTOR for bounded paid professional work." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#AFFILIATE> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#AFFILIATE> a owl:Class ;
     rdfs:label "AFFILIATE" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person with a formal organizational association that is neither employment, enrollment, membership, fellowship nor another listed role; do not use for informal collaboration or project-only participation." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#CONTRACTOR> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#CONTRACTOR> a owl:Class ;
     rdfs:label "CONTRACTOR" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person engaged by the organization under an external service or independent-work contract; use EMPLOYEE for staff employment and ADVISOR for an ongoing advisory appointment." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#EMPLOYEE> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#EMPLOYEE> a owl:Class ;
     rdfs:label "EMPLOYEE" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person employed by the organization when no more specific affiliation role applies; use FACULTY or RESEARCHER for those appointments and CONTRACTOR for external contract work." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#FACULTY> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#FACULTY> a owl:Class ;
     rdfs:label "FACULTY" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person holding a faculty appointment of any academic rank; use this instead of EMPLOYEE even when the appointment includes research, and use RESEARCHER for non-faculty research staff." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#FELLOW> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#FELLOW> a owl:Class ;
     rdfs:label "FELLOW" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person holding a formally designated fellowship at the organization; use RESEARCHER or STUDENT when no fellowship status exists and MEMBER for membership without a fellowship appointment." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#FOUNDER> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#FOUNDER> a owl:Class ;
     rdfs:label "FOUNDER" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person who established or co-established the organization; record OWNER separately when they also hold ownership, and do not use for someone who merely joined early." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#INTERN> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#INTERN> a owl:Class ;
     rdfs:label "INTERN" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person in a time-limited supervised training or work-placement role; do not use merely because an enrolled student works on a project." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#MEMBER> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#MEMBER> a owl:Class ;
     rdfs:label "MEMBER" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A formal member of a center, lab, society or similar organization when no more specific affiliation role applies; do not use as a generic substitute for employment or informal participation." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#OWNER> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#OWNER> a owl:Class ;
     rdfs:label "OWNER" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person with a formal legal or equity ownership interest in the organization; record FOUNDER separately when they also established it, and do not use for managerial responsibility without ownership." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#RESEARCHER> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#RESEARCHER> a owl:Class ;
     rdfs:label "RESEARCHER" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person holding a non-faculty research appointment, including a research associate or postdoctoral position; use FACULTY for faculty and ProjectParticipation for research performed only within a particular project." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#STUDENT> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#STUDENT> a owl:Class ;
     rdfs:label "STUDENT" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person formally enrolled at the organization; use INTERN when the organizational relationship is specifically a training placement rather than ordinary enrollment." .
 
-<https://idhi_placeholder/linkml/PersonOrgRoleEnum#VOLUNTEER> a owl:Class ;
+<https://idh-index.org/linkml/PersonOrgRoleEnum#VOLUNTEER> a owl:Class ;
     rdfs:label "VOLUNTEER" ;
     rdfs:subClassOf idhi:PersonOrgRoleEnum ;
     skos:definition "A person formally contributing unpaid service to the organization; use MEMBER when the relationship is membership without a defined volunteer role." .
@@ -1186,62 +1186,26 @@ idhi:Funding a owl:Class ;
 idhi:Project a owl:Class ;
     rdfs:label "Project" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:studied_places ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:start_date ],
+            owl:onProperty idhi:funding_status ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:DigitalHumanitiesActivityEnum ;
-            owl:onProperty idhi:digital_humanities_activities ],
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:type ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:uses_datasets ],
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:id ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:outputs_datasets ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:organization_roles ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:studied_periods ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Publication ;
-            owl:onProperty idhi:outputs_publications ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:end_date ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:funding_status ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:start_date ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty idhi:outputs_tools ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:end_date ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:digital_humanities_activities ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
             owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Publication ;
+            owl:onProperty idhi:outputs_publications ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:FundingStatusEnum ;
             owl:onProperty idhi:funding_status ],
@@ -1249,35 +1213,118 @@ idhi:Project a owl:Class ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:end_date ],
         [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Tool ;
+            owl:onProperty idhi:uses_tools ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:project_participations ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:organization_roles ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Service ;
+            owl:onProperty idhi:uses_services ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:additional_urls ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:OrganizationProjectRole ;
+            owl:onProperty idhi:organization_roles ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:studied_places ],
+        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:research_disciplines ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:funding_status ],
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:type ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:ProjectParticipation ;
             owl:onProperty idhi:project_participations ],
         [ a owl:Restriction ;
+            owl:allValuesFrom xsd:date ;
+            owl:onProperty idhi:start_date ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:funding_status ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:studied_periods ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:date ;
+            owl:onProperty idhi:end_date ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:additional_urls ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:studied_periods ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:uses_tools ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:end_date ],
+        [ a owl:Restriction ;
             owl:allValuesFrom idhi:Dataset ;
             owl:onProperty idhi:uses_datasets ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:funding ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:start_date ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:studied_places ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "idhi:Project" ] ) ] ;
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:start_date ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:uses_services ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:digital_humanities_activities ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:outputs_publications ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Dataset ;
+            owl:onProperty idhi:outputs_datasets ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:contact_email ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:project_participations ],
+            owl:onProperty idhi:outputs_training_materials ],
         [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:additional_urls ],
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:uses_datasets ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:type ],
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:research_disciplines ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Funding ;
+            owl:onProperty idhi:funding ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:DigitalHumanitiesActivityEnum ;
+            owl:onProperty idhi:digital_humanities_activities ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:TrainingMaterial ;
             owl:onProperty idhi:outputs_training_materials ],
@@ -1285,144 +1332,97 @@ idhi:Project a owl:Class ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:name ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:additional_urls ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:studied_places ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:uses_services ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Tool ;
-            owl:onProperty idhi:uses_tools ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:start_date ],
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:name ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:Tool ;
             owl:onProperty idhi:outputs_tools ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:uses_tools ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:OrganizationProjectRole ;
-            owl:onProperty idhi:organization_roles ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Service ;
-            owl:onProperty idhi:uses_services ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Dataset ;
-            owl:onProperty idhi:outputs_datasets ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Funding ;
-            owl:onProperty idhi:funding ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:research_disciplines ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:outputs_training_materials ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "idhi:Project" ] ) ] ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:outputs_publications ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:studied_periods ],
         idhi:Entity ;
     skos:definition "A Digital Humanities research project, classified by its research activities and disciplines. This is the central entity of the index; people, organizations, outputs and studied periods/places all hang off it." ;
     skos:exactMatch foaf:Project ;
     skos:inScheme idhi:idhi .
 
-<https://idhi_placeholder/linkml/ProjectRoleEnum#CONSULTANT> a owl:Class ;
+<https://idh-index.org/linkml/ProjectRoleEnum#CONSULTANT> a owl:Class ;
     rdfs:label "CONSULTANT" ;
     rdfs:subClassOf idhi:ProjectRoleEnum ;
     skos:definition "An external specialist engaged for bounded professional work, such as designing an initial data model. Use ADVISOR for mentorship or board guidance and CONTRIBUTOR only when the work cannot be described more specifically; no established CRediT role exactly matches consultancy." .
 
-<https://idhi_placeholder/linkml/ProjectRoleEnum#CONTRIBUTOR> a owl:Class ;
+<https://idh-index.org/linkml/ProjectRoleEnum#CONTRIBUTOR> a owl:Class ;
     rdfs:label "CONTRIBUTOR" ;
     rdfs:subClassOf idhi:ProjectRoleEnum ;
     skos:definition "Fallback for any other named involvement." .
 
-<https://idhi_placeholder/linkml/ProjectRoleEnum#CO_PI> a owl:Class ;
+<https://idh-index.org/linkml/ProjectRoleEnum#CO_PI> a owl:Class ;
     rdfs:label "CO_PI" ;
     rdfs:subClassOf idhi:ProjectRoleEnum ;
     skos:definition "A formally designated co-principal investigator." .
 
-<https://idhi_placeholder/linkml/ProjectRoleEnum#PRINCIPAL_INVESTIGATOR> a owl:Class ;
+<https://idh-index.org/linkml/ProjectRoleEnum#PRINCIPAL_INVESTIGATOR> a owl:Class ;
     rdfs:label "PRINCIPAL_INVESTIGATOR" ;
     rdfs:subClassOf idhi:ProjectRoleEnum ;
     skos:definition "The formally designated lead researcher (PI)." .
 
-<https://idhi_placeholder/linkml/ProjectRoleEnum#STUDENT> a owl:Class ;
+<https://idh-index.org/linkml/ProjectRoleEnum#STUDENT> a owl:Class ;
     rdfs:label "STUDENT" ;
     rdfs:subClassOf idhi:ProjectRoleEnum ;
     skos:definition "An enrolled student (BA/MA/PhD) working on the project in any capacity — student status takes precedence over task." .
 
-<https://idhi_placeholder/linkml/ToolServiceTypeEnum#API_SERVICE> a owl:Class ;
+<https://idh-index.org/linkml/ToolServiceTypeEnum#API_SERVICE> a owl:Class ;
     rdfs:label "API_SERVICE" ;
     rdfs:subClassOf idhi:ToolServiceTypeEnum ;
     skos:definition "A programmatic service accessed over the network." .
 
-<https://idhi_placeholder/linkml/ToolServiceTypeEnum#COMMAND_LINE_TOOL> a owl:Class ;
+<https://idh-index.org/linkml/ToolServiceTypeEnum#COMMAND_LINE_TOOL> a owl:Class ;
     rdfs:label "COMMAND_LINE_TOOL" ;
     rdfs:subClassOf idhi:ToolServiceTypeEnum ;
     skos:definition "Software operated from a terminal." .
 
-<https://idhi_placeholder/linkml/ToolServiceTypeEnum#CONSULTING_SERVICE> a owl:Class ;
+<https://idh-index.org/linkml/ToolServiceTypeEnum#CONSULTING_SERVICE> a owl:Class ;
     rdfs:label "CONSULTING_SERVICE" ;
     rdfs:subClassOf idhi:ToolServiceTypeEnum ;
     skos:definition "Human-mediated expertise (methods, data, tech advice)." .
 
-<https://idhi_placeholder/linkml/ToolServiceTypeEnum#DATABASE> a owl:Class ;
+<https://idh-index.org/linkml/ToolServiceTypeEnum#DATABASE> a owl:Class ;
     rdfs:label "DATABASE" ;
     rdfs:subClassOf idhi:ToolServiceTypeEnum ;
     skos:definition "A queryable data system offered as a tool." .
 
-<https://idhi_placeholder/linkml/ToolServiceTypeEnum#DESKTOP_APPLICATION> a owl:Class ;
+<https://idh-index.org/linkml/ToolServiceTypeEnum#DESKTOP_APPLICATION> a owl:Class ;
     rdfs:label "DESKTOP_APPLICATION" ;
     rdfs:subClassOf idhi:ToolServiceTypeEnum ;
     skos:definition "Software installed on a user's machine." .
 
-<https://idhi_placeholder/linkml/ToolServiceTypeEnum#DIGITIZATION_SERVICE> a owl:Class ;
+<https://idh-index.org/linkml/ToolServiceTypeEnum#DIGITIZATION_SERVICE> a owl:Class ;
     rdfs:label "DIGITIZATION_SERVICE" ;
     rdfs:subClassOf idhi:ToolServiceTypeEnum ;
     skos:definition "Human-mediated digitization (scanning, imaging, OCR)." .
 
-<https://idhi_placeholder/linkml/ToolServiceTypeEnum#LIBRARY> a owl:Class ;
+<https://idh-index.org/linkml/ToolServiceTypeEnum#LIBRARY> a owl:Class ;
     rdfs:label "LIBRARY" ;
     rdfs:subClassOf idhi:ToolServiceTypeEnum ;
     skos:definition "A code library/package imported by other software." .
 
-<https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#COURSE_MATERIAL> a owl:Class ;
+<https://idh-index.org/linkml/TrainingMaterialTypeEnum#COURSE_MATERIAL> a owl:Class ;
     rdfs:label "COURSE_MATERIAL" ;
     rdfs:subClassOf idhi:TrainingMaterialTypeEnum ;
     skos:definition "A syllabus, module collection or resource pack supporting a structured course; use LESSON for one bounded instructional unit." .
 
-<https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#LESSON> a owl:Class ;
+<https://idh-index.org/linkml/TrainingMaterialTypeEnum#LESSON> a owl:Class ;
     rdfs:label "LESSON" ;
     rdfs:subClassOf idhi:TrainingMaterialTypeEnum ;
     skos:definition "A bounded unit designed to achieve learning outcomes; use TUTORIAL for primarily procedural, step-by-step guidance." .
 
-<https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#OTHER_DIDACTIC_RESOURCE> a owl:Class ;
+<https://idh-index.org/linkml/TrainingMaterialTypeEnum#OTHER_DIDACTIC_RESOURCE> a owl:Class ;
     rdfs:label "OTHER_DIDACTIC_RESOURCE" ;
     rdfs:subClassOf idhi:TrainingMaterialTypeEnum ;
     skos:definition "A teaching resource that fits none of the more specific forms; use only after the specific values have been considered." .
 
-<https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#SELF_PACED_EXERCISE> a owl:Class ;
+<https://idh-index.org/linkml/TrainingMaterialTypeEnum#SELF_PACED_EXERCISE> a owl:Class ;
     rdfs:label "SELF_PACED_EXERCISE" ;
     rdfs:subClassOf idhi:TrainingMaterialTypeEnum ;
     skos:definition "A practical activity intended for independent completion; use TUTORIAL when guided explanation rather than learner practice is primary." .
 
-<https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#WORKSHOP_MATERIAL> a owl:Class ;
+<https://idh-index.org/linkml/TrainingMaterialTypeEnum#WORKSHOP_MATERIAL> a owl:Class ;
     rdfs:label "WORKSHOP_MATERIAL" ;
     rdfs:subClassOf idhi:TrainingMaterialTypeEnum ;
     skos:definition "Exercises, slides or instructions designed for a facilitated workshop; use COURSE_MATERIAL for a longer structured course." .
@@ -2730,10 +2730,7 @@ tadirah:writing a owl:Class ;
 idhi:Affiliation a owl:Class ;
     rdfs:label "Affiliation" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom idhi:PersonOrgRoleEnum ;
-            owl:onProperty idhi:affiliation_role ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:minCardinality 0 ;
             owl:onProperty idhi:affiliation_role ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
@@ -2745,7 +2742,10 @@ idhi:Affiliation a owl:Class ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:organization ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:affiliation_role ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:PersonOrgRoleEnum ;
             owl:onProperty idhi:affiliation_role ],
         idhi:Relationship ;
     skos:definition "A person's formal relationship with an organization, nested in a Person so the person is inferred from the containing record. Use in Person.affiliations for employment, faculty, study, membership, ownership and other organization-level statuses independent of any project; do not provide the containing person's ID in the relationship." ;
@@ -2758,7 +2758,19 @@ idhi:Authorship a owl:Class ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:author_order ],
         [ a owl:Restriction ;
+            owl:allValuesFrom idhi:AuthorshipRoleEnum ;
+            owl:onProperty idhi:authorship_role ],
+        [ a owl:Restriction ;
             owl:allValuesFrom idhi:Person ;
+            owl:onProperty idhi:author ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:integer ;
+            owl:onProperty idhi:author_order ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:author_order ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
             owl:onProperty idhi:author ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
@@ -2768,18 +2780,6 @@ idhi:Authorship a owl:Class ;
             owl:onProperty idhi:authorship_role ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:author ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:AuthorshipRoleEnum ;
-            owl:onProperty idhi:authorship_role ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:author_order ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:integer ;
-            owl:onProperty idhi:author_order ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
             owl:onProperty idhi:author ],
         idhi:Relationship ;
     skos:definition "A person's contribution nested in a Publication, so the publication is inferred from the containing record. Use one instance per author in Publication.authorships and do not define authorship in Person; author_order preserves the byline sequence with 1 as the first author." ;
@@ -2790,21 +2790,21 @@ idhi:EventAgentRole a owl:Class ;
     rdfs:label "EventAgentRole" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty idhi:event_agent ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
             owl:onProperty idhi:event_agent_role ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Agent ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:event_agent_role ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
             owl:onProperty idhi:event_agent ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:EventAgentRoleEnum ;
             owl:onProperty idhi:event_agent_role ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:event_agent_role ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:event_agent ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:allValuesFrom idhi:Agent ;
             owl:onProperty idhi:event_agent ],
         idhi:Relationship ;
     skos:definition "A person or organization involved in the containing Event in a defined capacity, with optional dates when the involvement covers only part of a multi-day event or programme. Use in Event.event_agent_roles for organizers, hosts, speakers, panelists, participants or sponsors; do not use it merely because an agent authored a publication presented at the event." ;
@@ -2814,19 +2814,19 @@ idhi:EventAgentRole a owl:Class ;
 idhi:OrganizationProjectRole a owl:Class ;
     rdfs:label "OrganizationProjectRole" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 1 ;
+            owl:allValuesFrom idhi:Organization ;
             owl:onProperty idhi:organization ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:organization ],
+            owl:onProperty idhi:org_project_role ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:org_project_role ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:org_project_role ],
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:organization ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Organization ;
+            owl:maxCardinality 1 ;
             owl:onProperty idhi:organization ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:OrgProjectRoleEnum ;
@@ -2839,23 +2839,23 @@ idhi:OrganizationProjectRole a owl:Class ;
 idhi:OrganizationStructure a owl:Class ;
     rdfs:label "OrganizationStructure" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:organization_structure_role ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:parent_organization ],
-        [ a owl:Restriction ;
             owl:allValuesFrom idhi:Organization ;
             owl:onProperty idhi:parent_organization ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:OrganizationStructureRoleEnum ;
-            owl:onProperty idhi:organization_structure_role ],
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:parent_organization ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:parent_organization ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:organization_structure_role ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:parent_organization ],
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:organization_structure_role ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:OrganizationStructureRoleEnum ;
+            owl:onProperty idhi:organization_structure_role ],
         idhi:Relationship ;
     skos:definition "Formal containment of the containing Organization within a larger parent organization, with an optional host/owner role and optional validity dates. Use in Organization.organization_structure for departments, laboratories, centers or subsidiaries that are structurally part of another organization; a university DH lab points at its university this way, and a jointly run lab gets one instance per parent. Do not use it for partnerships, project participation or informal association." ;
     skos:exactMatch schema1:Role ;
@@ -2864,11 +2864,8 @@ idhi:OrganizationStructure a owl:Class ;
 idhi:ProjectParticipation a owl:Class ;
     rdfs:label "ProjectParticipation" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Person ;
-            owl:onProperty idhi:participant ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:participant ],
+            owl:allValuesFrom idhi:ProjectRoleEnum ;
+            owl:onProperty idhi:participation_role ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:participation_role ],
@@ -2877,10 +2874,13 @@ idhi:ProjectParticipation a owl:Class ;
             owl:onProperty idhi:participant ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty idhi:participant ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty idhi:participation_role ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:ProjectRoleEnum ;
-            owl:onProperty idhi:participation_role ],
+            owl:allValuesFrom idhi:Person ;
+            owl:onProperty idhi:participant ],
         idhi:Relationship ;
     skos:definition "A person's participation nested in a Project, so the project is inferred from the containing record. Use one instance per participant and role in Project.project_participations and do not define project participation in Person; if a person changed roles over time, create one instance per role with start and end dates." ;
     skos:exactMatch cerif:Project_Person ;
@@ -3169,91 +3169,91 @@ dcterms:contributor a owl:Class ;
 idhi:Event a owl:Class ;
     rdfs:label "Event" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:minCardinality 1 ;
             owl:onProperty idhi:id ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:contact_email ],
+            owl:allValuesFrom xsd:date ;
+            owl:onProperty idhi:start_date ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:location ],
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:address ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:name ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:address ],
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:additional_urls ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:EventTypeEnum ;
+            owl:onProperty idhi:event_type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:type ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:LangString ;
             owl:onProperty idhi:name ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
+            owl:onProperty idhi:start_date ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:event_type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:additional_urls ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:date ;
+            owl:onProperty idhi:end_date ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:EventAgentRole ;
             owl:onProperty idhi:event_agent_roles ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:location ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:event_agent_roles ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:end_date ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:start_date ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:address ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:event_type ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:end_date ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "idhi:Event" ] ) ] ;
             owl:onProperty idhi:type ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:event_type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:start_date ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:end_date ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:allValuesFrom idhi:LangString ;
             owl:onProperty idhi:location ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:start_date ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:start_date ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:additional_urls ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:event_type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:EventAgentRole ;
-            owl:onProperty idhi:event_agent_roles ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:end_date ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:address ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:additional_urls ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:end_date ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:EventTypeEnum ;
-            owl:onProperty idhi:event_type ],
         idhi:Entity ;
     skos:definition "A scholarly event: conference, workshop, seminar, lecture, hackathon or exhibition. Use Event for time-bounded gatherings; recurring series should be modeled as one Event per occurrence." ;
     skos:exactMatch schema1:Event ;
@@ -3261,17 +3261,17 @@ idhi:Event a owl:Class ;
 
 idhi:OrganizationStructureRoleEnum a owl:Class ;
     rdfs:label "OrganizationStructureRoleEnum" ;
-    owl:unionOf ( <https://idhi_placeholder/linkml/OrganizationStructureRoleEnum#HOST> schema1:owns ) ;
+    owl:unionOf ( <https://idh-index.org/linkml/OrganizationStructureRoleEnum#HOST> schema1:owns ) ;
     skos:definition "IDHI-governed roles distinguishing the parent organizations of a sub-organization. Use one relationship per parent and role so hosting and ownership are not conflated; leave the role unset for ordinary containment." ;
     skos:inScheme idhi:idhi ;
     linkml:permissible_values schema1:owns,
-        <https://idhi_placeholder/linkml/OrganizationStructureRoleEnum#HOST> .
+        <https://idh-index.org/linkml/OrganizationStructureRoleEnum#HOST> .
 
 idhi:ResourceContribution a owl:Class ;
     rdfs:label "ResourceContribution" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Agent ;
-            owl:onProperty idhi:contributor ],
+            owl:allValuesFrom idhi:ResourceContributionRoleEnum ;
+            owl:onProperty idhi:resource_contribution_role ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:resource_contribution_role ],
@@ -3282,8 +3282,8 @@ idhi:ResourceContribution a owl:Class ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:resource_contribution_role ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:ResourceContributionRoleEnum ;
-            owl:onProperty idhi:resource_contribution_role ],
+            owl:allValuesFrom idhi:Agent ;
+            owl:onProperty idhi:contributor ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:contributor ],
@@ -3378,78 +3378,78 @@ idhi:media_type a owl:DatatypeProperty ;
 
 idhi:AuthorshipRoleEnum a owl:Class ;
     rdfs:label "AuthorshipRoleEnum" ;
-    owl:unionOf ( <https://idhi_placeholder/linkml/AuthorshipRoleEnum#AUTHOR> <https://idhi_placeholder/linkml/AuthorshipRoleEnum#EDITOR> <https://idhi_placeholder/linkml/AuthorshipRoleEnum#TRANSLATOR> <https://idhi_placeholder/linkml/AuthorshipRoleEnum#CONTRIBUTOR> ) ;
+    owl:unionOf ( <https://idh-index.org/linkml/AuthorshipRoleEnum#AUTHOR> <https://idh-index.org/linkml/AuthorshipRoleEnum#EDITOR> <https://idh-index.org/linkml/AuthorshipRoleEnum#TRANSLATOR> <https://idh-index.org/linkml/AuthorshipRoleEnum#CONTRIBUTOR> ) ;
     skos:definition "The kind of contribution to a publication." ;
     skos:inScheme idhi:idhi ;
-    linkml:permissible_values <https://idhi_placeholder/linkml/AuthorshipRoleEnum#AUTHOR>,
-        <https://idhi_placeholder/linkml/AuthorshipRoleEnum#CONTRIBUTOR>,
-        <https://idhi_placeholder/linkml/AuthorshipRoleEnum#EDITOR>,
-        <https://idhi_placeholder/linkml/AuthorshipRoleEnum#TRANSLATOR> .
+    linkml:permissible_values <https://idh-index.org/linkml/AuthorshipRoleEnum#AUTHOR>,
+        <https://idh-index.org/linkml/AuthorshipRoleEnum#CONTRIBUTOR>,
+        <https://idh-index.org/linkml/AuthorshipRoleEnum#EDITOR>,
+        <https://idh-index.org/linkml/AuthorshipRoleEnum#TRANSLATOR> .
 
 idhi:OrgProjectRoleEnum a owl:Class ;
     rdfs:label "OrgProjectRoleEnum" ;
-    owl:unionOf ( <https://idhi_placeholder/linkml/OrgProjectRoleEnum#COORDINATOR> <https://idhi_placeholder/linkml/OrgProjectRoleEnum#PARTNER> schema1:provider <https://idhi_placeholder/linkml/OrgProjectRoleEnum#HOST> ) ;
+    owl:unionOf ( <https://idh-index.org/linkml/OrgProjectRoleEnum#COORDINATOR> <https://idh-index.org/linkml/OrgProjectRoleEnum#PARTNER> schema1:provider <https://idh-index.org/linkml/OrgProjectRoleEnum#HOST> ) ;
     skos:definition "An organization's role in a project (one instance per role)." ;
     skos:inScheme idhi:idhi ;
     linkml:permissible_values schema1:provider,
-        <https://idhi_placeholder/linkml/OrgProjectRoleEnum#COORDINATOR>,
-        <https://idhi_placeholder/linkml/OrgProjectRoleEnum#HOST>,
-        <https://idhi_placeholder/linkml/OrgProjectRoleEnum#PARTNER> .
+        <https://idh-index.org/linkml/OrgProjectRoleEnum#COORDINATOR>,
+        <https://idh-index.org/linkml/OrgProjectRoleEnum#HOST>,
+        <https://idh-index.org/linkml/OrgProjectRoleEnum#PARTNER> .
 
 idhi:Person a owl:Class ;
     rdfs:label "Person" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:family_name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty idhi:given_name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:affiliations ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:orcid ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:LangString ;
             owl:onProperty idhi:family_name ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:family_name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty idhi:emails ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:emails ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:given_name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:orcid ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Affiliation ;
-            owl:onProperty idhi:affiliations ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:id ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "idhi:Person" ] ) ] ;
             owl:onProperty idhi:type ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:id ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Affiliation ;
+            owl:onProperty idhi:affiliations ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:given_name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:orcid ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:emails ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:orcid ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:affiliations ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty idhi:orcid ],
         idhi:Agent ;
     skos:definition "A human agent in the DH index: researcher, developer, librarian, student, etc." ;
@@ -3459,91 +3459,91 @@ idhi:Person a owl:Class ;
 idhi:Publication a owl:Class ;
     rdfs:label "Publication" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "idhi:Publication" ] ) ] ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:doi ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:PublicationTypeEnum ;
-            owl:onProperty idhi:publication_type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Authorship ;
-            owl:onProperty idhi:authorships ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:publication_type ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:part_of ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:presented_at ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:part_of ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:date_issued ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:published_in ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:date_issued ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
             owl:allValuesFrom idhi:Event ;
             owl:onProperty idhi:presented_at ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:publisher_name ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:published_in ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:publication_type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:doi ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:anyURI ;
             owl:onProperty idhi:part_of ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:id ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:type ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:doi ],
+            owl:onProperty idhi:date_issued ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:authorships ],
+            owl:allValuesFrom idhi:PublicationTypeEnum ;
+            owl:onProperty idhi:publication_type ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:id ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:LangString ;
             owl:onProperty idhi:publisher_name ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:date_issued ],
+            owl:onProperty idhi:presented_at ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:publication_type ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:part_of ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:doi ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:published_in ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:publication_type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Authorship ;
+            owl:onProperty idhi:authorships ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:published_in ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:part_of ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:authorships ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:doi ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:doi ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:date ;
+            owl:onProperty idhi:date_issued ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:name ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "idhi:Publication" ] ) ] ;
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:date_issued ],
         idhi:Entity ;
     skos:definition "An academic publication: journal article, book, chapter, conference paper, thesis, report, etc. The precise kind is given by publication_type." ;
     skos:exactMatch bibo:Document ;
@@ -3552,85 +3552,85 @@ idhi:Publication a owl:Class ;
 idhi:Service a owl:Class ;
     rdfs:label "Service" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Organization ;
+            owl:maxCardinality 1 ;
             owl:onProperty idhi:provider ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:documentation_url ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:id ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:digital_humanities_activities ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:provider ],
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:type ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "idhi:Service" ] ) ] ;
             owl:onProperty idhi:type ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:documentation_url ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:service_type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:related_tools ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:service_type ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:contact_email ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Tool ;
-            owl:onProperty idhi:related_tools ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:provider ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:additional_urls ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:additional_urls ],
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:service_type ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:ToolServiceTypeEnum ;
             owl:onProperty idhi:service_type ],
         [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Organization ;
+            owl:onProperty idhi:provider ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Tool ;
+            owl:onProperty idhi:related_tools ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:documentation_url ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:DigitalHumanitiesActivityEnum ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:additional_urls ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:provider ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty idhi:digital_humanities_activities ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:additional_urls ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty idhi:documentation_url ],
         [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:service_type ],
+        [ a owl:Restriction ;
             owl:minCardinality 1 ;
-            owl:onProperty idhi:type ],
+            owl:onProperty idhi:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:related_tools ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:id ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:contact_email ],
+            owl:allValuesFrom idhi:DigitalHumanitiesActivityEnum ;
+            owl:onProperty idhi:digital_humanities_activities ],
         idhi:Entity ;
     skos:definition "A reusable, human- or organization-mediated service offered by an organization (e.g., digitization on demand, OCR consulting, data curation support). Use Service when the offering requires the provider to act; use Tool for self-service software." ;
     skos:exactMatch schema1:Service ;
@@ -3639,23 +3639,20 @@ idhi:Service a owl:Class ;
 idhi:TrainingMaterial a owl:Class ;
     rdfs:label "TrainingMaterial" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:date_issued ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:TrainingMaterialTypeEnum ;
-            owl:onProperty idhi:training_material_type ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:date_issued ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:material_url ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:in_languages ],
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:prerequisites ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:name ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:date ;
+            owl:onProperty idhi:date_issued ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( xsd:string [ a rdfs:Datatype ;
@@ -3664,34 +3661,73 @@ idhi:TrainingMaterial a owl:Class ;
             owl:onProperty idhi:in_languages ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:additional_urls ],
+            owl:onProperty idhi:related_datasets ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:date_issued ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Dataset ;
+            owl:onProperty idhi:related_datasets ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:digital_humanities_activities ],
+            owl:onProperty idhi:material_url ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:related_tools ],
+            owl:onProperty idhi:educational_level ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:type ],
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:media_type ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:Tool ;
             owl:onProperty idhi:related_tools ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:target_audiences ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:doi ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:educational_level ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:creators ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:DigitalHumanitiesActivityEnum ;
             owl:onProperty idhi:digital_humanities_activities ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
+            owl:onProperty idhi:date_issued ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:additional_urls ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:digital_humanities_activities ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:publisher ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:prerequisites ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:TrainingMaterialTypeEnum ;
+            owl:onProperty idhi:training_material_type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:TrainingMaterial ;
+            owl:onProperty idhi:part_of_training_material ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty idhi:license ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:learning_outcomes ],
+            owl:allValuesFrom idhi:Agent ;
+            owl:onProperty idhi:creators ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:training_material_type ],
@@ -3700,120 +3736,84 @@ idhi:TrainingMaterial a owl:Class ;
             owl:onProperty idhi:media_type ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:learning_outcomes ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Service ;
             owl:onProperty idhi:related_services ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Agent ;
-            owl:onProperty idhi:creators ],
+            owl:allValuesFrom idhi:LicenseEnum ;
+            owl:onProperty idhi:license ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:doi ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:publisher ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:training_material_type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:additional_urls ],
+            owl:onProperty idhi:target_audiences ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:target_audiences ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:educational_level ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:prerequisites ],
+            owl:onProperty idhi:media_type ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:related_datasets ],
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:additional_urls ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "idhi:TrainingMaterial" ] ) ] ;
             owl:onProperty idhi:type ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:prerequisites ],
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:doi ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:educational_level ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LicenseEnum ;
             owl:onProperty idhi:license ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:media_type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:part_of_training_material ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:anyURI ;
             owl:onProperty idhi:material_url ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:license ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Dataset ;
-            owl:onProperty idhi:related_datasets ],
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:type ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
+            owl:onProperty idhi:part_of_training_material ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Service ;
             owl:onProperty idhi:related_services ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:publisher ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:creators ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:doi ],
+            owl:onProperty idhi:in_languages ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:doi ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:media_type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:date_issued ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:part_of_training_material ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:material_url ],
+            owl:onProperty idhi:learning_outcomes ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:contact_email ],
         [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:id ],
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:type ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:TrainingMaterial ;
-            owl:onProperty idhi:part_of_training_material ],
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:related_tools ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:material_url ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:doi ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:Organization ;
             owl:onProperty idhi:publisher ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:training_material_type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:learning_outcomes ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:part_of_training_material ],
         idhi:Entity ;
     skos:definition "A tutorial, lesson or other didactic resource that explains how to perform an action or states learning outcomes gained by using it. Use TrainingMaterial for resources intended to teach; use Publication for scholarly communication and Tool for software that performs the action itself." ;
     skos:exactMatch schema1:LearningResource ;
@@ -3841,36 +3841,36 @@ idhi:publisher a owl:ObjectProperty ;
 
 idhi:FundingStatusEnum a owl:Class ;
     rdfs:label "FundingStatusEnum" ;
-    owl:unionOf ( <https://idhi_placeholder/linkml/FundingStatusEnum#ACTIVE_GRANT_FUNDING> <https://idhi_placeholder/linkml/FundingStatusEnum#INSTITUTIONALLY_SUSTAINED> <https://idhi_placeholder/linkml/FundingStatusEnum#IN_KIND_ONLY> <https://idhi_placeholder/linkml/FundingStatusEnum#VOLUNTEER_RUN> <https://idhi_placeholder/linkml/FundingStatusEnum#UNFUNDED> ) ;
+    owl:unionOf ( <https://idh-index.org/linkml/FundingStatusEnum#ACTIVE_GRANT_FUNDING> <https://idh-index.org/linkml/FundingStatusEnum#INSTITUTIONALLY_SUSTAINED> <https://idh-index.org/linkml/FundingStatusEnum#IN_KIND_ONLY> <https://idh-index.org/linkml/FundingStatusEnum#VOLUNTEER_RUN> <https://idh-index.org/linkml/FundingStatusEnum#UNFUNDED> ) ;
     skos:definition "IDHI-governed values for the current primary way a project is financially or operationally sustained; no established controlled vocabulary covers these project-maintenance states. Historical grants belong in Funding records; choose the value that best describes the project's present circumstances." ;
     skos:inScheme idhi:idhi ;
-    linkml:permissible_values <https://idhi_placeholder/linkml/FundingStatusEnum#ACTIVE_GRANT_FUNDING>,
-        <https://idhi_placeholder/linkml/FundingStatusEnum#INSTITUTIONALLY_SUSTAINED>,
-        <https://idhi_placeholder/linkml/FundingStatusEnum#IN_KIND_ONLY>,
-        <https://idhi_placeholder/linkml/FundingStatusEnum#UNFUNDED>,
-        <https://idhi_placeholder/linkml/FundingStatusEnum#VOLUNTEER_RUN> .
+    linkml:permissible_values <https://idh-index.org/linkml/FundingStatusEnum#ACTIVE_GRANT_FUNDING>,
+        <https://idh-index.org/linkml/FundingStatusEnum#INSTITUTIONALLY_SUSTAINED>,
+        <https://idh-index.org/linkml/FundingStatusEnum#IN_KIND_ONLY>,
+        <https://idh-index.org/linkml/FundingStatusEnum#UNFUNDED>,
+        <https://idh-index.org/linkml/FundingStatusEnum#VOLUNTEER_RUN> .
 
 idhi:Relationship a owl:Class ;
     rdfs:label "Relationship" ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:start_date ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:start_date ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:end_date ],
+    rdfs:subClassOf [ owl:unionOf ( idhi:Affiliation idhi:Authorship idhi:EventAgentRole idhi:OrganizationProjectRole idhi:OrganizationStructure idhi:ProjectParticipation idhi:ResourceContribution ) ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:start_date ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:end_date ],
-        [ owl:unionOf ( idhi:Affiliation idhi:Authorship idhi:EventAgentRole idhi:OrganizationProjectRole idhi:OrganizationStructure idhi:ProjectParticipation idhi:ResourceContribution ) ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:end_date ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:start_date ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:end_date ] ;
+            owl:onProperty idhi:end_date ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:date ;
+            owl:onProperty idhi:start_date ] ;
     skos:definition "Abstract base for reified relationships that carry their own role or validity metadata. A Relationship is used instead of a direct edge whenever the connection between two entities needs its own metadata: a role and/or a validity interval. Never instantiated directly." ;
     skos:exactMatch schema1:Role ;
     skos:inScheme idhi:idhi .
@@ -3878,43 +3878,19 @@ idhi:Relationship a owl:Class ;
 idhi:Entity a owl:Class ;
     rdfs:label "Entity" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:tags ],
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:homepage ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:same_as ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:same_as ],
+            owl:onProperty idhi:tags ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:base64Binary ;
             owl:onProperty idhi:image ],
         [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:same_as ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:description ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:homepage ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:homepage ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:description ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:image ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:tags ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
             owl:onProperty idhi:type ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
@@ -3923,45 +3899,69 @@ idhi:Entity a owl:Class ;
                                 owl:withRestrictions ( [ xsd:pattern "^idhi:[a-z_]+:[0-9a-z]{4,12}$" ] ) ] ) ] ;
             owl:onProperty idhi:id ],
         [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:image ],
+        [ a owl:Restriction ;
             owl:minCardinality 1 ;
-            owl:onProperty idhi:id ],
+            owl:onProperty idhi:type ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:description ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:image ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:type ],
-        [ owl:unionOf ( idhi:Agent idhi:Dataset idhi:Event idhi:Project idhi:Publication idhi:Service idhi:Tool idhi:TrainingMaterial ) ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:id ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:homepage ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:image ] ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:same_as ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:description ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:homepage ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:tags ],
+        [ owl:unionOf ( idhi:Agent idhi:Dataset idhi:Event idhi:Project idhi:Publication idhi:Service idhi:Tool idhi:TrainingMaterial ) ] ;
     skos:definition "Root class for any identifiable IDHI entity. Provides the IDHI URN id, multilingual description, optional embedded image, homepage, same_as links and tags. Never instantiated directly; every concrete entity inherits from it and constrains the id's class token via slot_usage." ;
     skos:exactMatch schema1:Thing ;
     skos:inScheme idhi:idhi .
 
 idhi:EventAgentRoleEnum a owl:Class ;
     rdfs:label "EventAgentRoleEnum" ;
-    owl:unionOf ( schema1:organizer <https://idhi_placeholder/linkml/EventAgentRoleEnum#HOST> <https://idhi_placeholder/linkml/EventAgentRoleEnum#SPEAKER> <https://idhi_placeholder/linkml/EventAgentRoleEnum#PANELIST> schema1:attendee schema1:sponsor ) ;
+    owl:unionOf ( schema1:organizer <https://idh-index.org/linkml/EventAgentRoleEnum#HOST> <https://idh-index.org/linkml/EventAgentRoleEnum#SPEAKER> <https://idh-index.org/linkml/EventAgentRoleEnum#PANELIST> schema1:attendee schema1:sponsor ) ;
     skos:definition "IDHI-governed roles for people and organizations involved in events. Choose the most specific role and use separate EventAgentRole instances for multiple capacities." ;
     skos:inScheme idhi:idhi ;
     linkml:permissible_values schema1:attendee,
         schema1:organizer,
         schema1:sponsor,
-        <https://idhi_placeholder/linkml/EventAgentRoleEnum#HOST>,
-        <https://idhi_placeholder/linkml/EventAgentRoleEnum#PANELIST>,
-        <https://idhi_placeholder/linkml/EventAgentRoleEnum#SPEAKER> .
+        <https://idh-index.org/linkml/EventAgentRoleEnum#HOST>,
+        <https://idh-index.org/linkml/EventAgentRoleEnum#PANELIST>,
+        <https://idh-index.org/linkml/EventAgentRoleEnum#SPEAKER> .
 
 idhi:EventTypeEnum a owl:Class ;
     rdfs:label "EventTypeEnum" ;
-    owl:unionOf ( bibo:Conference <https://idhi_placeholder/linkml/EventTypeEnum#WORKSHOP> <https://idhi_placeholder/linkml/EventTypeEnum#SEMINAR> <https://idhi_placeholder/linkml/EventTypeEnum#LECTURE> <https://idhi_placeholder/linkml/EventTypeEnum#HACKATHON> <https://idhi_placeholder/linkml/EventTypeEnum#EXHIBITION> ) ;
+    owl:unionOf ( bibo:Conference <https://idh-index.org/linkml/EventTypeEnum#WORKSHOP> <https://idh-index.org/linkml/EventTypeEnum#SEMINAR> <https://idh-index.org/linkml/EventTypeEnum#LECTURE> <https://idh-index.org/linkml/EventTypeEnum#HACKATHON> <https://idh-index.org/linkml/EventTypeEnum#EXHIBITION> ) ;
     skos:definition "Kinds of scholarly events." ;
     skos:inScheme idhi:idhi ;
     linkml:permissible_values bibo:Conference,
-        <https://idhi_placeholder/linkml/EventTypeEnum#EXHIBITION>,
-        <https://idhi_placeholder/linkml/EventTypeEnum#HACKATHON>,
-        <https://idhi_placeholder/linkml/EventTypeEnum#LECTURE>,
-        <https://idhi_placeholder/linkml/EventTypeEnum#SEMINAR>,
-        <https://idhi_placeholder/linkml/EventTypeEnum#WORKSHOP> .
+        <https://idh-index.org/linkml/EventTypeEnum#EXHIBITION>,
+        <https://idh-index.org/linkml/EventTypeEnum#HACKATHON>,
+        <https://idh-index.org/linkml/EventTypeEnum#LECTURE>,
+        <https://idh-index.org/linkml/EventTypeEnum#SEMINAR>,
+        <https://idh-index.org/linkml/EventTypeEnum#WORKSHOP> .
 
 idhi:ResourceContributionRoleEnum a owl:Class ;
     rdfs:label "ResourceContributionRoleEnum" ;
@@ -3977,15 +3977,15 @@ idhi:ResourceContributionRoleEnum a owl:Class ;
 
 idhi:TrainingMaterialTypeEnum a owl:Class ;
     rdfs:label "TrainingMaterialTypeEnum" ;
-    owl:unionOf ( schema1:HowTo <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#LESSON> <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#COURSE_MATERIAL> <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#WORKSHOP_MATERIAL> <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#SELF_PACED_EXERCISE> <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#OTHER_DIDACTIC_RESOURCE> ) ;
+    owl:unionOf ( schema1:HowTo <https://idh-index.org/linkml/TrainingMaterialTypeEnum#LESSON> <https://idh-index.org/linkml/TrainingMaterialTypeEnum#COURSE_MATERIAL> <https://idh-index.org/linkml/TrainingMaterialTypeEnum#WORKSHOP_MATERIAL> <https://idh-index.org/linkml/TrainingMaterialTypeEnum#SELF_PACED_EXERCISE> <https://idh-index.org/linkml/TrainingMaterialTypeEnum#OTHER_DIDACTIC_RESOURCE> ) ;
     skos:definition "Didactic forms of training material. Choose the form that describes the learner's intended mode of engagement rather than the resource's technical format." ;
     skos:inScheme idhi:idhi ;
     linkml:permissible_values schema1:HowTo,
-        <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#COURSE_MATERIAL>,
-        <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#LESSON>,
-        <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#OTHER_DIDACTIC_RESOURCE>,
-        <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#SELF_PACED_EXERCISE>,
-        <https://idhi_placeholder/linkml/TrainingMaterialTypeEnum#WORKSHOP_MATERIAL> .
+        <https://idh-index.org/linkml/TrainingMaterialTypeEnum#COURSE_MATERIAL>,
+        <https://idh-index.org/linkml/TrainingMaterialTypeEnum#LESSON>,
+        <https://idh-index.org/linkml/TrainingMaterialTypeEnum#OTHER_DIDACTIC_RESOURCE>,
+        <https://idh-index.org/linkml/TrainingMaterialTypeEnum#SELF_PACED_EXERCISE>,
+        <https://idh-index.org/linkml/TrainingMaterialTypeEnum#WORKSHOP_MATERIAL> .
 
 idhi:Agent a owl:Class ;
     rdfs:label "Agent" ;
@@ -3997,7 +3997,7 @@ idhi:Agent a owl:Class ;
 
 idhi:OrganizationTypeEnum a owl:Class ;
     rdfs:label "OrganizationTypeEnum" ;
-    owl:unionOf ( schema1:CollegeOrUniversity <https://idhi_placeholder/linkml/OrganizationTypeEnum#GLAM_INSTITUTION> schema1:ResearchOrganization schema1:FundingScheme schema1:Corporation schema1:NGO <https://idhi_placeholder/linkml/OrganizationTypeEnum#INFORMAL_GROUP> ) ;
+    owl:unionOf ( schema1:CollegeOrUniversity <https://idh-index.org/linkml/OrganizationTypeEnum#GLAM_INSTITUTION> schema1:ResearchOrganization schema1:FundingScheme schema1:Corporation schema1:NGO <https://idh-index.org/linkml/OrganizationTypeEnum#INFORMAL_GROUP> ) ;
     skos:definition "Kinds of organization. Canonical discriminator for Organization; pick the value matching the organization's PRIMARY nature." ;
     skos:inScheme idhi:idhi ;
     linkml:permissible_values schema1:CollegeOrUniversity,
@@ -4005,121 +4005,121 @@ idhi:OrganizationTypeEnum a owl:Class ;
         schema1:FundingScheme,
         schema1:NGO,
         schema1:ResearchOrganization,
-        <https://idhi_placeholder/linkml/OrganizationTypeEnum#GLAM_INSTITUTION>,
-        <https://idhi_placeholder/linkml/OrganizationTypeEnum#INFORMAL_GROUP> .
+        <https://idh-index.org/linkml/OrganizationTypeEnum#GLAM_INSTITUTION>,
+        <https://idh-index.org/linkml/OrganizationTypeEnum#INFORMAL_GROUP> .
 
 idhi:Tool a owl:Class ;
     rdfs:label "Tool" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
+            owl:allValuesFrom idhi:LicenseEnum ;
             owl:onProperty idhi:license ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:id ],
         [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:tool_type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:DigitalHumanitiesActivityEnum ;
+            owl:onProperty idhi:digital_humanities_activities ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:programming_languages ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty idhi:id ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:doi ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:digital_humanities_activities ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty idhi:documentation_url ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:code_repository ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:code_repository ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:name ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:anyURI ;
             owl:onProperty idhi:documentation_url ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LicenseEnum ;
-            owl:onProperty idhi:license ],
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:additional_urls ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "idhi:Tool" ] ) ] ;
             owl:onProperty idhi:type ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:allValuesFrom idhi:ResourceContribution ;
             owl:onProperty idhi:resource_contributions ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:additional_urls ],
+            owl:onProperty idhi:resource_contributions ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:digital_humanities_activities ],
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:tool_type ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:maxCardinality 1 ;
             owl:onProperty idhi:license ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:code_repository ],
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:programming_languages ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:anyURI ;
             owl:onProperty idhi:additional_urls ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:doi ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:tool_type ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:tool_type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:code_repository ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:documentation_url ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:doi ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:Dataset ;
             owl:onProperty idhi:serves_datasets ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:programming_languages ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:programming_languages ],
+            owl:onProperty idhi:serves_datasets ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:type ],
+            owl:onProperty idhi:documentation_url ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:ToolServiceTypeEnum ;
-            owl:onProperty idhi:tool_type ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:id ],
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:doi ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:doi ],
         [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:name ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:code_repository ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:DigitalHumanitiesActivityEnum ;
-            owl:onProperty idhi:digital_humanities_activities ],
+            owl:onProperty idhi:type ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:serves_datasets ],
+            owl:onProperty idhi:code_repository ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:ResourceContribution ;
-            owl:onProperty idhi:resource_contributions ],
+            owl:allValuesFrom idhi:ToolServiceTypeEnum ;
+            owl:onProperty idhi:tool_type ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:license ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:id ],
         idhi:Entity ;
     skos:definition "A reusable software tool, typically produced by a project. Use Tool for software that others can install, run or call; for a human-mediated offering use Service instead. Software whose purpose is to expose a body of data — a library catalog's search interface, a corpus browser, a gazetteer API — is a Tool over a Dataset: register the content as a Dataset, this record as the software, and link them with serves_datasets." ;
     skos:exactMatch schema1:SoftwareApplication ;
@@ -4141,17 +4141,17 @@ idhi:license a owl:ObjectProperty ;
 
 idhi:DatasetTypeEnum a owl:Class ;
     rdfs:label "DatasetTypeEnum" ;
-    owl:unionOf ( <https://idhi_placeholder/linkml/DatasetTypeEnum#DIGITAL_EDITION> <https://idhi_placeholder/linkml/DatasetTypeEnum#CORPUS> <https://idhi_placeholder/linkml/DatasetTypeEnum#DATABASE> <https://idhi_placeholder/linkml/DatasetTypeEnum#GAZETTEER> <https://idhi_placeholder/linkml/DatasetTypeEnum#IMAGE_COLLECTION> <https://idhi_placeholder/linkml/DatasetTypeEnum#ANNOTATION_SET> <https://idhi_placeholder/linkml/DatasetTypeEnum#METADATA_CATALOG> <https://idhi_placeholder/linkml/DatasetTypeEnum#OTHER_RESEARCH_DATA> ) ;
+    owl:unionOf ( <https://idh-index.org/linkml/DatasetTypeEnum#DIGITAL_EDITION> <https://idh-index.org/linkml/DatasetTypeEnum#CORPUS> <https://idh-index.org/linkml/DatasetTypeEnum#DATABASE> <https://idh-index.org/linkml/DatasetTypeEnum#GAZETTEER> <https://idh-index.org/linkml/DatasetTypeEnum#IMAGE_COLLECTION> <https://idh-index.org/linkml/DatasetTypeEnum#ANNOTATION_SET> <https://idh-index.org/linkml/DatasetTypeEnum#METADATA_CATALOG> <https://idh-index.org/linkml/DatasetTypeEnum#OTHER_RESEARCH_DATA> ) ;
     skos:definition "IDHI-governed discovery categories for datasets and dataset-like intellectual objects. Choose the primary form and use tags for secondary characteristics." ;
     skos:inScheme idhi:idhi ;
-    linkml:permissible_values <https://idhi_placeholder/linkml/DatasetTypeEnum#ANNOTATION_SET>,
-        <https://idhi_placeholder/linkml/DatasetTypeEnum#CORPUS>,
-        <https://idhi_placeholder/linkml/DatasetTypeEnum#DATABASE>,
-        <https://idhi_placeholder/linkml/DatasetTypeEnum#DIGITAL_EDITION>,
-        <https://idhi_placeholder/linkml/DatasetTypeEnum#GAZETTEER>,
-        <https://idhi_placeholder/linkml/DatasetTypeEnum#IMAGE_COLLECTION>,
-        <https://idhi_placeholder/linkml/DatasetTypeEnum#METADATA_CATALOG>,
-        <https://idhi_placeholder/linkml/DatasetTypeEnum#OTHER_RESEARCH_DATA> .
+    linkml:permissible_values <https://idh-index.org/linkml/DatasetTypeEnum#ANNOTATION_SET>,
+        <https://idh-index.org/linkml/DatasetTypeEnum#CORPUS>,
+        <https://idh-index.org/linkml/DatasetTypeEnum#DATABASE>,
+        <https://idh-index.org/linkml/DatasetTypeEnum#DIGITAL_EDITION>,
+        <https://idh-index.org/linkml/DatasetTypeEnum#GAZETTEER>,
+        <https://idh-index.org/linkml/DatasetTypeEnum#IMAGE_COLLECTION>,
+        <https://idh-index.org/linkml/DatasetTypeEnum#METADATA_CATALOG>,
+        <https://idh-index.org/linkml/DatasetTypeEnum#OTHER_RESEARCH_DATA> .
 
 idhi:LicenseEnum a owl:Class ;
     rdfs:label "LicenseEnum" ;
@@ -4174,32 +4174,32 @@ idhi:digital_humanities_activities a owl:ObjectProperty ;
 
 idhi:ProjectRoleEnum a owl:Class ;
     rdfs:label "ProjectRoleEnum" ;
-    owl:unionOf ( <https://idhi_placeholder/linkml/ProjectRoleEnum#PRINCIPAL_INVESTIGATOR> <https://idhi_placeholder/linkml/ProjectRoleEnum#CO_PI> <https://credit.niso.org/contributor-roles/investigation/> <https://credit.niso.org/contributor-roles/methodology/> <https://credit.niso.org/contributor-roles/software/> <https://credit.niso.org/contributor-roles/software/> <https://idhi_placeholder/linkml/ProjectRoleEnum#STUDENT> <https://credit.niso.org/contributor-roles/supervision/> <https://idhi_placeholder/linkml/ProjectRoleEnum#CONSULTANT> <https://idhi_placeholder/linkml/ProjectRoleEnum#CONTRIBUTOR> ) ;
+    owl:unionOf ( <https://idh-index.org/linkml/ProjectRoleEnum#PRINCIPAL_INVESTIGATOR> <https://idh-index.org/linkml/ProjectRoleEnum#CO_PI> <https://credit.niso.org/contributor-roles/investigation/> <https://credit.niso.org/contributor-roles/methodology/> <https://credit.niso.org/contributor-roles/software/> <https://credit.niso.org/contributor-roles/software/> <https://idh-index.org/linkml/ProjectRoleEnum#STUDENT> <https://credit.niso.org/contributor-roles/supervision/> <https://idh-index.org/linkml/ProjectRoleEnum#CONSULTANT> <https://idh-index.org/linkml/ProjectRoleEnum#CONTRIBUTOR> ) ;
     skos:definition "A person's role in a project. Where a CRediT (Contributor Roles Taxonomy) concept approximates the role, `meaning:` records it." ;
     skos:inScheme idhi:idhi ;
     linkml:permissible_values <https://credit.niso.org/contributor-roles/investigation/>,
         <https://credit.niso.org/contributor-roles/methodology/>,
         <https://credit.niso.org/contributor-roles/software/>,
         <https://credit.niso.org/contributor-roles/supervision/>,
-        <https://idhi_placeholder/linkml/ProjectRoleEnum#CONSULTANT>,
-        <https://idhi_placeholder/linkml/ProjectRoleEnum#CONTRIBUTOR>,
-        <https://idhi_placeholder/linkml/ProjectRoleEnum#CO_PI>,
-        <https://idhi_placeholder/linkml/ProjectRoleEnum#PRINCIPAL_INVESTIGATOR>,
-        <https://idhi_placeholder/linkml/ProjectRoleEnum#STUDENT> .
+        <https://idh-index.org/linkml/ProjectRoleEnum#CONSULTANT>,
+        <https://idh-index.org/linkml/ProjectRoleEnum#CONTRIBUTOR>,
+        <https://idh-index.org/linkml/ProjectRoleEnum#CO_PI>,
+        <https://idh-index.org/linkml/ProjectRoleEnum#PRINCIPAL_INVESTIGATOR>,
+        <https://idh-index.org/linkml/ProjectRoleEnum#STUDENT> .
 
 idhi:ToolServiceTypeEnum a owl:Class ;
     rdfs:label "ToolServiceTypeEnum" ;
-    owl:unionOf ( schema1:WebApplication <https://idhi_placeholder/linkml/ToolServiceTypeEnum#DESKTOP_APPLICATION> <https://idhi_placeholder/linkml/ToolServiceTypeEnum#LIBRARY> <https://idhi_placeholder/linkml/ToolServiceTypeEnum#COMMAND_LINE_TOOL> <https://idhi_placeholder/linkml/ToolServiceTypeEnum#DATABASE> <https://idhi_placeholder/linkml/ToolServiceTypeEnum#API_SERVICE> <https://idhi_placeholder/linkml/ToolServiceTypeEnum#DIGITIZATION_SERVICE> <https://idhi_placeholder/linkml/ToolServiceTypeEnum#CONSULTING_SERVICE> ) ;
+    owl:unionOf ( schema1:WebApplication <https://idh-index.org/linkml/ToolServiceTypeEnum#DESKTOP_APPLICATION> <https://idh-index.org/linkml/ToolServiceTypeEnum#LIBRARY> <https://idh-index.org/linkml/ToolServiceTypeEnum#COMMAND_LINE_TOOL> <https://idh-index.org/linkml/ToolServiceTypeEnum#DATABASE> <https://idh-index.org/linkml/ToolServiceTypeEnum#API_SERVICE> <https://idh-index.org/linkml/ToolServiceTypeEnum#DIGITIZATION_SERVICE> <https://idh-index.org/linkml/ToolServiceTypeEnum#CONSULTING_SERVICE> ) ;
     skos:definition "Delivery forms for tools and kinds of services. Tool records use the software values; Service records use the service values." ;
     skos:inScheme idhi:idhi ;
     linkml:permissible_values schema1:WebApplication,
-        <https://idhi_placeholder/linkml/ToolServiceTypeEnum#API_SERVICE>,
-        <https://idhi_placeholder/linkml/ToolServiceTypeEnum#COMMAND_LINE_TOOL>,
-        <https://idhi_placeholder/linkml/ToolServiceTypeEnum#CONSULTING_SERVICE>,
-        <https://idhi_placeholder/linkml/ToolServiceTypeEnum#DATABASE>,
-        <https://idhi_placeholder/linkml/ToolServiceTypeEnum#DESKTOP_APPLICATION>,
-        <https://idhi_placeholder/linkml/ToolServiceTypeEnum#DIGITIZATION_SERVICE>,
-        <https://idhi_placeholder/linkml/ToolServiceTypeEnum#LIBRARY> .
+        <https://idh-index.org/linkml/ToolServiceTypeEnum#API_SERVICE>,
+        <https://idh-index.org/linkml/ToolServiceTypeEnum#COMMAND_LINE_TOOL>,
+        <https://idh-index.org/linkml/ToolServiceTypeEnum#CONSULTING_SERVICE>,
+        <https://idh-index.org/linkml/ToolServiceTypeEnum#DATABASE>,
+        <https://idh-index.org/linkml/ToolServiceTypeEnum#DESKTOP_APPLICATION>,
+        <https://idh-index.org/linkml/ToolServiceTypeEnum#DIGITIZATION_SERVICE>,
+        <https://idh-index.org/linkml/ToolServiceTypeEnum#LIBRARY> .
 
 idhi:additional_urls a owl:DatatypeProperty ;
     rdfs:label "additional_urls" ;
@@ -4232,17 +4232,94 @@ idhi:start_date a owl:DatatypeProperty ;
 idhi:Dataset a owl:Class ;
     rdfs:label "Dataset" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:date_issued ],
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:derived_from ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:media_type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:Dataset ;
+            owl:onProperty idhi:derived_from ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:license ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:distribution_url ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:date_issued ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:date_issued ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:extent ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:doi ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:DigitalHumanitiesActivityEnum ;
+            owl:onProperty idhi:digital_humanities_activities ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:resource_contributions ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:datasets ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:distribution_url ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom [ a rdfs:Datatype ;
+                    owl:onDatatype xsd:string ;
+                    owl:withRestrictions ( [ xsd:pattern "idhi:Dataset" ] ) ] ;
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
             owl:onProperty idhi:name ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:DatasetTypeEnum ;
+            owl:onProperty idhi:dataset_type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:doi ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:related_publications ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:digital_humanities_activities ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:publisher ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:in_languages ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:distribution_url ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:doi ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:id ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:LangString ;
             owl:onProperty idhi:themes ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:ResourceContribution ;
+            owl:onProperty idhi:resource_contributions ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:date ;
+            owl:onProperty idhi:date_issued ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:publisher ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:Organization ;
             owl:onProperty idhi:publisher ],
@@ -4250,64 +4327,29 @@ idhi:Dataset a owl:Class ;
             owl:allValuesFrom idhi:Publication ;
             owl:onProperty idhi:related_publications ],
         [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:distribution_url ],
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:dataset_type ],
         [ a owl:Restriction ;
             owl:allValuesFrom idhi:Extent ;
             owl:onProperty idhi:extent ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:dataset_type ],
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty idhi:id ],
         [ a owl:Restriction ;
-            owl:allValuesFrom [ a rdfs:Datatype ;
-                    owl:onDatatype xsd:string ;
-                    owl:withRestrictions ( [ xsd:pattern "idhi:Dataset" ] ) ] ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:date ;
-            owl:onProperty idhi:date_issued ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
+            owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:media_type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:distribution_url ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:type ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:publisher ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:license ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:Dataset ;
-            owl:onProperty idhi:datasets ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:in_languages ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:related_publications ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:doi ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:DatasetTypeEnum ;
+            owl:maxCardinality 1 ;
             owl:onProperty idhi:dataset_type ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:themes ],
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:name ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:resource_contributions ],
+            owl:allValuesFrom idhi:LicenseEnum ;
+            owl:onProperty idhi:license ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( xsd:string [ a rdfs:Datatype ;
@@ -4316,58 +4358,16 @@ idhi:Dataset a owl:Class ;
             owl:onProperty idhi:in_languages ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:datasets ],
+            owl:onProperty idhi:license ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:derived_from ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:media_type ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LicenseEnum ;
-            owl:onProperty idhi:license ],
+            owl:onProperty idhi:themes ],
         [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty idhi:id ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:distribution_url ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:doi ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:dataset_type ],
-        [ a owl:Restriction ;
             owl:allValuesFrom idhi:Dataset ;
-            owl:onProperty idhi:derived_from ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:publisher ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:doi ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:extent ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:DigitalHumanitiesActivityEnum ;
-            owl:onProperty idhi:digital_humanities_activities ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:digital_humanities_activities ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:date_issued ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:ResourceContribution ;
-            owl:onProperty idhi:resource_contributions ],
+            owl:onProperty idhi:datasets ],
         idhi:Entity ;
     skos:definition "A dataset or dataset-like intellectual object produced or curated by a project: digital editions, corpora, databases, gazetteers, image collections, annotation sets and metadata catalogs. Use Dataset for research data, digital scholarly editions and catalogs that describe other resources; a catalog can link the datasets it aggregates through datasets." ;
     skos:exactMatch dcat:Dataset ;
@@ -4376,81 +4376,81 @@ idhi:Dataset a owl:Class ;
 idhi:Organization a owl:Class ;
     rdfs:label "Organization" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:location ],
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:address ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:id ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:contact_email ],
-        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty idhi:organization_structure ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:id ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:additional_urls ],
+            owl:onProperty idhi:ror ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty idhi:additional_urls ],
+            owl:onProperty idhi:ror ],
         [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:name ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:location ],
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:id ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:onDatatype xsd:string ;
                     owl:withRestrictions ( [ xsd:pattern "idhi:Organization" ] ) ] ;
             owl:onProperty idhi:type ],
         [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty idhi:organization_type ],
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:name ],
         [ a owl:Restriction ;
-            owl:minCardinality 1 ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:contact_email ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty idhi:id ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:organization_type ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:address ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:OrganizationStructure ;
-            owl:onProperty idhi:organization_structure ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty idhi:ror ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty idhi:ror ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:LangString ;
-            owl:onProperty idhi:address ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:type ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
-            owl:onProperty idhi:ror ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom idhi:OrganizationTypeEnum ;
-            owl:onProperty idhi:organization_type ],
+            owl:onProperty idhi:contact_email ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:contact_email ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty idhi:ror ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:location ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:LangString ;
+            owl:onProperty idhi:address ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:OrganizationTypeEnum ;
+            owl:onProperty idhi:organization_type ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:location ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:organization_type ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
+            owl:onProperty idhi:organization_type ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty idhi:additional_urls ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty idhi:additional_urls ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom idhi:OrganizationStructure ;
+            owl:onProperty idhi:organization_structure ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:name ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
             owl:onProperty idhi:type ],
         idhi:Agent ;
     skos:definition "An organization of any kind, at any level of granularity. Its kind (academic institution, GLAM, research center, funder, company, non-profit or informal group) is given by organization_type. A unit inside a larger body is an Organization too: a university DH lab, a digitization studio or a library's digital collections department each get their own Organization record, typed RESEARCH_CENTER or GLAM_INSTITUTION, with organization_structure pointing at the parent university or institution. Create the sub-organization record whenever the unit has its own identity — a name researchers use, its own staff, services or tools — rather than folding it into its parent. All organizations use the idhi:organization:<shortid> URN form." ;
@@ -4459,22 +4459,22 @@ idhi:Organization a owl:Class ;
 
 idhi:PersonOrgRoleEnum a owl:Class ;
     rdfs:label "PersonOrgRoleEnum" ;
-    owl:unionOf ( <https://idhi_placeholder/linkml/PersonOrgRoleEnum#EMPLOYEE> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#FACULTY> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#RESEARCHER> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#STUDENT> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#INTERN> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#FOUNDER> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#OWNER> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#ADVISOR> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#CONTRACTOR> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#VOLUNTEER> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#MEMBER> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#FELLOW> <https://idhi_placeholder/linkml/PersonOrgRoleEnum#AFFILIATE> ) ;
+    owl:unionOf ( <https://idh-index.org/linkml/PersonOrgRoleEnum#EMPLOYEE> <https://idh-index.org/linkml/PersonOrgRoleEnum#FACULTY> <https://idh-index.org/linkml/PersonOrgRoleEnum#RESEARCHER> <https://idh-index.org/linkml/PersonOrgRoleEnum#STUDENT> <https://idh-index.org/linkml/PersonOrgRoleEnum#INTERN> <https://idh-index.org/linkml/PersonOrgRoleEnum#FOUNDER> <https://idh-index.org/linkml/PersonOrgRoleEnum#OWNER> <https://idh-index.org/linkml/PersonOrgRoleEnum#ADVISOR> <https://idh-index.org/linkml/PersonOrgRoleEnum#CONTRACTOR> <https://idh-index.org/linkml/PersonOrgRoleEnum#VOLUNTEER> <https://idh-index.org/linkml/PersonOrgRoleEnum#MEMBER> <https://idh-index.org/linkml/PersonOrgRoleEnum#FELLOW> <https://idh-index.org/linkml/PersonOrgRoleEnum#AFFILIATE> ) ;
     skos:definition "IDHI-governed roles and statuses for a person's formal relationship with an organization. Choose the most specific applicable role, use separate Affiliation instances for distinct concurrent or successive roles, and keep project-specific responsibilities in ProjectParticipation." ;
     skos:inScheme idhi:idhi ;
-    linkml:permissible_values <https://idhi_placeholder/linkml/PersonOrgRoleEnum#ADVISOR>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#AFFILIATE>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#CONTRACTOR>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#EMPLOYEE>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#FACULTY>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#FELLOW>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#FOUNDER>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#INTERN>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#MEMBER>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#OWNER>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#RESEARCHER>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#STUDENT>,
-        <https://idhi_placeholder/linkml/PersonOrgRoleEnum#VOLUNTEER> .
+    linkml:permissible_values <https://idh-index.org/linkml/PersonOrgRoleEnum#ADVISOR>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#AFFILIATE>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#CONTRACTOR>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#EMPLOYEE>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#FACULTY>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#FELLOW>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#FOUNDER>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#INTERN>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#MEMBER>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#OWNER>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#RESEARCHER>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#STUDENT>,
+        <https://idh-index.org/linkml/PersonOrgRoleEnum#VOLUNTEER> .
 
 idhi:name a owl:ObjectProperty ;
     rdfs:label "name" ;
@@ -4511,17 +4511,8 @@ idhi:type a owl:DatatypeProperty ;
 idhi:LangString a owl:Class ;
     rdfs:label "LangString" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:language ],
-        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
             owl:onProperty idhi:language ],
-        [ a owl:Restriction ;
-            owl:minCardinality 1 ;
-            owl:onProperty idhi:value ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty idhi:value ],
         [ a owl:Restriction ;
             owl:allValuesFrom [ a rdfs:Datatype ;
                     owl:intersectionOf ( xsd:string [ a rdfs:Datatype ;
@@ -4529,7 +4520,16 @@ idhi:LangString a owl:Class ;
                                 owl:withRestrictions ( [ xsd:pattern "^[A-Za-z]{1,8}(-[A-Za-z0-9]{1,8})*$" ] ) ] ) ] ;
             owl:onProperty idhi:language ],
         [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:language ],
+        [ a owl:Restriction ;
+            owl:minCardinality 1 ;
+            owl:onProperty idhi:value ],
+        [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty idhi:value ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
             owl:onProperty idhi:value ] ;
     skos:definition "A single language-tagged text value. Instances are combined in a multivalued slot to give variants of one field in any language identified by a BCP-47 tag. Use one LangString per language; do not repeat a language within the same field." ;
     skos:exactMatch rdf:langString ;

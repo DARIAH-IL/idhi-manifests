@@ -14,7 +14,7 @@ _Common licenses for tools, datasets and training materials. Extend as needed wi
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/LicenseEnum](https://idhi_placeholder/linkml/enum/LicenseEnum)
+URI: [idhi:enum/LicenseEnum](https://idh-index.org/linkml/enum/LicenseEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -53,7 +53,7 @@ URI: [idhi:enum/LicenseEnum](https://idhi_placeholder/linkml/enum/LicenseEnum)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -67,7 +67,7 @@ URI: [idhi:enum/LicenseEnum](https://idhi_placeholder/linkml/enum/LicenseEnum)
 name: LicenseEnum
 description: Common licenses for tools, datasets and training materials. Extend as
   needed with canonical meanings.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   CC_BY_4_0:

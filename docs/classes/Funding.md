@@ -144,7 +144,7 @@ URI: [schema:MonetaryGrant](http://schema.org/MonetaryGrant)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -173,7 +173,7 @@ description: A distinct funding award for a project, identifying the organizatio
   This is the only place to record a project's funder; do not add a funder role in
   organization_roles. It is inlined within the funded Project and has no independent
   ID.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 slots:
 - funding_organization
 - funding_amount
@@ -199,12 +199,12 @@ description: A distinct funding award for a project, identifying the organizatio
   This is the only place to record a project's funder; do not add a funder role in
   organization_roles. It is inlined within the funded Project and has no independent
   ID.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 attributes:
   funding_organization:
     name: funding_organization
     description: The organization that provides this funding award (by IDHI URN).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:funder
     owner: Funding
@@ -217,7 +217,7 @@ attributes:
     description: Amount awarded by the funding organization, if public, in the currency
       given by funding_currency, or ILS when no currency is recorded. Omit rather
       than guess.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: frapo:hasMonetaryValue
     owner: Funding
@@ -228,7 +228,7 @@ attributes:
     name: funding_currency
     description: Currency of funding_amount. Record it whenever the amount is present
       and the currency is known; omit it when no amount is recorded.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:currency
     owner: Funding
@@ -240,7 +240,7 @@ attributes:
     description: Official multilingual title of the individual grant or award. Use
       this for the award's title, not the broader recurring programme, which belongs
       in funding_program.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:name
     owner: Funding
@@ -256,7 +256,7 @@ attributes:
       which the award was made. This uses an IDHI-specific property because FRAPO
       defines FundingProgramme as a class but has no fitting property for a literal
       programme label.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: idhi:fundingProgram
     owner: Funding
@@ -270,7 +270,7 @@ attributes:
     name: grant_number
     description: Identifier assigned to the grant by its funding organization. Use
       the funder's exact value and omit it when none is published.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: frapo:hasGrantNumber
     owner: Funding
@@ -282,7 +282,7 @@ attributes:
     description: Public landing page for the individual award or its authoritative
       funding record. Use the funding organization's homepage on the Organization
       record instead when no award-specific page exists.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:url
     owner: Funding
@@ -294,7 +294,7 @@ attributes:
     description: Start of the event, of the project's runtime, or of a relationship's
       validity, such as when participation, affiliation, maintenance responsibility
       or formal containment began.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:startDate
     owner: Funding
@@ -308,7 +308,7 @@ attributes:
     name: end_date
     description: End of the event, project runtime or relationship. Omit for ongoing
       relationships and open-ended projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:endDate
     owner: Funding

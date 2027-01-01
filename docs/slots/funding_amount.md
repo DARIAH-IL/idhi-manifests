@@ -65,7 +65,7 @@ URI: [frapo:hasMonetaryValue](http://purl.org/cerif/frapo/hasMonetaryValue)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ name: funding_amount
 description: Amount awarded by the funding organization, if public, in the currency
   given by funding_currency, or ILS when no currency is recorded. Omit rather than
   guess.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: frapo:hasMonetaryValue
 domain_of:

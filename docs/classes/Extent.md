@@ -90,7 +90,7 @@ URI: [schema:QuantitativeValue](http://schema.org/QuantitativeValue)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -118,7 +118,7 @@ description: A quantitative measure of a dataset's size or scope, expressed as a
   quantity and one or more localized unit labels. Use one Extent for each independently
   useful measure, including bytes, records, files, images or duration; do not combine
   multiple measures or explanatory prose in one instance.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 slots:
 - quantity
 - unit
@@ -136,14 +136,14 @@ description: A quantitative measure of a dataset's size or scope, expressed as a
   quantity and one or more localized unit labels. Use one Extent for each independently
   useful measure, including bytes, records, files, images or duration; do not combine
   multiple measures or explanatory prose in one instance.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 attributes:
   quantity:
     name: quantity
     description: The numeric magnitude of an Extent measure. Use an integer when the
       measure is a count or an exact byte total, and a decimal only when the chosen
       unit requires one; put the unit in the accompanying unit slot.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:value
     owner: Extent
@@ -157,7 +157,7 @@ attributes:
       record, image, file or hour. Use one LangString per available language, prefer
       a concise singular unit label rather than a sentence, and keep qualifications
       in the Dataset description or another extent measure.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:unitText
     owner: Extent

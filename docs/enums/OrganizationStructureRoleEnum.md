@@ -14,7 +14,7 @@ _IDHI-governed roles distinguishing the parent organizations of a sub-organizati
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/OrganizationStructureRoleEnum](https://idhi_placeholder/linkml/enum/OrganizationStructureRoleEnum)
+URI: [idhi:enum/OrganizationStructureRoleEnum](https://idh-index.org/linkml/enum/OrganizationStructureRoleEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -49,7 +49,7 @@ URI: [idhi:enum/OrganizationStructureRoleEnum](https://idhi_placeholder/linkml/e
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -64,7 +64,7 @@ name: OrganizationStructureRoleEnum
 description: IDHI-governed roles distinguishing the parent organizations of a sub-organization.
   Use one relationship per parent and role so hosting and ownership are not conflated;
   leave the role unset for ordinary containment.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   HOST:

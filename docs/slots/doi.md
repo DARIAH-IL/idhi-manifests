@@ -77,7 +77,7 @@ URI: [bibo:doi](http://purl.org/ontology/bibo/doi)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -100,7 +100,7 @@ name: doi
 description: The publication, dataset, tool or training material's DOI persistent
   identifier. Record it whenever one exists; it is the preferred deduplication key
   and is supplementary to the IDHI URN.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: bibo:doi
 domain_of:

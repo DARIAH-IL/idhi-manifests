@@ -66,7 +66,7 @@ URI: [schema:name](http://schema.org/name)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ URI: [schema:name](http://schema.org/name)
 name: grant_name
 description: Official multilingual title of the individual grant or award. Use this
   for the award's title, not the broader recurring programme, which belongs in funding_program.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:name
 domain_of:

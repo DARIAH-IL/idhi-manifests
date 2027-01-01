@@ -14,7 +14,7 @@ _The kind of contribution to a publication._
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/AuthorshipRoleEnum](https://idhi_placeholder/linkml/enum/AuthorshipRoleEnum)
+URI: [idhi:enum/AuthorshipRoleEnum](https://idh-index.org/linkml/enum/AuthorshipRoleEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -51,7 +51,7 @@ URI: [idhi:enum/AuthorshipRoleEnum](https://idhi_placeholder/linkml/enum/Authors
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -64,7 +64,7 @@ URI: [idhi:enum/AuthorshipRoleEnum](https://idhi_placeholder/linkml/enum/Authors
 ```yaml
 name: AuthorshipRoleEnum
 description: The kind of contribution to a publication.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   AUTHOR:

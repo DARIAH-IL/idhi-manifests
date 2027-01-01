@@ -66,7 +66,7 @@ URI: [dcat:servesDataset](http://www.w3.org/ns/dcat#servesDataset)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -93,7 +93,7 @@ description: Datasets this tool provides access to — the catalog, corpus, data
   Dataset rather than being modeled as a dataset itself. Use Project.uses_datasets
   for data a project merely consumes, Dataset.datasets for catalog aggregation and
   Dataset.derived_from for dataset-to-dataset provenance.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcat:servesDataset
 domain_of:

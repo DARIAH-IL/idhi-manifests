@@ -336,7 +336,7 @@ URI: [schema:LearningResource](http://schema.org/LearningResource)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -366,7 +366,7 @@ description: A tutorial, lesson or other didactic resource that explains how to 
   for software that performs the action itself.
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slots:
 - name
@@ -415,7 +415,7 @@ description: A tutorial, lesson or other didactic resource that explains how to 
   for software that performs the action itself.
 in_subset:
 - toplevel_entity
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Entity
 slot_usage:
   type:
@@ -433,7 +433,7 @@ attributes:
       LangString per available language and do not repeat a language. Prefer the official
       localized name for organizations; for projects, tools and services, use localized
       names supplied by the team rather than translating branded names without authority.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: skos:prefLabel
     owner: TrainingMaterial
@@ -456,7 +456,7 @@ attributes:
     description: The publication, dataset, tool or training material's DOI persistent
       identifier. Record it whenever one exists; it is the preferred deduplication
       key and is supplementary to the IDHI URN.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: bibo:doi
     owner: TrainingMaterial
@@ -473,7 +473,7 @@ attributes:
     name: training_material_type
     description: The material's primary didactic form. Choose the single value that
       best describes how learners engage with it, not its file format.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:learningResourceType
     owner: TrainingMaterial
@@ -485,7 +485,7 @@ attributes:
     description: People or organizations responsible for creating the training material
       (by IDHI URN). Use publisher for the organization that formally releases it
       when that differs from its creators.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:creator
     owner: TrainingMaterial
@@ -498,7 +498,7 @@ attributes:
     description: The organization formally publishing the dataset or training material
       (by IDHI URN); use creators for responsibility for making a training material
       and Publication.publisher_name for the press that released a publication.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:publisher
     owner: TrainingMaterial
@@ -511,7 +511,7 @@ attributes:
     description: Knowledge or skills a learner should gain by completing the material,
       as multilingual statements. Use one entry per distinct outcome; do not use this
       for prerequisites.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:teaches
     owner: TrainingMaterial
@@ -526,7 +526,7 @@ attributes:
     description: Intended learner groups, as multilingual labels such as researchers,
       librarians or students. Use educational_level separately for the expected level
       of study or expertise.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:audience
     owner: TrainingMaterial
@@ -541,7 +541,7 @@ attributes:
     description: Knowledge, skills, software or prior material learners should have
       before starting, expressed as multilingual text. Omit when no prerequisites
       apply.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:coursePrerequisites
     owner: TrainingMaterial
@@ -556,7 +556,7 @@ attributes:
     description: Expected learner level, as multilingual text such as beginner, intermediate
       or graduate. Use target_audiences for who the material serves rather than their
       proficiency.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:educationalLevel
     owner: TrainingMaterial
@@ -573,7 +573,7 @@ attributes:
       complete language version and do not include a language used only in captions
       or examples; for datasets, record the languages of the data rather than its
       metadata page.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:language
     owner: TrainingMaterial
@@ -588,7 +588,7 @@ attributes:
     description: Direct landing or access URL for the instructional resource. Use
       homepage for a broader site about the material and material_url for the resource
       learners open.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:url
     owner: TrainingMaterial
@@ -602,7 +602,7 @@ attributes:
       application/vnd.apache.parquet or video/mp4. Dataset records may list multiple
       formats; do not use this for an intellectual or didactic form, which belongs
       in dataset_type or training_material_type.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:format
     owner: TrainingMaterial
@@ -615,7 +615,7 @@ attributes:
     description: The license under which the tool, dataset or training material is
       released. Required for anything advertised as reusable; omit only if genuinely
       unknown.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:license
     owner: TrainingMaterial
@@ -627,7 +627,7 @@ attributes:
   date_issued:
     name: date_issued
     description: Formal publication date (or year-01-01 if only the year is known).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:issued
     owner: TrainingMaterial
@@ -642,7 +642,7 @@ attributes:
       tool, service or dataset, or taught by this training material. Prefer the most
       specific applicable activity; multiple values are expected. This is the primary
       DH-facet for discovery.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:subject
     owner: TrainingMaterial
@@ -662,7 +662,7 @@ attributes:
       software that is merely how the material was produced or how the service is
       delivered behind the scenes; the test is whether someone who found the tool
       would want this record returned alongside it.'
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:about
     owner: TrainingMaterial
@@ -675,7 +675,7 @@ attributes:
     name: related_services
     description: Services that the material explains how to access or use (by IDHI
       URN). Do not use this for the organization publishing the material.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:about
     owner: TrainingMaterial
@@ -687,7 +687,7 @@ attributes:
     name: related_datasets
     description: Datasets used as the subject or worked example of the material (by
       IDHI URN). Do not use this for incidental source data that learners never encounter.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:about
     owner: TrainingMaterial
@@ -700,7 +700,7 @@ attributes:
     description: The larger training material of which this resource is a module or
       lesson (by IDHI URN). Use only for formal instructional containment, not loose
       topical similarity.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:isPartOf
     owner: TrainingMaterial
@@ -712,7 +712,7 @@ attributes:
     description: Further relevant web pages beyond the homepage (blog, social-media
       profile, registry entry, press coverage...). For records describing the same
       entity in other systems use same_as instead.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:page
     owner: TrainingMaterial
@@ -729,7 +729,7 @@ attributes:
     name: contact_email
     description: A published contact address for the entity (office, team or service-desk
       mailbox). For a person's own addresses use 'emails'.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:email
     owner: TrainingMaterial
@@ -745,7 +745,7 @@ attributes:
     name: type
     description: Discriminator identifying the record's class; used for polymorphic
       serialization and deserialization.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: rdf:type
     owner: TrainingMaterial
@@ -762,7 +762,7 @@ attributes:
       \ is the lowercase snake_case class name; each concrete class enforces its own\
       \ token via slot_usage. External identifiers (ORCID, ROR, DOI...) are supplementary\
       \ and go in their dedicated slots — never here."
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:identifier
     identifier: true
@@ -779,7 +779,7 @@ attributes:
     name: description
     description: Multilingual free-text description (a few sentences aimed at index
       visitors, not internal notes).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:description
     owner: TrainingMaterial
@@ -795,7 +795,7 @@ attributes:
       Use for a single image that must travel with the entity record; omit it when
       no image is available, and use homepage or additional_urls for externally hosted
       pages rather than encoding a URL here.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:image
     owner: TrainingMaterial
@@ -805,7 +805,7 @@ attributes:
   homepage:
     name: homepage
     description: Public landing page of the entity, if one exists.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: foaf:homepage
     owner: TrainingMaterial
@@ -817,7 +817,7 @@ attributes:
     description: URIs of records in OTHER systems describing the same real-world entity
       (Wikidata, PeriodO, GeoNames...). Use for linked-data alignment, not for the
       entity's own pages (use homepage).
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:sameAs
     owner: TrainingMaterial
@@ -831,7 +831,7 @@ attributes:
       top-level entity. Deliberately NOT a controlled enum, but prefer wording that
       matches a concept in an established ontology or thesaurus (e.g. Wikidata, Getty
       AAT, TaDiRAH) so tags can later be reconciled against it.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcat:keyword
     owner: TrainingMaterial

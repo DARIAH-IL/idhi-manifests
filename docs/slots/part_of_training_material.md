@@ -65,7 +65,7 @@ URI: [dcterms:isPartOf](http://purl.org/dc/terms/isPartOf)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ name: part_of_training_material
 description: The larger training material of which this resource is a module or lesson
   (by IDHI URN). Use only for formal instructional containment, not loose topical
   similarity.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:isPartOf
 domain_of:

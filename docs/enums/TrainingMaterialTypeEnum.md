@@ -14,7 +14,7 @@ _Didactic forms of training material. Choose the form that describes the learner
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/TrainingMaterialTypeEnum](https://idhi_placeholder/linkml/enum/TrainingMaterialTypeEnum)
+URI: [idhi:enum/TrainingMaterialTypeEnum](https://idh-index.org/linkml/enum/TrainingMaterialTypeEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -53,7 +53,7 @@ URI: [idhi:enum/TrainingMaterialTypeEnum](https://idhi_placeholder/linkml/enum/T
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -67,7 +67,7 @@ URI: [idhi:enum/TrainingMaterialTypeEnum](https://idhi_placeholder/linkml/enum/T
 name: TrainingMaterialTypeEnum
 description: Didactic forms of training material. Choose the form that describes the
   learner's intended mode of engagement rather than the resource's technical format.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   TUTORIAL:

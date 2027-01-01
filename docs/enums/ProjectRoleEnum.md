@@ -14,7 +14,7 @@ _A person's role in a project. Where a CRediT (Contributor Roles Taxonomy) conce
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/ProjectRoleEnum](https://idhi_placeholder/linkml/enum/ProjectRoleEnum)
+URI: [idhi:enum/ProjectRoleEnum](https://idh-index.org/linkml/enum/ProjectRoleEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -57,7 +57,7 @@ URI: [idhi:enum/ProjectRoleEnum](https://idhi_placeholder/linkml/enum/ProjectRol
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -71,7 +71,7 @@ URI: [idhi:enum/ProjectRoleEnum](https://idhi_placeholder/linkml/enum/ProjectRol
 name: ProjectRoleEnum
 description: A person's role in a project. Where a CRediT (Contributor Roles Taxonomy)
   concept approximates the role, `meaning:` records it.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   PRINCIPAL_INVESTIGATOR:

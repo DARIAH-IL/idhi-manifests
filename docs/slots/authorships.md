@@ -66,7 +66,7 @@ URI: [dcterms:creator](http://purl.org/dc/terms/creator)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: authorships
 description: People who contributed to the containing publication, as reified Authorship
   objects carrying author, byline order and role. Define each authorship only here
   on its Publication; do not duplicate it on the Person.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:creator
 domain_of:

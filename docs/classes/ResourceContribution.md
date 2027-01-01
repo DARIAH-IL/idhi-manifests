@@ -116,7 +116,7 @@ URI: [schema:Role](http://schema.org/Role)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -146,7 +146,7 @@ description: A person or organization contributing to the containing Tool or Dat
   development, maintenance, hosting or provision of access, data curation or other
   named contributions; use publisher where supported for formal publication responsibility
   and Project.project_participations for project-level work.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 slots:
 - contributor
@@ -167,7 +167,7 @@ description: A person or organization contributing to the containing Tool or Dat
   development, maintenance, hosting or provision of access, data curation or other
   named contributions; use publisher where supported for formal publication responsibility
   and Project.project_participations for project-level work.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 attributes:
   contributor:
@@ -175,7 +175,7 @@ attributes:
     description: The person or organization contributing to the containing Tool or
       Dataset (by IDHI URN). Use only in resource_contributions; do not duplicate
       the relationship on the Agent.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:contributor
     owner: ResourceContribution
@@ -188,7 +188,7 @@ attributes:
     description: The contributor's responsibility for the containing Tool or Dataset.
       Choose the most specific applicable role and create separate relationships when
       one contributor has materially distinct responsibilities.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:roleName
     owner: ResourceContribution
@@ -201,7 +201,7 @@ attributes:
     description: Start of the event, of the project's runtime, or of a relationship's
       validity, such as when participation, affiliation, maintenance responsibility
       or formal containment began.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:startDate
     owner: ResourceContribution
@@ -215,7 +215,7 @@ attributes:
     name: end_date
     description: End of the event, project runtime or relationship. Omit for ongoing
       relationships and open-ended projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:endDate
     owner: ResourceContribution

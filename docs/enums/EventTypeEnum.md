@@ -14,7 +14,7 @@ _Kinds of scholarly events._
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/EventTypeEnum](https://idhi_placeholder/linkml/enum/EventTypeEnum)
+URI: [idhi:enum/EventTypeEnum](https://idh-index.org/linkml/enum/EventTypeEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -53,7 +53,7 @@ URI: [idhi:enum/EventTypeEnum](https://idhi_placeholder/linkml/enum/EventTypeEnu
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -66,7 +66,7 @@ URI: [idhi:enum/EventTypeEnum](https://idhi_placeholder/linkml/enum/EventTypeEnu
 ```yaml
 name: EventTypeEnum
 description: Kinds of scholarly events.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   CONFERENCE:

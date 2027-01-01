@@ -37,7 +37,7 @@ URI: [xsd:base64Binary](http://www.w3.org/2001/XMLSchema#base64Binary)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 

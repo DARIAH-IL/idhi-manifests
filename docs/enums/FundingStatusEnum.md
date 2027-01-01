@@ -14,7 +14,7 @@ _IDHI-governed values for the current primary way a project is financially or op
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/FundingStatusEnum](https://idhi_placeholder/linkml/enum/FundingStatusEnum)
+URI: [idhi:enum/FundingStatusEnum](https://idh-index.org/linkml/enum/FundingStatusEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -52,7 +52,7 @@ URI: [idhi:enum/FundingStatusEnum](https://idhi_placeholder/linkml/enum/FundingS
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -68,7 +68,7 @@ description: IDHI-governed values for the current primary way a project is finan
   or operationally sustained; no established controlled vocabulary covers these project-maintenance
   states. Historical grants belong in Funding records; choose the value that best
   describes the project's present circumstances.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   ACTIVE_GRANT_FUNDING:

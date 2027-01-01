@@ -14,7 +14,7 @@ _Digital-humanities research activities: Analyzing, Capturing, Creating, Dissemi
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/DigitalHumanitiesActivityEnum](https://idhi_placeholder/linkml/enum/DigitalHumanitiesActivityEnum)
+URI: [idhi:enum/DigitalHumanitiesActivityEnum](https://idh-index.org/linkml/enum/DigitalHumanitiesActivityEnum)
 ## Enumeration Source
 **Reachable From:**
 - **Source:** NONE
@@ -230,7 +230,7 @@ URI: [idhi:enum/DigitalHumanitiesActivityEnum](https://idhi_placeholder/linkml/e
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -251,7 +251,7 @@ annotations:
     value: turtle
 description: 'Digital-humanities research activities: Analyzing, Capturing, Creating,
   Disseminating, Enriching, Interpreting, Storing, and their more specific subactivities.'
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   tadirah:abstractThinking:

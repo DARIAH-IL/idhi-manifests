@@ -100,7 +100,7 @@ URI: [schema:Role](http://schema.org/Role)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -128,7 +128,7 @@ description: 'Abstract base for reified relationships that carry their own role 
   validity metadata. A Relationship is used instead of a direct edge whenever the
   connection between two entities needs its own metadata: a role and/or a validity
   interval. Never instantiated directly.'
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 abstract: true
 slots:
 - start_date
@@ -147,7 +147,7 @@ description: 'Abstract base for reified relationships that carry their own role 
   validity metadata. A Relationship is used instead of a direct edge whenever the
   connection between two entities needs its own metadata: a role and/or a validity
   interval. Never instantiated directly.'
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 abstract: true
 attributes:
   start_date:
@@ -155,7 +155,7 @@ attributes:
     description: Start of the event, of the project's runtime, or of a relationship's
       validity, such as when participation, affiliation, maintenance responsibility
       or formal containment began.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:startDate
     owner: Relationship
@@ -169,7 +169,7 @@ attributes:
     name: end_date
     description: End of the event, project runtime or relationship. Omit for ongoing
       relationships and open-ended projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:endDate
     owner: Relationship

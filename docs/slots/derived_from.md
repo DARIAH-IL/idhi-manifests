@@ -66,7 +66,7 @@ URI: [prov:wasDerivedFrom](http://www.w3.org/ns/prov#wasDerivedFrom)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: derived_from
 description: Source datasets from which this dataset was re-OCRed, cleaned, transformed,
   subsetted or otherwise derived. Reference each immediate source by IDHI URN; use
   datasets only for catalog aggregation rather than provenance.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: prov:wasDerivedFrom
 domain_of:

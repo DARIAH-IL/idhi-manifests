@@ -66,7 +66,7 @@ URI: [dcterms:publisher](http://purl.org/dc/terms/publisher)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -90,7 +90,7 @@ description: Name of the press, imprint or issuing body that released the public
   as free multilingual text. Use this rather than an IDHI URN, since commercial publishers
   are not indexed as Organization records; use published_in for the journal, book
   or proceedings the work appeared in.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:publisher
 domain_of:

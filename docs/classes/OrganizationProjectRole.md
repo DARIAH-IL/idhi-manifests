@@ -115,7 +115,7 @@ URI: [cerif:Project_OrganisationUnit](https://w3id.org/cerif/model#Project_Organ
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -143,7 +143,7 @@ description: An organization's engagement nested in a Project, so the project is
   from the containing record. Use one instance per role in Project.organization_roles
   and do not provide the containing project's ID. Record a funder with Project.funding,
   not with a role here.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 slots:
 - organization
@@ -162,7 +162,7 @@ description: An organization's engagement nested in a Project, so the project is
   from the containing record. Use one instance per role in Project.organization_roles
   and do not provide the containing project's ID. Record a funder with Project.funding,
   not with a role here.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 attributes:
   organization:
@@ -173,7 +173,7 @@ attributes:
       two relationship types whose external terms differ (schema:affiliation for Affiliation,
       schema:participant for OrganizationProjectRole), so neither can be asserted
       for both.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: idhi:relatedOrganization
     owner: OrganizationProjectRole
@@ -188,7 +188,7 @@ attributes:
       consortium, PARTNER contributes work, DATA_PROVIDER supplies source data, and
       HOST provides the institutional home. Create one relationship instance per role;
       record a funder with Project.funding, not with a role here.'
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:roleName
     owner: OrganizationProjectRole
@@ -200,7 +200,7 @@ attributes:
     description: Start of the event, of the project's runtime, or of a relationship's
       validity, such as when participation, affiliation, maintenance responsibility
       or formal containment began.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:startDate
     owner: OrganizationProjectRole
@@ -214,7 +214,7 @@ attributes:
     name: end_date
     description: End of the event, project runtime or relationship. Omit for ongoing
       relationships and open-ended projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:endDate
     owner: OrganizationProjectRole

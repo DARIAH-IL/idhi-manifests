@@ -67,7 +67,7 @@ URI: [dcterms:license](http://purl.org/dc/terms/license)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ URI: [dcterms:license](http://purl.org/dc/terms/license)
 name: license
 description: The license under which the tool, dataset or training material is released.
   Required for anything advertised as reusable; omit only if genuinely unknown.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:license
 domain_of:

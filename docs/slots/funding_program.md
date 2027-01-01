@@ -14,7 +14,7 @@ _Multilingual name of the broader funding programme or scheme under which the aw
 
 
 
-URI: [idhi:fundingProgram](https://idhi_placeholder/linkml/fundingProgram)
+URI: [idhi:fundingProgram](https://idh-index.org/linkml/fundingProgram)
 <!-- no inheritance hierarchy -->
 
 
@@ -40,7 +40,7 @@ URI: [idhi:fundingProgram](https://idhi_placeholder/linkml/fundingProgram)
 | --- | --- |
 | Range | [LangString](../classes/LangString.md) |
 | Domain Of | [Funding](../classes/Funding.md) |
-| Slot URI | [idhi:fundingProgram](https://idhi_placeholder/linkml/fundingProgram) |
+| Slot URI | [idhi:fundingProgram](https://idh-index.org/linkml/fundingProgram) |
 
 ### Cardinality and Requirements
 
@@ -66,7 +66,7 @@ URI: [idhi:fundingProgram](https://idhi_placeholder/linkml/fundingProgram)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: funding_program
 description: Multilingual name of the broader funding programme or scheme under which
   the award was made. This uses an IDHI-specific property because FRAPO defines FundingProgramme
   as a class but has no fitting property for a literal programme label.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: idhi:fundingProgram
 domain_of:

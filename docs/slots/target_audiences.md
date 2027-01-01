@@ -66,7 +66,7 @@ URI: [dcterms:audience](http://purl.org/dc/terms/audience)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: target_audiences
 description: Intended learner groups, as multilingual labels such as researchers,
   librarians or students. Use educational_level separately for the expected level
   of study or expertise.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:audience
 domain_of:

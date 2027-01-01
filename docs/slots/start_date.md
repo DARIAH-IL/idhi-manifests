@@ -75,7 +75,7 @@ URI: [schema:startDate](http://schema.org/startDate)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -98,7 +98,7 @@ name: start_date
 description: Start of the event, of the project's runtime, or of a relationship's
   validity, such as when participation, affiliation, maintenance responsibility or
   formal containment began.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:startDate
 domain_of:

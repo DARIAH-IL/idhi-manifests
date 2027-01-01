@@ -75,7 +75,7 @@ URI: [schema:image](http://schema.org/image)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -99,7 +99,7 @@ description: A representative image embedded as Base64-encoded binary content. U
   for a single image that must travel with the entity record; omit it when no image
   is available, and use homepage or additional_urls for externally hosted pages rather
   than encoding a URL here.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:image
 domain_of:

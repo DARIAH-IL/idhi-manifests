@@ -66,7 +66,7 @@ URI: [schema:programmingLanguage](http://schema.org/programmingLanguage)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: programming_languages
 description: Implementation languages, as technical labels such as Python or JavaScript.
   Use one value for each language in which the tool is implemented; do not use this
   slot for natural languages supported by the tool.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:programmingLanguage
 domain_of:

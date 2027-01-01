@@ -65,7 +65,7 @@ URI: [schema:roleName](http://schema.org/roleName)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -91,7 +91,7 @@ description: The person's function within the project team. Use PRINCIPAL_INVEST
   CONSULTANT for bounded external professional work, RESEARCHER for scholarly research,
   STUDENT for enrolled students, ADVISOR for mentorship, and CONTRIBUTOR only when
   none of the specific values fits.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:roleName
 domain_of:

@@ -65,7 +65,7 @@ URI: [schema:currency](http://schema.org/currency)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -87,7 +87,7 @@ URI: [schema:currency](http://schema.org/currency)
 name: funding_currency
 description: Currency of funding_amount. Record it whenever the amount is present
   and the currency is known; omit it when no amount is recorded.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:currency
 domain_of:

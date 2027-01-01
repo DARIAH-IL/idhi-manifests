@@ -31,7 +31,7 @@ URI: [ToplevelEntity](../subsets/ToplevelEntity.md)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 

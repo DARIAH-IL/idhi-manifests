@@ -14,7 +14,7 @@ _IDHI-governed roles and statuses for a person's formal relationship with an org
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/PersonOrgRoleEnum](https://idhi_placeholder/linkml/enum/PersonOrgRoleEnum)
+URI: [idhi:enum/PersonOrgRoleEnum](https://idh-index.org/linkml/enum/PersonOrgRoleEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -60,7 +60,7 @@ URI: [idhi:enum/PersonOrgRoleEnum](https://idhi_placeholder/linkml/enum/PersonOr
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -76,7 +76,7 @@ description: IDHI-governed roles and statuses for a person's formal relationship
   an organization. Choose the most specific applicable role, use separate Affiliation
   instances for distinct concurrent or successive roles, and keep project-specific
   responsibilities in ProjectParticipation.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   EMPLOYEE:

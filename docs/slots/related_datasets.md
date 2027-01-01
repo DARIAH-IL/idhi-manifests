@@ -66,7 +66,7 @@ URI: [schema:about](http://schema.org/about)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ URI: [schema:about](http://schema.org/about)
 name: related_datasets
 description: Datasets used as the subject or worked example of the material (by IDHI
   URN). Do not use this for incidental source data that learners never encounter.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:about
 domain_of:

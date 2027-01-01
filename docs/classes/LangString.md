@@ -116,7 +116,7 @@ URI: [rdf:langString](http://www.w3.org/1999/02/22-rdf-syntax-ns#langString)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -143,7 +143,7 @@ name: LangString
 description: A single language-tagged text value. Instances are combined in a multivalued
   slot to give variants of one field in any language identified by a BCP-47 tag. Use
   one LangString per language; do not repeat a language within the same field.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 slots:
 - language
 - value
@@ -160,7 +160,7 @@ name: LangString
 description: A single language-tagged text value. Instances are combined in a multivalued
   slot to give variants of one field in any language identified by a BCP-47 tag. Use
   one LangString per language; do not repeat a language within the same field.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 attributes:
   language:
     name: language
@@ -168,7 +168,7 @@ attributes:
       Use the shortest registered tag that accurately identifies the text; the deliberately
       permissive syntax guard accepts private and grandfathered tags and does not
       verify registration in the IANA language-subtag registry.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: dcterms:language
     owner: LangString
@@ -180,7 +180,7 @@ attributes:
   value:
     name: value
     description: A localized text, in the language given by 'language'.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: rdf:value
     owner: LangString

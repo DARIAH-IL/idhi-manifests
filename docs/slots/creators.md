@@ -66,7 +66,7 @@ URI: [dcterms:creator](http://purl.org/dc/terms/creator)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: creators
 description: People or organizations responsible for creating the training material
   (by IDHI URN). Use publisher for the organization that formally releases it when
   that differs from its creators.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:creator
 domain_of:

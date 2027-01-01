@@ -66,7 +66,7 @@ URI: [schema:teaches](http://schema.org/teaches)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: learning_outcomes
 description: Knowledge or skills a learner should gain by completing the material,
   as multilingual statements. Use one entry per distinct outcome; do not use this
   for prerequisites.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:teaches
 domain_of:

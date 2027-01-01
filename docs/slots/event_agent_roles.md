@@ -66,7 +66,7 @@ URI: [schema:participant](http://schema.org/participant)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -90,7 +90,7 @@ description: People and organizations involved in the containing event, with the
   role and optional relationship dates. Define each involvement only on the Event;
   use Publication.authorships for authorship and presented_at for the event at which
   a publication was presented.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:participant
 domain_of:

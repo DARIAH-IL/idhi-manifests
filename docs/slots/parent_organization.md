@@ -66,7 +66,7 @@ URI: [schema:parentOrganization](http://schema.org/parentOrganization)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: parent_organization
 description: The larger organization containing the current child organization (by
   IDHI URN). Use only in Organization.organization_structure; define the relationship
   on the child rather than the parent.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:parentOrganization
 domain_of:

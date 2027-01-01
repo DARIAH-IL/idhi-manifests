@@ -65,7 +65,7 @@ URI: [frapo:hasGrantNumber](http://purl.org/cerif/frapo/hasGrantNumber)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -87,7 +87,7 @@ URI: [frapo:hasGrantNumber](http://purl.org/cerif/frapo/hasGrantNumber)
 name: grant_number
 description: Identifier assigned to the grant by its funding organization. Use the
   funder's exact value and omit it when none is published.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: frapo:hasGrantNumber
 domain_of:

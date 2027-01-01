@@ -14,7 +14,7 @@ _The project's current primary funding or sustainability status at the time the 
 
 
 
-URI: [idhi:fundingStatus](https://idhi_placeholder/linkml/fundingStatus)
+URI: [idhi:fundingStatus](https://idh-index.org/linkml/fundingStatus)
 <!-- no inheritance hierarchy -->
 
 
@@ -40,7 +40,7 @@ URI: [idhi:fundingStatus](https://idhi_placeholder/linkml/fundingStatus)
 | --- | --- |
 | Range | [FundingStatusEnum](../enums/FundingStatusEnum.md) |
 | Domain Of | [Project](../classes/Project.md) |
-| Slot URI | [idhi:fundingStatus](https://idhi_placeholder/linkml/fundingStatus) |
+| Slot URI | [idhi:fundingStatus](https://idh-index.org/linkml/fundingStatus) |
 
 ### Cardinality and Requirements
 
@@ -65,7 +65,7 @@ URI: [idhi:fundingStatus](https://idhi_placeholder/linkml/fundingStatus)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -90,7 +90,7 @@ description: The project's current primary funding or sustainability status at t
   preserve past and current award history; update it when the project's circumstances
   change. This uses an IDHI-specific property because established vocabularies do
   not provide a controlled current-sustainability status for projects.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: idhi:fundingStatus
 domain_of:

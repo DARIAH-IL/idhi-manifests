@@ -66,7 +66,7 @@ URI: [schema:roleName](http://schema.org/roleName)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: resource_contribution_role
 description: The contributor's responsibility for the containing Tool or Dataset.
   Choose the most specific applicable role and create separate relationships when
   one contributor has materially distinct responsibilities.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:roleName
 domain_of:

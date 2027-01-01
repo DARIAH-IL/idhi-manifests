@@ -66,7 +66,7 @@ URI: [schema:agent](http://schema.org/agent)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -89,7 +89,7 @@ name: event_agent
 description: The person or organization involved in the containing event (by IDHI
   URN). Use only in Event.event_agent_roles; do not duplicate the relationship on
   the Agent.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:agent
 domain_of:

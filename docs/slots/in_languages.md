@@ -74,7 +74,7 @@ URI: [dcterms:language](http://purl.org/dc/terms/language)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -98,7 +98,7 @@ description: Languages substantially represented in a dataset or in which instru
   content is available, using BCP-47 tags. For training material, record every complete
   language version and do not include a language used only in captions or examples;
   for datasets, record the languages of the data rather than its metadata page.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: dcterms:language
 domain_of:

@@ -65,7 +65,7 @@ URI: [schema:learningResourceType](http://schema.org/learningResourceType)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -87,7 +87,7 @@ URI: [schema:learningResourceType](http://schema.org/learningResourceType)
 name: training_material_type
 description: The material's primary didactic form. Choose the single value that best
   describes how learners engage with it, not its file format.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:learningResourceType
 domain_of:

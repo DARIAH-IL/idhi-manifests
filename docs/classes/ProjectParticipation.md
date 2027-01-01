@@ -115,7 +115,7 @@ URI: [cerif:Project_Person](https://w3id.org/cerif/model#Project_Person)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -143,7 +143,7 @@ description: A person's participation nested in a Project, so the project is inf
   from the containing record. Use one instance per participant and role in Project.project_participations
   and do not define project participation in Person; if a person changed roles over
   time, create one instance per role with start and end dates.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 slots:
 - participant
@@ -162,14 +162,14 @@ description: A person's participation nested in a Project, so the project is inf
   from the containing record. Use one instance per participant and role in Project.project_participations
   and do not define project participation in Person; if a person changed roles over
   time, create one instance per role with start and end dates.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 is_a: Relationship
 attributes:
   participant:
     name: participant
     description: The person taking part in the containing project (by IDHI URN). Use
       in Project.project_participations; do not define the relationship on the Person.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:participant
     owner: ProjectParticipation
@@ -185,7 +185,7 @@ attributes:
       CONSULTANT for bounded external professional work, RESEARCHER for scholarly
       research, STUDENT for enrolled students, ADVISOR for mentorship, and CONTRIBUTOR
       only when none of the specific values fits.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:roleName
     owner: ProjectParticipation
@@ -197,7 +197,7 @@ attributes:
     description: Start of the event, of the project's runtime, or of a relationship's
       validity, such as when participation, affiliation, maintenance responsibility
       or formal containment began.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:startDate
     owner: ProjectParticipation
@@ -211,7 +211,7 @@ attributes:
     name: end_date
     description: End of the event, project runtime or relationship. Omit for ongoing
       relationships and open-ended projects.
-    from_schema: https://idhi_placeholder/linkml/idhi
+    from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
     slot_uri: schema:endDate
     owner: ProjectParticipation

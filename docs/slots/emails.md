@@ -66,7 +66,7 @@ URI: [foaf:mbox](http://xmlns.com/foaf/0.1/mbox)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -88,7 +88,7 @@ URI: [foaf:mbox](http://xmlns.com/foaf/0.1/mbox)
 name: emails
 description: Contact email addresses (zero or more). Only record addresses the person
   has agreed to publish in the index.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: foaf:mbox
 domain_of:

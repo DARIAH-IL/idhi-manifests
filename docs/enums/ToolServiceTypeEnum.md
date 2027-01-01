@@ -14,7 +14,7 @@ _Delivery forms for tools and kinds of services. Tool records use the software v
 
 <div data-search-exclude markdown="1">
 
-URI: [idhi:enum/ToolServiceTypeEnum](https://idhi_placeholder/linkml/enum/ToolServiceTypeEnum)
+URI: [idhi:enum/ToolServiceTypeEnum](https://idh-index.org/linkml/enum/ToolServiceTypeEnum)
 
 ## Permissible Values
 | Value | Meaning | Description |
@@ -56,7 +56,7 @@ URI: [idhi:enum/ToolServiceTypeEnum](https://idhi_placeholder/linkml/enum/ToolSe
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -70,7 +70,7 @@ URI: [idhi:enum/ToolServiceTypeEnum](https://idhi_placeholder/linkml/enum/ToolSe
 name: ToolServiceTypeEnum
 description: Delivery forms for tools and kinds of services. Tool records use the
   software values; Service records use the service values.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 permissible_values:
   WEB_APPLICATION:

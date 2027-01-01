@@ -66,7 +66,7 @@ URI: [schema:participant](http://schema.org/participant)
 ### Schema Source
 
 
-* from schema: https://idhi_placeholder/linkml/idhi
+* from schema: https://idh-index.org/linkml/idhi
 
 
 
@@ -90,7 +90,7 @@ description: Organizations engaged in the containing project, as reified Organiz
   objects carrying a coordinator, partner, data provider or host role. Reference each
   organization and infer the project from its containing record; use Project.funding
   to record a funder, not a role here.
-from_schema: https://idhi_placeholder/linkml/idhi
+from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
 slot_uri: schema:participant
 domain_of:
