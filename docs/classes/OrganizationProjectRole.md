@@ -175,7 +175,7 @@ attributes:
       for both.
     from_schema: https://idh-index.org/linkml/idhi
     rank: 1000
-    slot_uri: idhi:relatedOrganization
+    slot_uri: idhi:organization
     owner: OrganizationProjectRole
     domain_of:
     - Affiliation

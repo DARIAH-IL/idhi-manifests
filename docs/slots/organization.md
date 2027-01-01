@@ -14,7 +14,7 @@ _The organization referenced by a person affiliation or project role (by IDHI UR
 
 
 
-URI: [idhi:relatedOrganization](https://idh-index.org/linkml/relatedOrganization)
+URI: [idhi:organization](https://idh-index.org/linkml/organization)
 <!-- no inheritance hierarchy -->
 
 
@@ -41,7 +41,7 @@ URI: [idhi:relatedOrganization](https://idh-index.org/linkml/relatedOrganization
 | --- | --- |
 | Range | [Organization](../classes/Organization.md) |
 | Domain Of | [Affiliation](../classes/Affiliation.md), [OrganizationProjectRole](../classes/OrganizationProjectRole.md) |
-| Slot URI | [idhi:relatedOrganization](https://idh-index.org/linkml/relatedOrganization) |
+| Slot URI | [idhi:organization](https://idh-index.org/linkml/organization) |
 
 ### Cardinality and Requirements
 
@@ -76,7 +76,7 @@ URI: [idhi:relatedOrganization](https://idh-index.org/linkml/relatedOrganization
 
 | Mapping Type | Mapped Value |
 | ---  | ---  |
-| self | idhi:relatedOrganization |
+| self | idhi:organization |
 | native | idhi:organization |
 
 
@@ -94,7 +94,7 @@ description: The organization referenced by a person affiliation or project role
   for OrganizationProjectRole), so neither can be asserted for both.
 from_schema: https://idh-index.org/linkml/idhi
 rank: 1000
-slot_uri: idhi:relatedOrganization
+slot_uri: idhi:organization
 domain_of:
 - Affiliation
 - OrganizationProjectRole
