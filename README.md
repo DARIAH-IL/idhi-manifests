@@ -12,7 +12,7 @@ A LinkML schema has four main sections. In order of appearance in [`idhi.linkml.
 
 ### 1. `prefixes`
 
-Short aliases for namespace URIs, so we can write `dcterms:description` instead of `http://purl.org/dc/terms/description`. Our own namespace is `idhi: https://idhi.co.il/linkml/`. The other prefixes ([XML Schema](https://www.w3.org/TR/xmlschema11-2/), [foaf](http://xmlns.com/foaf/spec/), [schema](https://schema.org/), [bibo](https://www.dublincore.org/specifications/bibo/bibo/), [dcat](https://www.w3.org/TR/vocab-dcat-3/), [PROV](https://www.w3.org/TR/prov-o/), [edm](https://pro.europeana.eu/page/edm-documentation), [cerif](https://eurocris.org/services/main-features-cerif), [skos](https://www.w3.org/TR/skos-reference/), [tadirah](https://vocabs.dariah.eu/tadirah/en/), [coar](https://vocabularies.coar-repositories.org/resource_types/), [spdx](https://spdx.org/licenses/), [ORCID](https://orcid.org/), [ROR](https://ror.org/), [DOI](https://www.doi.org/)) exist so that our classes and fields can *reuse* terms from those vocabularies instead of inventing new ones.
+Short aliases for namespace URIs, so we can write `dcterms:description` instead of `http://purl.org/dc/terms/description`. Our own namespace is `idhi: https://idh-index.org/linkml/`. The other prefixes ([XML Schema](https://www.w3.org/TR/xmlschema11-2/), [foaf](http://xmlns.com/foaf/spec/), [schema](https://schema.org/), [bibo](https://www.dublincore.org/specifications/bibo/bibo/), [dcat](https://www.w3.org/TR/vocab-dcat-3/), [PROV](https://www.w3.org/TR/prov-o/), [edm](https://pro.europeana.eu/page/edm-documentation), [cerif](https://eurocris.org/services/main-features-cerif), [skos](https://www.w3.org/TR/skos-reference/), [tadirah](https://vocabs.dariah.eu/tadirah/en/), [coar](https://vocabularies.coar-repositories.org/resource_types/), [spdx](https://spdx.org/licenses/), [ORCID](https://orcid.org/), [ROR](https://ror.org/), [DOI](https://www.doi.org/)) exist so that our classes and fields can *reuse* terms from those vocabularies instead of inventing new ones.
 
 ### 2. `classes` — the entities
 
@@ -74,7 +74,7 @@ IDHI uses two flavors:
 
 `gen-owl` emits every slot in the `idhi:` namespace and silently drops its `slot_uri`, because LinkML's OWL generator asserts a mapping for `class_uri` but has no equivalent step for slots. Switching it to non-native URIs is not an option here: five relationship classes share `schema:Role` and would collapse into one class. So `make gen-owl` pipes the generator's output through `scripts/enrich_owl.py`, which adds an `rdfs:subPropertyOf` from each IDHI property to its external `slot_uri` — 98 of them, to Dublin Core Terms, schema.org, DCAT, PROV, FOAF, BIBO, FRAPO, SKOS and RDF. That makes the alignment *entailing*: a consumer reading `idhi:serves_datasets` also derives `dcat:servesDataset`. The four IDHI-minted `slot_uri` values (`idhi:organizationStructure`, `idhi:fundingStatus`, `idhi:fundingProgram`, `idhi:relatedOrganization`) are skipped, since aligning the namespace to itself would only create dangling terms; each one's description says why no external term fit. Classes keep the `skos:exactMatch` that `gen-owl` already emits; upgrading those to `owl:equivalentClass` would wrongly make all five `schema:Role` classes equivalent to each other.
 
-Every entity's primary `id` is a URN minted by IDHI: `idhi:<class name>:<random short alphanumeric id>`, e.g. `idhi:person:x7k2m9`. The class token is the lowercase snake_case class name. The random segment is 4–12 characters of `[0-9a-z]`, and each class enforces its own token via a per-class `structured_pattern`. Ids are permanent — never reused, never changed. The URNs are plain strings, not URIs: when publishing linked data (including `gen-owl` output of instance data), map them to resolvable URIs (`idhi:person:x7k2m9` → `https://idhi.co.il/id/person/x7k2m9`) at export time.
+Every entity's primary `id` is a URN minted by IDHI: `idhi:<class name>:<random short alphanumeric id>`, e.g. `idhi:person:x7k2m9`. The class token is the lowercase snake_case class name. The random segment is 4–12 characters of `[0-9a-z]`, and each class enforces its own token via a per-class `structured_pattern`. Ids are permanent — never reused, never changed. The URNs are plain strings, not URIs: when publishing linked data (including `gen-owl` output of instance data), map them to resolvable URIs (`idhi:person:x7k2m9` → `https://idh-index.org/id/person/x7k2m9`) at export time.
 
 ## Reified relationships (relations with roles)
 
@@ -140,9 +140,9 @@ All tooling is Python-based and managed with [`uv`](https://docs.astral.sh/uv/) 
 The pipeline spans two repositories. This one owns the model and everything generated directly from it. The application repository, [`DARIAH-IL/idhi`](https://github.com/DARIAH-IL/idhi), consumes the JSON Schema from a tagged release; its API contract, generated code, web app and MCP server live there, not here.
 
 ```mermaid
-%%{init: {"flowchart": {"nodeSpacing": 20, "rankSpacing": 40}}}%%
+%%{init: {"layout": "dagre", "flowchart": {"nodeSpacing": 70, "rankSpacing": 45, "subGraphTitleMargin": {"top": 8, "bottom": 24}}}}%%
 flowchart TD
-  subgraph manifests["idhi-manifests (this repository)"]
+  subgraph manifests["idhi-manifests (manifests repository)"]
     A["LinkML model<br/>classes, slots,<br/>enums, mappings,<br/>descriptions"]
     V["Cached vocabularies<br/>TaDiRAH, COAR"]
     B["Materialized model"]
