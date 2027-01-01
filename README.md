@@ -135,6 +135,55 @@ Use one `OrganizationProjectRole` instance per (pair, role). If an organization 
 
 All tooling is Python-based and managed with [`uv`](https://docs.astral.sh/uv/) (not pip). Dependencies are declared in [`pyproject.toml`](/pyproject.toml) at the repo root.
 
+### Pipeline overview
+
+The pipeline spans two repositories. This one owns the model and everything generated directly from it. The application repository, [`DARIAH-IL/idhi`](https://github.com/DARIAH-IL/idhi), consumes the JSON Schema from a tagged release; its API contract, generated code, web app and MCP server live there, not here.
+
+```mermaid
+%%{init: {"flowchart": {"nodeSpacing": 20, "rankSpacing": 40}}}%%
+flowchart TD
+  subgraph manifests["idhi-manifests (this repository)"]
+    A["LinkML model<br/>classes, slots,<br/>enums, mappings,<br/>descriptions"]
+    V["Cached vocabularies<br/>TaDiRAH, COAR"]
+    B["Materialized model"]
+    C["JSON Schema<br/>+ term URIs"]
+    D["OWL / RDF<br/>+ slot alignments"]
+    E["Documentation site"]
+    F["Example records"]
+  end
+
+  subgraph app["idhi (application repository)"]
+    G["API contract<br/>OpenAPI, by reference"]
+    K["Term map for the UI"]
+    H["Validators, types,<br/>server scaffold,<br/>client"]
+    I["Agent tools<br/>MCP"]
+    J["Handlers, forms,<br/>services"]
+    L["CI gate<br/>regenerate, lint,<br/>format, type-check,<br/>clean Git tree"]
+  end
+
+  A -->|lint,<br/>materialize| B
+  V -->|expand<br/>enums| B
+  B -->|generate,<br/>enrich| C
+  B -->|generate,<br/>enrich| D
+  B -->|generate| E
+  B -->|validate| F
+  F -->|embedded in| E
+  C -->|tagged release| G
+  C -->|tagged release,<br/>generate| K
+  G -->|generate| H
+  H -->|reuse| I
+  H -.->|written against| J
+  K -.->|used by| J
+  I --> L
+  J --> L
+
+  D ~~~ E
+  E ~~~ C
+  I ~~~ J
+```
+
+Solid arrows are automated steps or direct reuse; dotted arrows mark handwritten code that depends on generated code. In `idhi`, `openapi.yaml` references the entity definitions in `gen/idhi.schema.json` by Git tag, and [Orval](https://orval.dev/) generates the server and client code from it. The term map is generated separately from the `x-termUri` annotations in the same tagged JSON Schema. A model change therefore reaches the application only after a new tag is released here and the pinned tag is updated there.
+
 ### Local prerequisites
 
 Make sure these prerequisites are available before running the project commands:
